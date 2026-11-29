@@ -97,6 +97,12 @@ border-radius:var(--rad);padding:1rem 1.15rem;margin:1.4rem 0}
 border-radius:var(--rad);padding:1.1rem 1.2rem;margin:1.4rem 0}
 .callout h3{margin:0 0 .7rem;font-size:1rem}
 .callout-note{font-size:.87rem;color:var(--mute);margin:.7rem 0 0}
+.short-answer{background:var(--warm);border:1px solid var(--line);border-left:4px solid var(--accent);
+border-radius:var(--rad);padding:1rem 1.1rem;margin:0 0 1.4rem}
+.prose .short-answer .short-answer-label{margin:0 0 .35rem;font-size:.76rem;font-weight:700;
+letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.prose .short-answer p:last-child{margin:0}
+@media(max-width:760px){.short-answer{padding:.9rem 1rem;margin:0 0 1.15rem}}
 .table-scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
 .mini-table{width:100%;border-collapse:collapse;font-size:.9rem}
 .mini-table th,.mini-table td{text-align:left;padding:.45rem .5rem;border-bottom:1px solid var(--line)}

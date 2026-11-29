@@ -56,6 +56,8 @@ https://github.com/JSmitty37/fuquay-fencing-pros
 
 `python3 build.py` writes `site/`, then mirrors those files onto the repo root. Pages serves the root, not `site/`.
 
+`build.py` also writes `a71fcdfabfa286138f9794efd2bc1478.txt` at the site root. The file body is the IndexNow key and nothing else. There is no `.nojekyll` file. GitHub Pages still runs Jekyll for a branch deploy, and Jekyll already copies that root `.txt` through, which is why `https://fuquayfencingpros.com/a71fcdfabfa286138f9794efd2bc1478.txt` is a public file. After `pages-build-deployment` succeeds on `main`, `.github/workflows/indexnow.yml` POSTs to IndexNow. It sends the HTML pages that changed in that commit, or every URL in `sitemap.xml` when the diff has no page URLs. A failed ping does not fail the Pages deploy. The key is public by design. No secret is required.
+
 **GitHub Pages (admin click — API cannot enable this):** Settings → Pages →
 Build and deployment → Source: **Deploy from a branch** → Branch **main** / folder **/ (root)** → Save.
 Custom domain: `fuquayfencingpros.com` → Save. After DNS is green, enable **Enforce HTTPS**.

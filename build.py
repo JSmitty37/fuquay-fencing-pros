@@ -20,6 +20,9 @@ WEBHOOK      = "https://hooks.zapier.com/hooks/catch/24209228/4dq1xf8/"
 CITY         = "Fuquay-Varina"
 STATE        = "NC"
 OUT          = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
+# Public IndexNow key (https://www.indexnow.org/documentation). The file
+# /<key>.txt must contain this exact string. Already served at the site root.
+INDEXNOW_KEY = "a71fcdfabfa286138f9794efd2bc1478"
 # ================================================================================
 
 BIZ_ID = f"{BASE}/#business"
@@ -1424,6 +1427,12 @@ border-radius:var(--rad);padding:1rem 1.15rem;margin:1.4rem 0}
 border-radius:var(--rad);padding:1.1rem 1.2rem;margin:1.4rem 0}
 .callout h3{margin:0 0 .7rem;font-size:1rem}
 .callout-note{font-size:.87rem;color:var(--mute);margin:.7rem 0 0}
+.short-answer{background:var(--warm);border:1px solid var(--line);border-left:4px solid var(--accent);
+border-radius:var(--rad);padding:1rem 1.1rem;margin:0 0 1.4rem}
+.prose .short-answer .short-answer-label{margin:0 0 .35rem;font-size:.76rem;font-weight:700;
+letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.prose .short-answer p:last-child{margin:0}
+@media(max-width:760px){.short-answer{padding:.9rem 1rem;margin:0 0 1.15rem}}
 .table-scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
 .mini-table{width:100%;border-collapse:collapse;font-size:.9rem}
 .mini-table th,.mini-table td{text-align:left;padding:.45rem .5rem;border-bottom:1px solid var(--line)}
@@ -1696,6 +1705,8 @@ https://github.com/JSmitty37/fuquay-fencing-pros
 
 `python3 build.py` writes `site/`, then mirrors those files onto the repo root. Pages serves the root, not `site/`.
 
+`build.py` also writes `{INDEXNOW_KEY}.txt` at the site root. The file body is the IndexNow key and nothing else. There is no `.nojekyll` file. GitHub Pages still runs Jekyll for a branch deploy, and Jekyll already copies that root `.txt` through, which is why `https://{DOMAIN}/{INDEXNOW_KEY}.txt` is a public file. After `pages-build-deployment` succeeds on `main`, `.github/workflows/indexnow.yml` POSTs to IndexNow. It sends the HTML pages that changed in that commit, or every URL in `sitemap.xml` when the diff has no page URLs. A failed ping does not fail the Pages deploy. The key is public by design. No secret is required.
+
 **GitHub Pages (admin click — API cannot enable this):** Settings → Pages →
 Build and deployment → Source: **Deploy from a branch** → Branch **main** / folder **/ (root)** → Save.
 Custom domain: `{DOMAIN}` → Save. After DNS is green, enable **Enforce HTTPS**.
@@ -1904,7 +1915,10 @@ def md_to_html(md, depth, insert_ctas=False):
     cta = inline_cta() if insert_ctas else ""
     chunks = []
     for i, (kind, data) in enumerate(blocks):
-        chunks.append(_render_block(kind, data, depth))
+        # The Short answer callout replaces this lede. The source line stays
+        # so the opening and mid-article CTAs still land on the same blocks.
+        if not (kind == "p" and data.startswith("**Quick answer:**")):
+            chunks.append(_render_block(kind, data, depth))
         if insert_ctas and i == qa_idx:
             chunks.append(cta)
         if insert_ctas and i == mid_after:
@@ -1937,6 +1951,7 @@ POSTS = [
         "meta_desc": "What changes fence cost in Fuquay-Varina and southern Wake? Length, height, gates, clay, old fences, permits, and HOA rules. No made-up prices.",
         "h1": "What Changes the Cost of a Fence in Fuquay-Varina?",
         "date": "2026-11-16",
+        "short_answer": "Fence cost in Fuquay-Varina changes with the material, the length, the height, the gates, the ground, and the rules on your lot. A long solid fence on a slope is a bigger job than a short open fence on flat ground, and this page does not list prices. We connect homeowners with a local fence pro who has to see the yard, and we do not install the fence ourselves.",
         "body": """# What Changes the Cost of a Fence in Fuquay-Varina?
 
 **Quick answer:** Fence cost in Fuquay-Varina changes with the material, the length, the height, the gates, the ground, and the rules on your lot. A long solid fence on a slope is a bigger job than a short open fence on flat ground. This page does not list prices. A local fence pro has to see the yard. We connect homeowners with that pro. We do not install the fence ourselves.
@@ -2077,6 +2092,7 @@ No. You can ask for an estimate before any marks are on the ground. The person w
         "meta_desc": "Which towns near Fuquay-Varina need a fence permit? Fuquay-Varina, Holly Springs, Angier, Garner, Willow Spring, and Harnett County, with sources.",
         "h1": "Do You Need a Fence Permit? Rules by Town Near Fuquay-Varina",
         "date": "2026-11-03",
+        "short_answer": "It depends on the town or county that covers your lot, not your mailing address. Fuquay-Varina and Holly Springs say a fence does not need a permit, Angier requires a land use permit inside town limits, and Garner requires a zoning compliance permit for certain home fences. Harnett County does not regulate fences on home lots outside its towns, but height limits, easement rules, and maybe an HOA can still apply, so check your own lot before you build.",
         "body": """# Do You Need a Fence Permit? Rules by Town Near Fuquay-Varina
 
 **Quick answer:** It depends on the town or county that covers your lot, not your mailing address. Fuquay-Varina and Holly Springs say a fence does not need a permit. Angier requires a land use permit inside town limits. Garner requires a zoning compliance permit for certain home fences. Harnett County does not regulate fences on home lots outside its towns. Every place still has height limits, easement rules, and maybe an HOA. This is homeowner information, not legal advice, so check your own lot before you build.
@@ -2163,6 +2179,7 @@ No. Harnett County says it does not regulate fences on residential lots and does
         "meta_desc": "Willow Spring fence rules: which county covers your lot, Wake and Johnston setbacks, easements, NC 811, and HOA approval.",
         "h1": "Fence Rules in Willow Spring, NC",
         "date": "2026-11-02",
+        "short_answer": "Willow Spring fence rules depend on the lot, not the name on the mail. Johnston County's town list includes some parts of Willow Spring and does not name a Town of Willow Spring. A lot can also sit in Wake County or in a nearby town's planning area, so check the parcel before you build.",
         "body": """# Fence Rules in Willow Spring, NC
 
 **Quick answer:** Willow Spring fence rules depend on the lot, not the name on the mail. [Johnston County's town list](https://www.johnstonnc.gov/happ/content.cfm?pageid=Towns) includes some parts of Willow Spring and does not name a Town of Willow Spring. A lot can also sit in Wake County, or in a nearby town's planning area. Check the parcel before you build. This is homeowner information, not legal advice. See our [Willow Spring area page](/areas/willow-spring.html).
@@ -2249,6 +2266,7 @@ No. Get the HOA answer in writing, and still follow the county or town that the 
         "h1": "Fence Height Limits in Fuquay-Varina",
         "date": "2026-10-26",
         "updated": "2026-11-16",
+        "short_answer": "Fence height in Fuquay-Varina depends on the yard and on where the lot sits. Inside town limits, a front yard fence can be up to 4 feet and cannot be solid, and a side or back yard fence can be up to 6 feet. In the ETJ, the side and back yard have no Town height cap, and the front yard rule is still 4 feet, so check with the Town of Fuquay-Varina Planning department before you build.",
         "body": """# Fence Height Limits in Fuquay-Varina
 
 **Quick answer:** Fence height in Fuquay-Varina depends on the yard and on where the lot sits. Inside town limits, a front yard fence can be up to 4 feet, and it cannot be solid. A side or back yard fence can be up to 6 feet. In the Fuquay-Varina ETJ, the side and back yard have no Town height cap, while the front yard rule is still written as 4 feet. This is homeowner information, not legal advice. Confirm your lot with the Town of Fuquay-Varina Planning Department at (919) 552-1429 before you build.
@@ -2333,6 +2351,7 @@ Yes. HOA rules can be stricter, the Town's rules still apply, and you need the H
         "h1": "When Chain Link Still Makes Sense in Southern Wake",
         "date": "2026-10-19",
         "updated": "2026-11-16",
+        "short_answer": "A chain link fence in Fuquay-Varina still makes sense for a dog, a long property line, or a big back lot, and it is usually less per foot than wood or vinyl. You can see through the mesh, and air can move through it, but it will not give you a private yard. Inside Fuquay-Varina town limits, the Town's Land Development Ordinance says chain link must be black or green coated, and your HOA may still say no.",
         "body": """# When Chain Link Still Makes Sense in Southern Wake
 
 **Quick answer:** A chain link fence in Fuquay-Varina still makes sense for a dog, a long property line, or a big back lot. Choose it when you want to spend less per foot than wood or vinyl. You can see through the mesh, and air can move through it. Inside Fuquay-Varina town limits, chain link must be black or green coated. It will not give you a private yard, and your HOA may still say no.
@@ -2409,6 +2428,7 @@ Holly Springs is its own town, with chain link on the side and rear list but not
         "h1": "Why Piedmont Red Clay Eats Fence Posts (And How to Set Them Right)",
         "date": "2026-10-12",
         "updated": "2026-11-03",
+        "short_answer": "Red clay holds water, turns sticky when wet, and bakes hard when dry, and some clays also swell and shrink. Soils mapped around Fuquay-Varina swell less than that reputation suggests, but a post hole can still trap water, rot the wood, and let freeze and thaw work the post loose. Common practice is gravel for drainage, concrete crowned above the soil, and a ground-contact post when the post is wood.",
         "body": """# Why Piedmont Red Clay Eats Fence Posts (And How to Set Them Right)
 
 **Quick answer:** Red clay holds water, turns sticky when wet, and bakes hard when dry, and some clays also swell and shrink. Soils mapped around Fuquay-Varina swell less than that reputation suggests, but a post hole can still trap water, rot the wood, and let freeze and thaw work the post loose. Common practice is gravel for drainage, concrete crowned above the soil, and a ground-contact post when the post is wood.
@@ -2480,6 +2500,7 @@ Choose a pressure-treated post rated for ground contact, often labeled UC4A, and
         "meta_desc": "HOA fence approval in Fuquay-Varina: how to read your covenants, what to submit, and what to keep, so your fence plan gets a clear, written answer.",
         "h1": "HOA Fence Approval in Fuquay-Varina: How the Process Works",
         "date": "2026-10-02",
+        "short_answer": "If your neighborhood has an HOA, you almost always need its written OK before you build a fence. Read your covenants, send in an architectural review request that describes your fence plan, and wait for written approval before any work begins. Every HOA does this a little differently, so confirm the details with your HOA or management company.",
         "body": """# HOA Fence Approval in Fuquay-Varina: How the Process Works
 
 **Quick answer:** If your neighborhood has an HOA, you almost always need its written OK before you build a fence. The steps are simple: read your covenants, send in an architectural review request that describes your fence plan, wait for written approval before any work begins, and keep copies of everything. Every HOA runs this a little differently, so confirm the details with your HOA or management company.
@@ -2585,6 +2606,7 @@ No. Only your HOA can approve your fence. A fence company can help you understan
         "h1": 'Do You Need a Fence Permit in Fuquay-Varina, NC?',
         "date": "2026-09-26",
         "updated": "2026-11-16",
+        "short_answer": "Usually not. The Town of Fuquay-Varina fence FAQ says a permit is not required inside town limits or the ETJ, the area just outside town limits that still follows town zoning rules. You still have to follow the Town's height rules, your HOA will likely need to approve the fence first, and a home on the Harnett County side of zip code 27526 should check with Harnett County instead.",
         "body": """# Do You Need a Fence Permit in Fuquay-Varina, NC?
 
 **Quick answer:** Usually not. You don't need a fence permit in Fuquay-Varina if your home is inside town limits or the Town's ETJ, which is the area just outside town limits that still follows town zoning rules. You still have to follow the Town's height rules, and your HOA will likely need to approve your fence first. If your home is on the Harnett County side of zip code 27526, check with Harnett County instead.
@@ -2698,6 +2720,7 @@ Usually, yes. HOA rules are separate from Town rules, so get written approval fr
         "h1": 'Vinyl vs Wood Privacy Fence: Which Is Right for Your Fuquay-Varina Yard?',
         "date": "2026-09-26",
         "updated": "2026-11-16",
+        "short_answer": "Both vinyl and wood make a good privacy fence in Fuquay-Varina. Choose vinyl if you want less upkeep and a clean, uniform look, and choose wood if you like a classic look and do not mind staining and sealing it on a regular schedule. Red clay, humid summers, and your HOA rules should shape the choice as much as the material itself.",
         "body": """# Vinyl vs Wood Privacy Fence: Which Is Right for Your Fuquay-Varina Yard?
 
 **Quick answer:** Both vinyl and wood make a good privacy fence in Fuquay-Varina. Choose vinyl if you want less upkeep and a clean, uniform look. Choose wood if you like a classic look and don't mind staining and sealing it on a regular schedule. Either way, our red clay, humid summers, and your HOA rules should shape the choice as much as the material itself.
@@ -2809,6 +2832,7 @@ Inside town limits, side and back yard fences can generally be up to 6 feet. In 
         "h1": 'Holly Springs New Construction Fence Guide: What to Do After You Close',
         "date": "2026-09-26",
         "updated": "2026-11-03",
+        "short_answer": "For a new Holly Springs backyard, do not start with the fence material. Start by checking the Town of Holly Springs fence rules and getting your HOA's approval going, because that step often takes the longest. Then pick a material that suits red clay and humid weather, and make sure the posts are set for packed builder fill dirt.",
         "body": """# Holly Springs New Construction Fence Guide: What to Do After You Close
 
 **Quick answer:** Planning a Holly Springs new construction fence for a bare backyard? Don't start with the fence material. Start by checking the Town of Holly Springs fence rules and getting your HOA's approval process going, since that step often takes the longest. Then pick a material that suits our red clay and humid weather, and make sure the posts are set for packed builder fill dirt.
@@ -2959,6 +2983,15 @@ def blog_index():
             f'<div class="card-grid">{"".join(cards)}</div>{more}'
             f'</div></section>' + content_img(1, lazy=True) + cta_band() + form("blog", depth=1) + "</main>" + footer(1))
 
+def short_answer_html(text):
+    """Answer-first callout. A label paragraph, not a heading, so the post keeps one H1 and the next heading stays an H2."""
+    safe = html.escape(text, quote=False)
+    return (
+        '<aside class="short-answer" aria-label="Short answer">'
+        '<p class="short-answer-label">Short answer</p>'
+        f"<p>{safe}</p></aside>"
+    )
+
 def blog_post(post):
     slug, depth = post["slug"], 2
     canon = f"{BASE}/blog/{slug}/"
@@ -2992,13 +3025,14 @@ def blog_post(post):
     nav, bc_ld = crumbs(depth, [("Blog", "blog/"), (h1, None)], canon)
     blocks = _ld(article) + (_ld(faq_ld) if faqs else "") + bc_ld
     body = md_to_html(post["body"], depth, insert_ctas=True)
+    answer = short_answer_html(post["short_answer"])
     return (head(post["meta_title"], desc, canon, depth, blocks,
                  og_type="article", extra_meta=extra_meta) + header(depth) + nav +
             f'<main><section class="hero hero-inner"><div class="container hero-content">'
             f'<p class="hero-eyebrow">Fence guide</p><h1>{html.escape(h1, quote=False)}</h1>'
             f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>'
             f'<a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a></div>'
-            f'</div></section><section class="section"><div class="container prose blog-post">{body}'
+            f'</div></section><section class="section"><div class="container prose blog-post">{answer}{body}'
             f'</div></section>' + content_img(depth, lazy=True) + form(f"blog/{slug}", depth=depth) + "</main>" + footer(depth))
 
 # ================================== BUILD ==================================
@@ -3019,6 +3053,9 @@ write("main.js", JS)
 write("favicon.svg", FAVICON)
 write("CNAME", DOMAIN + "\n")
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+# Key file only. No trailing text. Mirrored to the repo root, which is what
+# GitHub Pages serves. Jekyll publishes this .txt without a .nojekyll file.
+write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
 write("README.md", README)
 os.makedirs(os.path.join(OUT, "images"), exist_ok=True)
 write("images/README.md", """# Open Graph image
