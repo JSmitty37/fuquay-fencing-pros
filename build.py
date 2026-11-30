@@ -2088,8 +2088,8 @@ No. You can ask for an estimate before any marks are on the ground. The person w
     },
     {
         "slug": "fence-permit-rules-southern-wake-towns",
-        "meta_title": "Fence Permits by Town in Southern Wake and Harnett",
-        "meta_desc": "Which towns near Fuquay-Varina need a fence permit? Fuquay-Varina, Holly Springs, Angier, Garner, Willow Spring, and Harnett County, with sources.",
+        "meta_title": "Need a Fence Permit? Fuquay, Holly Springs, Angier, Garner",
+        "meta_desc": "Answered town by town. No permit in Fuquay-Varina or Holly Springs. Angier needs a land use permit in town limits. Garner needs a zoning compliance permit.",
         "h1": "Do You Need a Fence Permit? Rules by Town Near Fuquay-Varina",
         "date": "2026-11-03",
         "short_answer": "It depends on the town or county that covers your lot, not your mailing address. Fuquay-Varina and Holly Springs say a fence does not need a permit, Angier requires a land use permit inside town limits, and Garner requires a zoning compliance permit for certain home fences. Harnett County does not regulate fences on home lots outside its towns, but height limits, easement rules, and maybe an HOA can still apply, so check your own lot before you build.",
