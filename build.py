@@ -1623,8 +1623,6 @@ const LEAD_WEBHOOK_URL = "%WEBHOOK%"; // Zapier Catch Hook. Blank = demo mode (l
         }
 
         /* conversion events */
-        try{ if(window.gtag) gtag("event","generate_lead",{event_category:"lead",
-               event_label: payload.pageSource, fence_type: payload.fenceType}); }catch(e){}
         try{ if(window.fbq) fbq("track","Lead",{content_name: payload.pageSource,
                content_category: payload.fenceType}); }catch(e){}
 
@@ -1632,6 +1630,13 @@ const LEAD_WEBHOOK_URL = "%WEBHOOK%"; // Zapier Catch Hook. Blank = demo mode (l
             .forEach(el=>el.style.display="none");
         okBox.hidden = false;
         okBox.scrollIntoView({behavior:"smooth",block:"center"});
+        /* One generate_lead after the webhook is OK and the success state is shown.
+           The typeof guard keeps a missing gtag from changing that success path. */
+        if (typeof gtag === "function") {
+          try {
+            gtag("event", "generate_lead", {form_id: form.id || "quote_form", page_path: location.pathname});
+          } catch (e) {}
+        }
       }catch(err){
         console.error("Lead submit failed:",err);
         errBox.hidden = false;
