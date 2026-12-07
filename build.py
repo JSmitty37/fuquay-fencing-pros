@@ -869,6 +869,32 @@ how many corners and ends the line has, and the ground, like a slope, brush, or 
   <li>"Who contacts NC 811, and when?" NC 811 says to call three working days before digging
       (<a href="https://nc811.org/" rel="noopener">NC 811</a>).</li>
 </ul>
+<h2>Vinyl, wood, and aluminum fences in Angier</h2>
+<p>Inside town limits, every one of these needs the Town's land use permit, and the same 4-foot front and
+6-foot side and rear limits apply. The Town's fence table also says which materials can go in each yard, so ask
+Planning before you pick one
+(<a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting</a>).</p>
+<ul class="prose-list">
+  <li><strong>Vinyl.</strong> No paint or stain. White vinyl near bare red clay can stain at the bottom, so grass or
+      mulch along the line helps. See our <a href="../services/vinyl-fences.html">vinyl fence page</a>.</li>
+  <li><strong>Wood privacy.</strong> Posts in the ground should be treated for ground contact, often labeled UC4A
+      (<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>). See our
+      <a href="../services/wood-privacy-fences.html">wood privacy page</a>.</li>
+  <li><strong>Aluminum.</strong> Often picked for a front yard look or a pool. A pool fence also has to meet state
+      pool barrier rules (<a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal</a>). See our <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</li>
+</ul>
+<h2>"No-dig" fences in Angier</h2>
+<p>Some fences are sold as "no-dig," with posts driven or anchored instead of set in dug holes. The Town's
+permit and height rules still apply inside town limits, because the permit covers installing a fence, not how
+the posts go in. Driven posts still go into the ground, so contact NC 811 before work starts
+(<a href="https://nc811.org/" rel="noopener">NC 811</a>). Ask the fence pro how the posts are anchored in our
+clay and what holds the fence steady in wind.</p>
+<h2>Gates and repairs in Angier</h2>
+<p>The ordinance requires a land use permit for "the installation of a fence" inside town limits. It does not
+say how it treats a repair or a new gate on an old fence, so ask Planning before you start
+(<a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting</a>).
+For gates, think about what needs to get through: a mower, a trailer, or a truck. A pool gate must close and
+latch on its own under state rules (<a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation</a>).</p>
 <h2>Fence types for Angier homes</h2>
 <p>Vinyl privacy, wood privacy, aluminum and pool-code enclosures, and chain link for larger lots. When the run
 is long, our guide to <a href="../blog/chain-link-fence-southern-wake/">when chain link still makes sense in
@@ -882,6 +908,9 @@ independent local fence pro, and they are free.</p>
   <li><a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a></li>
   <li><a href="https://www.census.gov/quickfacts/angiertownnorthcarolina" rel="noopener">U.S. Census Bureau QuickFacts: Angier town</a></li>
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
+  <li><a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service, Guidelines for selection and use of pressure-treated wood</a></li>
+  <li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
+  <li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation, 2018 NCRC pool barriers</a></li>
 </ul>
 """, "Get matched with a local fence pro in Angier, NC 27501. The Town's land use permit, 4- and 6-foot limits, easements, and Harnett County basics."),
 
@@ -987,6 +1016,7 @@ out here, so the same care with post drainage does too. This page is homeowner i
 <p>Garner sits northeast of Fuquay-Varina on the southern edge of Raleigh, in zip code
 <strong>27529</strong>. It is its own town, so Fuquay-Varina's fence rules do not carry over. Here is what
 the Town of Garner posts about residential fences (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>).</p>
+<p>We don't build fences. We connect Garner homeowners with an independent local fence pro for a free estimate.</p>
 <h2>Do I need a permit for a fence in Garner?</h2>
 <p>Sometimes. The Town says an approved <strong>Zoning Compliance Permit</strong> is required before
 building certain residential fences and walls. The page does not list which ones, so the Town asks you to
@@ -1006,6 +1036,24 @@ split rail. In residential districts, the Town lists these heights (<a href="htt
 <p>The Town adds that these heights apply only if the fence does not block the view drivers and people on
 foot need on driveways and streets. On a corner or next to a driveway, ask Planning before you pick a
 height.</p>
+<h2>Privacy, vinyl, aluminum, and chain link fences in Garner</h2>
+<p>Garner's height rules depend on whether a fence is solid or open, not on the material. Here is how that
+works for the fence types people ask about most (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>):</p>
+<ul class="prose-list">
+  <li><strong>Wood or vinyl privacy fence.</strong> A privacy fence is a solid fence. It can be up to 4 feet in a
+      front or corner side yard and up to 6 feet in side and rear yards. Going up to 8 feet takes a special
+      exception from the Board of Adjustment. See our <a href="../services/wood-privacy-fences.html">wood privacy</a>
+      and <a href="../services/vinyl-fences.html">vinyl</a> pages.</li>
+  <li><strong>Chain link.</strong> The Town names chain link as an open fence. It can be up to 4 feet in a front
+      or corner side yard. In side and rear yards, the Town lists any structurally sound height. See our
+      <a href="../services/chain-link-fences.html">chain link page</a>.</li>
+  <li><strong>Aluminum or other see-through fence.</strong> If you can see through it, ask Planning to confirm it
+      counts as an open fence before you plan the height.</li>
+  <li><strong>Pool fence.</strong> The Town says a pool must be fully separated from neighboring lots and streets
+      by a fence or wall at least 4 feet tall. State pool barrier rules also apply (<a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal</a>). See our
+      <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</li>
+</ul>
+<p>The view rule above still applies to every type. An HOA can also be stricter than the Town.</p>
 <h2>Where can a fence go on my lot?</h2>
 <ul class="prose-list">
   <li><strong>Property line.</strong> The Town's ordinance has no fence setback, but the Town recommends
@@ -1020,6 +1068,24 @@ height.</p>
 <p>Find your plat or survey before you plan the fence line. It shows your property lines and any easements.
 If you live in an HOA, get its written approval too. We can't approve a fence for your HOA or promise that
 your HOA will.</p>
+<h2>Choosing a fence company in Garner: what to ask</h2>
+<p>Bring these questions to any fence pro you talk to, including the one we connect you with.</p>
+<ol class="prose-list">
+  <li><strong>"Does my fence need a Zoning Compliance Permit, and who applies?"</strong> The Town asks you to talk
+      with Planning before you apply.</li>
+  <li><strong>"Is this a solid or an open fence under Garner's rules?"</strong> That decides the height limit.</li>
+  <li><strong>"Does the fence line cross an easement?"</strong> Access and utility easements are off limits.
+      A drainage easement may need a signed easement waiver.</li>
+  <li><strong>"How far inside my property line will it go?"</strong> The Town recommends at least 6 inches.</li>
+  <li><strong>"What does the written estimate include?"</strong> Ask for the total feet of fence, the height, the
+      material, the number and width of gates, removal of any old fence, and cleanup.</li>
+  <li><strong>"Who calls NC 811, and when?"</strong> See the 811 section below.</li>
+</ol>
+<h2>Before anyone digs: call NC 811</h2>
+<p>NC 811 says to contact 811, or 1-800-632-4949, three working days before you plan to dig. The service marks
+publicly managed underground lines for free. It does not mark private lines on private property
+(<a href="https://nc811.org/" rel="noopener">NC 811</a>). North Carolina's underground damage
+prevention law is in <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">G.S. Chapter 87, Article 8A</a>.</p>
 <h2>Pool fences in Garner</h2>
 <p>The Town says a pool must be fully separated from neighboring lots and streets by a fence or wall at least
 4 feet tall, built so small children can't pass through (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>). North Carolina's pool barrier rules also apply
@@ -1043,6 +1109,8 @@ signed easement waiver.</p>
 <ul class="prose-list">
   <li><a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner Planning: Fences</a></li>
   <li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
+  <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
+  <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">N.C. Gen. Stat. Chapter 87, Article 8A</a></li>
 </ul>
 """, "Get matched with a local fence pro in Garner, NC 27529. Zoning permit, 4- and 6-foot height limits, easement rules, and pool fences, with sources."),
 }
