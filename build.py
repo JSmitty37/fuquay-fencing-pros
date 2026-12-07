@@ -508,7 +508,13 @@ at all (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noop
 <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>).</p>
 <p>Out in the <strong>ETJ</strong>, the rules loosen considerably: the ordinance states that no fence
 material is prohibited and there is no maximum height in side and rear yards. Same mailing address,
-different rules. We'll tell you which applies to your lot before we quote it.</p>
+different rules. Check which one covers your lot before anyone quotes the job.</p>
+<h2>Chain link in Angier and Willow Spring</h2>
+<p>Chain link rules change once you leave Fuquay-Varina. Inside Angier's town limits, a fence needs a land use
+permit. The Town's fence table also says which materials can go in each yard. Ask Angier Planning about chain link
+before you order. Our <a href="../areas/angier.html">Angier page</a> has the details and questions to ask a fence pro.
+Willow Spring has no town government. Wake County or Johnston County rules usually apply there. Our
+<a href="../areas/willow-spring.html">Willow Spring page</a> shows how to check your county.</p>
 <h2>Where chain link makes sense here</h2>
 <ul class="prose-list">
   <li><strong>Larger lots</strong> in the ETJ and out toward the Harnett County line, where you're fencing
@@ -730,10 +736,11 @@ link. A newer house here may come with a bare backyard when the builder didn't i
 """, "Fence installation in Holly Springs, NC 27540. Town height limits, corner-lot and easement rules, and HOA steps, with sources. Free estimates."),
 
 "angier": ("""
-<h2>Fence installation in Angier, NC</h2>
+<h2>Fences in Angier, NC</h2>
 <p>Angier is about six miles southeast of Fuquay-Varina, and it is growing fast. The U.S. Census Bureau
 counted <strong>5,265</strong> people in 2020 and estimates about <strong>9,410</strong> in 2025, a jump of
 nearly 80% (<a href="https://www.census.gov/quickfacts/angiertownnorthcarolina" rel="noopener">Census QuickFacts</a>). Zip code <strong>27501</strong>.</p>
+<p>We don't build fences. We connect Angier homeowners with an independent local fence pro for a free estimate.</p>
 <h2>Angier is a Harnett County town</h2>
 <p>The Town of Angier is based in Harnett County, not Wake. That means different town and county offices than
 Fuquay-Varina or Holly Springs. It cuts the other way too: zip 27526 crosses into Harnett County, so some homes
@@ -800,11 +807,46 @@ through.</p>
 <p>Angier's growth means a lot of new construction, and new construction often means bare graded lots with
 packed fill soil. Packed clay drains slowly, so post depth and drainage at the post base matter. Our guide to
 <a href="../blog/piedmont-red-clay-fence-posts/">red clay and fence posts</a> explains why.</p>
+<h2>Chain link fences in Angier: what to check first</h2>
+<p>Chain link is a common pick for dogs and long property lines. In Angier, check these things before you pick
+it.</p>
+<ol class="prose-list">
+  <li><strong>The permit, inside town limits.</strong> The Town requires a land use permit for a fence inside its
+      corporate limits. The Planning &amp; Permitting page says to use the Land Use Permit Form from the Town's Forms
+      and Documents page, and that payment is made at Town Hall by credit card, cash, or check. It lists the Planning
+      Department at 919-331-6704 or 919-331-6702. Those are the Town's numbers, not ours
+      (<a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting</a>).</li>
+  <li><strong>Which yard the fence is in.</strong> The fence table in Section 7.3.5 lists which materials are allowed
+      in each yard (<a href="https://www.angier.org/AgendaCenter/ViewFile/Agenda/_04222025-62" rel="noopener">Board of Adjustment packet</a>). Ask Planning whether chain link is
+      allowed in the yard you want to fence before you order. Ask about the front yard in particular.</li>
+  <li><strong>Height.</strong> Up to 4 feet in the front yard and 6 feet in side and rear yards, the same limits
+      listed above.</li>
+  <li><strong>Low ground.</strong> In wetlands or a floodplain, the fence needs at least four inches of open space at
+      the bottom so water can flow through. Ask your fence pro to leave that gap under the chain link.</li>
+  <li><strong>Outside town limits.</strong> Harnett County says it does not regulate fences on residential lots, and
+      it recommends building 1 foot off the property line
+      (<a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a>).</li>
+</ol>
+<h3>What changes the cost of a chain link fence</h3>
+<p>We don't list prices, because a local fence pro has to see the yard. These are the things that usually change
+the job: how many feet of fence, the height, galvanized or coated chain link, how many gates and how wide they are,
+how many corners and ends the line has, and the ground, like a slope, brush, or an old fence to remove. Our guide to
+<a href="../blog/fence-cost-factors-fuquay-varina/">what changes fence cost</a> goes through each one.</p>
+<h3>Questions to ask a fence pro about chain link in Angier</h3>
+<ul class="prose-list">
+  <li>"Is my home inside Angier's town limits, and who will apply for the land use permit?"</li>
+  <li>"Has Planning said chain link is allowed in this yard?"</li>
+  <li>"Galvanized or coated, and why for my yard?"</li>
+  <li>"How wide will the gates be?"</li>
+  <li>"Does the fence line cross any easement on my plat?"</li>
+  <li>"Who contacts NC 811, and when?" NC 811 says to call three working days before digging
+      (<a href="https://nc811.org/" rel="noopener">NC 811</a>).</li>
+</ul>
 <h2>Fence types for Angier homes</h2>
 <p>Vinyl privacy, wood privacy, aluminum and pool-code enclosures, and chain link for larger lots. When the run
 is long, our guide to <a href="../blog/chain-link-fence-southern-wake/">when chain link still makes sense in
-southern Wake</a> covers dogs, budget, and how coating rules differ by town. Free estimates, same as everywhere
-we work.</p>
+southern Wake</a> covers dogs, budget, and how coating rules differ by town. Estimates come from an
+independent local fence pro, and they are free.</p>
 <h2>Sources</h2>
 <ul class="prose-list">
   <li><a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting Information</a></li>
@@ -817,27 +859,43 @@ we work.</p>
 """, "Fence installation in Angier, NC 27501: the Town's land use permit, 4- and 6-foot limits, easements, and Harnett County basics. Free estimates."),
 
 "willow-spring": ("""
-<h2>Fence installation in Willow Spring, NC</h2>
+<h2>Fences in Willow Spring, NC</h2>
 <p>Willow Spring is about seven miles east of Fuquay-Varina, zip code <strong>27592</strong>. It's worth getting the
 name right, because locals notice: the community is <strong>Willow Spring, singular</strong>, even though
 the high school out here is Willow Springs High School.</p>
+<p>We don't build fences. We connect Willow Spring homeowners with an independent local fence pro for a free
+estimate. This page covers the rules to check first and the questions to ask that pro.</p>
 <h2>Unincorporated &mdash; which changes the rules</h2>
-<p>Willow Spring has <strong>no town government</strong>. It's an unincorporated community, which means
-there is no municipal fence ordinance to comply with. Instead, county rules apply &mdash; and Willow Spring
-straddles a county line of its own, with the western side in <strong>Wake County</strong> and the eastern
-edge in <strong>Johnston County</strong>.</p>
-<p>In practice this often means fewer restrictions than in-town Fuquay-Varina, where side and rear fences
-cap at six feet. But "fewer municipal rules" is not "no rules" &mdash; easements, setbacks, property lines
-and any HOA covenants still govern. We'll sort out which apply to your specific lot.</p>
+<p>Willow Spring has <strong>no town government</strong>. Johnston County's town list says some parts of Willow Spring
+are in Johnston County, and it does not name a Town of Willow Spring (<a href="https://www.johnstonnc.gov/happ/content.cfm?pageid=Towns" rel="noopener">Johnston County: Towns</a>).
+So there is no Willow Spring town fence ordinance. County rules usually apply, and the community crosses a county line,
+with the western side in <strong>Wake County</strong> and the eastern edge in <strong>Johnston County</strong>.</p>
+<p>That often means fewer rules than in-town Fuquay-Varina, where side and rear fences cap at six feet. But
+"fewer town rules" is not "no rules." Easements, flood areas, property lines and any HOA covenants still matter.
+A local fence pro can help you check which ones apply, but the county or town has the final word.</p>
 <h2>Which county office handles my Willow Spring address?</h2>
-<p>Willow Spring has no town government, so the answer is county planning. Wake County Planning and Development Services only has jurisdiction over unincorporated land in Wake County. To see who covers your lot, enter your address or parcel number in Wake County iMAPS and read the &quot;Jurisdiction&quot; line. Whichever agency it lists is the one to work with.</p>
-<p>An unincorporated mailing address can still sit in a town's ETJ. In the ETJ, a town's development rules apply for most building-related matters. So the iMAPS check is worth a minute, especially if your street is close to Fuquay-Varina or Garner.</p>
+<p>Wake County Planning and Development Services only covers unincorporated land in Wake County. To see who covers
+your lot, enter your address or parcel number in <a href="https://maps.raleighnc.gov/iMAPS/" rel="noopener">Wake County iMAPS</a> and read the
+&quot;Jurisdiction&quot; line. Whichever agency it lists is the one to work with (<a href="https://www.wake.gov/departments-government/planning-and-development-services/about-pds" rel="noopener">Wake County: About PDS</a>).</p>
+<p>An unincorporated mailing address can still sit in a town's ETJ. In the ETJ, a town's development rules apply for
+most building-related matters. So the iMAPS check is worth a minute, especially if your street is close to
+Fuquay-Varina or Garner.</p>
 <h2>Do I need a permit for a fence on the Wake County side?</h2>
-<p>Usually not for a standard yard fence. Wake County's Unified Development Ordinance exempts &quot;fences designed primarily to enclose the perimeter, wholly or partially, of a lot&quot; from its land use permit requirement. The exemption does not apply if the property is in an area of special flood hazard.</p>
-<p>If your lot is near a creek or low area, ask Wake County Planning before you order materials. Their number is (919) 856-6335.</p>
+<p>Usually not for a standard yard fence. Wake County's Unified Development Ordinance exempts &quot;fences designed
+primarily to enclose the perimeter, wholly or partially, of a lot&quot; from its land use permit requirement. The
+exemption does not apply if the property is in an area of special flood hazard
+(<a href="https://www.wake.gov/departments-government/planning-development-inspections/planning/planwake-comprehensive-plan/planwake-unified-development-ordinance" rel="noopener">Wake County UDO</a>).</p>
+<p>If your lot is near a creek or low area, ask Wake County Planning before you order materials. Their number is
+(919) 856-6335. That is the county's number, not ours.</p>
 <h2>What about the Johnston County side?</h2>
-<p>The eastern edge of Willow Spring is in Johnston County. Johnston County's Inspections page lists fences among the projects that do not require a building permit. Johnston County's planning FAQ says the county has no setback requirement for fences, but suggests keeping one completely on your side of the line. It recommends 1 to 2 feet off the property line, though the county says it cannot enforce that.</p>
-<p>Johnston County also asks owners to point out a property on its flood plain map in person, or to check the NC Flood Risk Information System. Planning's number is (919) 989-5150. If you're unsure whether your project needs a land use permit, call before you start.</p>
+<p>Johnston County's building permit page lists fences among the projects that do not need a building permit
+(<a href="https://www.johnstonnc.gov/planning/content.cfm?pageid=58" rel="noopener">Johnston County: building permits</a>). The county's planning FAQ says it has no
+setback rule for fences, but it suggests keeping the fence fully on your side of the line, 1 to 2 feet off the
+property line. The county says it can't enforce that
+(<a href="https://www.johnstonnc.gov/planning/faqs.cfm" rel="noopener">Johnston County planning FAQ</a>).</p>
+<p>The same FAQ points owners to the county flood plain map and the NC Flood Risk Information System for flood
+zones. Planning's number is (919) 989-5150. If you're unsure whether your project needs a land use permit, call
+before you start.</p>
 <h2>Willow Spring rules FAQ</h2>
 <h3>How do I tell whether my Willow Spring address is in Wake or Johnston County?</h3>
 <p>Use Wake County's iMAPS &quot;Jurisdiction&quot; lookup, or Johnston County's online GIS map.</p>
@@ -845,12 +903,56 @@ and any HOA covenants still govern. We'll sort out which apply to your specific 
 <p>Wake County exempts fences that mainly enclose the perimeter of a lot, unless the property is in a special flood hazard area.</p>
 <h3>How close to the property line can I build in Johnston County?</h3>
 <p>The county has no fence setback rule, but recommends staying 1 to 2 feet inside the line.</p>
+<h2>Choosing a fence company in Willow Spring: what to ask</h2>
+<p>Bring these questions to any fence pro you talk to, including the one we connect you with. Good answers
+show they know how Willow Spring works.</p>
+<ol class="prose-list">
+  <li><strong>"Which county or town covers my lot?"</strong> They should check iMAPS or the
+      <a href="https://www.johnstonnc.gov/gis" rel="noopener">Johnston County GIS map</a>, not just the mailing address.</li>
+  <li><strong>"Is any part of the fence line in a flood area?"</strong> On the Wake side, the permit exemption
+      does not cover special flood hazard areas. On the Johnston side, the flood map is the place to check.</li>
+  <li><strong>"Who calls NC 811, and when?"</strong> See the 811 section below.</li>
+  <li><strong>"Where is my property line?"</strong> For a fence near a neighbor, look at your recorded plat or
+      a survey before any posts go in. On the Johnston side, ask about staying 1 to 2 feet inside the line.</li>
+  <li><strong>"What does the written estimate include?"</strong> Ask for the total feet of fence, the height, the
+      material, the number and width of gates, removal of any old fence, and cleanup.</li>
+  <li><strong>"How wide should the gates be?"</strong> On a bigger lot, think about a mower, a trailer, or a truck
+      that needs to get into the yard.</li>
+  <li><strong>"How will you set posts in our clay?"</strong> See <a href="../blog/piedmont-red-clay-fence-posts/">why red clay
+      eats fence posts</a>.</li>
+</ol>
+<h2>Before anyone digs: call NC 811</h2>
+<p>NC 811 says to contact 811, or 1-800-632-4949, three working days before you plan to dig. The service marks
+publicly managed underground lines for free. It does not mark private lines on private property
+(<a href="https://nc811.org/" rel="noopener">NC 811</a>). North Carolina's underground damage
+prevention law is in <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">G.S. Chapter 87, Article 8A</a>.</p>
+<h2>HOA neighborhoods in Willow Spring</h2>
+<p>Some Willow Spring streets are in planned communities with an HOA. North Carolina's Planned Community Act lists
+the powers an HOA can have, including adopting rules for the community
+(<a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47F/GS_47F-3-102.html" rel="noopener">G.S. 47F-3-102</a>). Your covenants can limit height, style, color, or where the
+fence goes. Get written approval before work starts. Our <a href="../blog/hoa-fence-approval-fuquay-varina/">HOA fence
+approval guide</a> explains the usual steps. The decision is up to your HOA.</p>
 <h2>Bigger lots, different projects</h2>
 <p>Yards out here tend to run larger than in-town lots, which changes what makes sense. Fencing an acre is a
 different conversation from fencing a quarter-acre backyard. On a long line, <a href="../blog/chain-link-fence-southern-wake/">chain link can still make sense in southern Wake</a> when cost per foot matters more than a solid wall, and a partial enclosure around the area you use is often smarter than ringing the whole property. Before you decide how much of a large Willow Spring lot to fence, see <a href="../blog/fence-cost-factors-fuquay-varina/">what affects fence cost in Fuquay-Varina</a> for how length, gates, and the ground change the job.</p>
+<p>For the full county-by-county rules, including easements and drainage, read our
+<a href="../blog/willow-spring-fence-rules/">Willow Spring fence rules guide</a>.</p>
 <h2>Fence types for Willow Spring homes</h2>
 <p>Vinyl, wood privacy, aluminum and pool-code fencing, and chain link. The same Piedmont red clay applies
-out here, so the same care with post drainage does too.</p>
+out here, so the same care with post drainage does too. This page is homeowner information, not legal advice.</p>
+<h2>Sources</h2>
+<ul class="prose-list">
+  <li><a href="https://www.johnstonnc.gov/happ/content.cfm?pageid=Towns" rel="noopener">Johnston County: Towns</a></li>
+  <li><a href="https://www.wake.gov/departments-government/planning-and-development-services/about-pds" rel="noopener">Wake County: About Planning, Development and Inspections</a></li>
+  <li><a href="https://maps.raleighnc.gov/iMAPS/" rel="noopener">Wake County iMAPS</a></li>
+  <li><a href="https://www.wake.gov/departments-government/planning-development-inspections/planning/planwake-comprehensive-plan/planwake-unified-development-ordinance" rel="noopener">Wake County Unified Development Ordinance</a></li>
+  <li><a href="https://www.johnstonnc.gov/planning/content.cfm?pageid=58" rel="noopener">Johnston County: building permits</a></li>
+  <li><a href="https://www.johnstonnc.gov/planning/faqs.cfm" rel="noopener">Johnston County planning FAQ</a></li>
+  <li><a href="https://www.johnstonnc.gov/gis" rel="noopener">Johnston County GIS</a></li>
+  <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
+  <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">N.C. G.S. Chapter 87, Article 8A</a></li>
+  <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47F/GS_47F-3-102.html" rel="noopener">N.C. G.S. 47F-3-102</a></li>
+</ul>
 """, "No town government in Willow Spring, so county rules usually apply. Check your county, see permit basics, and get matched with a local fence pro."),
 
 "garner": ("""
@@ -973,6 +1075,7 @@ SERVICE_RELATED = {
 AREA_RELATED = {
     "fuquay-varina": [
         ("blog/fence-height-limits-fuquay-varina/", "Fence height limits"),
+        ("services/aluminum-pool-fences.html", "Pool fence rules"),
         ("faq.html", "Fence FAQ"),
         ("blog/fence-permit-fuquay-varina/", "Fence permit guide"),
         ("blog/hoa-fence-approval-fuquay-varina/", "HOA approval"),
@@ -981,6 +1084,7 @@ AREA_RELATED = {
     ],
     "holly-springs": [
         ("blog/holly-springs-new-build-fence/", "New construction fences"),
+        ("services/aluminum-pool-fences.html", "Pool fence rules"),
         ("blog/fence-permit-rules-southern-wake-towns/", "Fence permits by town"),
         ("blog/hoa-fence-approval-fuquay-varina/", "HOA fence approval"),
         ("blog/piedmont-red-clay-fence-posts/", "Red clay fence posts"),
@@ -1026,7 +1130,7 @@ def service_page(slug, nav_name, head_name):
     return (head(title, desc, canon, 1, svc_ld + bc_ld) + header(1) + nav +
             f'<main><section class="hero hero-inner"><div class="container hero-content">'
             f'<p class="hero-eyebrow">{CITY}, {STATE}</p><h1>{head_name} in {CITY}</h1>'
-            f'<p class="hero-sub">Serving {CITY} and nearby. We check this town\'s ordinance and this town\'s soil before we quote.</p>'
+            f'<p class="hero-sub">Serving {CITY} and nearby. We connect you with an independent local fence pro, and we link this town\'s rules so you know what applies.</p>'
             f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>'
             f'<a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a></div>'
             f'</div></section><section class="section"><div class="container prose">{body}'
@@ -2122,7 +2226,7 @@ Each row comes from the town or county page linked in its section below. Rules c
 
 ## How do I know which rules cover my lot?
 
-Your mailing address can fool you. Fuquay-Varina's zip code, 27526, reaches well past town limits, and part of it is in Harnett County. A "Willow Spring" address can be in Wake County or Johnston County.
+Your mailing address can fool you. Fuquay-Varina's zip code, 27526, reaches well past town limits, and part of it is in Harnett County. A "Willow Spring" address can be in Wake County or Johnston County, as our [Willow Spring area page](/areas/willow-spring.html) explains.
 
 Start with the parcel. In Wake County, the [iMAPS](https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information) property search shows a "Jurisdiction" line that names the office in charge. Your tax bill and your plat help too. A plat is the recorded map of your lot, and it shows property lines and easements.
 
@@ -2376,9 +2480,9 @@ Fuquay-Varina rules include a 2-inch clearance at grade for drainage so rainwate
 
 ## Bigger lots, where the length adds up
 
-On a small backyard, the price gap may not decide the material. On a bigger lot it often does, because fencing an acre is a different conversation from fencing a quarter-acre backyard, and cost per foot starts to decide the plan. You see that on larger lots in the ETJ, the area just outside Fuquay-Varina town limits that still follows town zoning, and out toward the Harnett County line. A fence around just the area you use is often smarter than ringing the whole property.
+On a small backyard, the price gap may not decide the material. On a bigger lot it often does, because fencing an acre is a different conversation from fencing a quarter-acre backyard, and cost per foot starts to decide the plan. You see that on larger lots in the ETJ, the area just outside Fuquay-Varina town limits that still follows town zoning, and out toward the Harnett County line. A fence around just the area you use is often smarter than ringing the whole property. On a big lot in Willow Spring, county rules usually apply instead of a town's, and our [Willow Spring area page](/areas/willow-spring.html) explains how to check.
 
-In Holly Springs, coated chain link can be a practical first fence for pets while the landscaping fills in, and HOA rules decide whether it can stay long term. See our [Holly Springs area page](/areas/holly-springs.html) and, for a bare new yard, our [new-build fence guide](/blog/holly-springs-new-build-fence/). Our [chain link fence page](/services/chain-link-fences.html) covers the install, and our [Fuquay-Varina area page](/areas/fuquay-varina.html) shows why two homes with the same address can follow different rules. Zip code 27526 spreads across Wake County and Harnett County, so check the lot rather than the city on the mail.
+In Holly Springs, coated chain link can be a practical first fence for pets while the landscaping fills in, and HOA rules decide whether it can stay long term. See our [Holly Springs area page](/areas/holly-springs.html) and, for a bare new yard, our [new-build fence guide](/blog/holly-springs-new-build-fence/). Our [chain link fence page](/services/chain-link-fences.html) covers the Town's chain link rules, and our [Fuquay-Varina area page](/areas/fuquay-varina.html) shows why two homes with the same address can follow different rules. Zip code 27526 spreads across Wake County and Harnett County, so check the lot rather than the city on the mail.
 
 ## Usually less per foot than wood or vinyl
 
