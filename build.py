@@ -494,7 +494,7 @@ Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, 
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina: fence FAQ</a></li>
   <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
 </ul>
-""", "Aluminum pool fence installation in Fuquay-Varina, NC, with the NC pool barrier rules in effect now: 48-inch height, gap limits, and self-closing gates."),
+""", "NC pool barrier basics for an aluminum pool fence in Fuquay-Varina: 48 inches tall, no gap a 4-inch ball fits through, self-closing gates. Sources linked."),
 
 "chain-link-fences": ("""
 <h2>Chain link &mdash; the practical option</h2>
@@ -851,7 +851,7 @@ different conversation from fencing a quarter-acre backyard. On a long line, <a 
 <h2>Fence types for Willow Spring homes</h2>
 <p>Vinyl, wood privacy, aluminum and pool-code fencing, and chain link. The same Piedmont red clay applies
 out here, so the same care with post drainage does too.</p>
-""", "Fence installation in Willow Spring, NC 27592. Larger lots in Wake and Johnston counties. Vinyl, wood, aluminum, and chain link. Free estimates."),
+""", "No town government in Willow Spring, so county rules usually apply. Check your county, see permit basics, and get matched with a local fence pro."),
 
 "garner": ("""
 <h2>Fence installation in Garner, NC</h2>
@@ -939,7 +939,7 @@ FAQS = [
 SERVICE_TITLES = {
     "vinyl-fences": "Vinyl Fence Installation in Fuquay-Varina, NC",
     "wood-privacy-fences": "Wood Privacy Fences in Fuquay-Varina, NC",
-    "aluminum-pool-fences": "Aluminum Pool Fences in Fuquay-Varina, NC",
+    "aluminum-pool-fences": "Aluminum Pool Fences in Fuquay-Varina: NC Code Basics",
     "chain-link-fences": "Chain Link Fences in Fuquay-Varina, NC",
 }
 SERVICE_RELATED = {
@@ -1110,9 +1110,14 @@ def _faqpage_ld(pairs):
         ],
     })
 
+# Per-area title overrides. Searchers want a fence company; the title says we help them find one.
+AREA_TITLES = {
+    "willow-spring": "Find a Willow Spring, NC Fence Company: Rules + Free Quotes",
+}
+
 def area_page(slug, name, zipc):
     body, desc = AREA_BODY[slug]
-    title = f"Fence Company in {name}, {STATE} | {BRAND}"
+    title = AREA_TITLES.get(slug, f"Fence Company in {name}, {STATE} | {BRAND}")
     canon = f"{BASE}/areas/{slug}.html"
     nav, bc_ld = crumbs(1, [("Service Area", None), (name, None)], canon)
     faqs = AREA_FAQS.get(slug) or []
@@ -2266,8 +2271,8 @@ No. Get the HOA answer in writing, and still follow the county or town that the 
     },
     {
         "slug": "fence-height-limits-fuquay-varina",
-        "meta_title": "Fence Height Limits in Fuquay-Varina",
-        "meta_desc": "Fence height in Fuquay-Varina: 4 feet in front, 6 feet on the side and back in town, and no Town cap in the ETJ.",
+        "meta_title": "Fuquay-Varina Fence Height Limits: 4 ft Front, 6 ft Back",
+        "meta_desc": "How tall can a fence be in Fuquay-Varina? In town: 4 ft in front (not solid), 6 ft on the side and back. ETJ rules differ. Town sources linked.",
         "h1": "Fence Height Limits in Fuquay-Varina",
         "date": "2026-10-26",
         "updated": "2026-11-16",
@@ -2606,8 +2611,8 @@ No. Only your HOA can approve your fence. A fence company can help you understan
     },
     {
         "slug": 'fence-permit-fuquay-varina',
-        "meta_title": 'Do You Need a Fence Permit in Fuquay-Varina, NC?',
-        "meta_desc": "Do you need a fence permit in Fuquay-Varina? Usually not, but height rules, your HOA, and the Harnett County side of 27526 still matter. Here's how.",
+        "meta_title": "Fence Permit in Fuquay-Varina, NC? Usually Not. Here's Why",
+        "meta_desc": "The Town says a fence needs no permit in town limits or the ETJ. Height rules, HOA approval, and the Harnett County side of 27526 still matter.",
         "h1": 'Do You Need a Fence Permit in Fuquay-Varina, NC?',
         "date": "2026-09-26",
         "updated": "2026-11-16",
@@ -3071,74 +3076,67 @@ write("images/README.md", """# Open Graph image
 image, which is shown at most 280px wide. Width and height attributes match those pixels.
 """)
 
-# 2026-10-12: every public URL changed (legal wording, schema, titles, descriptions,
-# images, internal links, or the new red-clay post). Article datePublished stays
-# on each post; sitemap lastmod follows the page edit.
+# Article datePublished stays on each post; sitemap lastmod follows the built HTML (see below).
 urls = [("", "1.0"), ("faq.html", "0.6"), ("privacy.html", "0.3"), ("terms.html", "0.3")]
 urls += [(f"services/{s}.html", "0.9") for s, _, _ in SERVICES]
 urls += [(f"areas/{s}.html", "0.9" if s == "fuquay-varina" else "0.7") for s, _, _ in AREAS]
 urls += [("blog/", "0.7")]
 urls += [(f"blog/{p['slug']}/", "0.6") for p in POSTS]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-# Willow Spring fence-rules post, and the pages that link to the height guide, use 2026-11-02.
-# Height-limit edits use 2026-10-26. The chain-link guide keeps 2026-10-19.
-# Older URLs keep the 2026-10-12 sitewide edit.
-LASTMOD_1103 = {
-    "",
-    "blog/fence-permit-rules-southern-wake-towns/",
-    "blog/piedmont-red-clay-fence-posts/",
-    "faq.html",
-    "areas/fuquay-varina.html",
-    "areas/garner.html",
-    "services/aluminum-pool-fences.html",
-    "services/wood-privacy-fences.html",
-    "services/chain-link-fences.html",
-    "blog/holly-springs-new-build-fence/",
-    "areas/holly-springs.html",
-    "areas/angier.html",
-    "areas/willow-spring.html",
-    "privacy.html",
-    "terms.html",
-}
-LASTMOD_1102 = {
-    "",
-    "faq.html",
-    "services/vinyl-fences.html",
-    "services/wood-privacy-fences.html",
-    "blog/willow-spring-fence-rules/",
-}
-LASTMOD_1026 = {
-    "areas/fuquay-varina.html",
-    "areas/willow-spring.html",
-    "areas/angier.html",
-}
-EDITED_LASTMOD = {
-    "services/chain-link-fences.html",
-}
-# 2026-11-16: new fence-cost guide, links to it, and new links to the Willow Spring rules guide.
-LASTMOD_1116 = {
-    "blog/",
-    "blog/fence-cost-factors-fuquay-varina/",
-    "blog/fence-permit-fuquay-varina/",
-    "blog/fence-height-limits-fuquay-varina/",
-    "blog/vinyl-vs-wood-privacy-fuquay-varina/",
-    "blog/chain-link-fence-southern-wake/",
-}
-for u, p in urls:
-    if u in LASTMOD_1116:
-        lastmod = "2026-11-16"
-    elif u in LASTMOD_1103:
-        lastmod = "2026-11-03"
-    elif u in LASTMOD_1102:
-        lastmod = "2026-11-02"
-    elif u in LASTMOD_1026:
-        lastmod = "2026-10-26"
-    elif u in EDITED_LASTMOD:
-        lastmod = "2026-10-19"
+# Sitemap lastmod = the day each page's built HTML last changed.
+# _lastmod.json (repo root) stores a hash and a date per URL. The leading underscore keeps
+# Jekyll from publishing it. A page whose HTML changed since the last build gets today's
+# date (America/New_York). A URL with no entry yet gets the date of the last git commit
+# that touched its HTML, or today if the new build differs from that committed file.
+import hashlib, subprocess, datetime
+try:
+    from zoneinfo import ZoneInfo
+    _today = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+except Exception:
+    _today = datetime.date.today().isoformat()
+_repo = os.path.dirname(os.path.abspath(__file__))
+_manifest_path = os.path.join(_repo, "_lastmod.json")
+try:
+    with open(_manifest_path, encoding="utf-8") as _f:
+        _manifest = json.load(_f)
+except (OSError, ValueError):
+    _manifest = {}
+
+def _page_file(u):
+    if u == "" or u.endswith("/"):
+        return u + "index.html"
+    return u
+
+def _git(*args):
+    try:
+        return subprocess.run(["git", "-C", _repo, *args], capture_output=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+def _lastmod_for(u):
+    rel = _page_file(u)
+    with open(os.path.join(OUT, rel), "rb") as _f:
+        built = _f.read()
+    digest = hashlib.sha256(built).hexdigest()
+    entry = _manifest.get(u)
+    if entry and entry.get("sha256") == digest:
+        return entry["date"]
+    if entry:
+        date = _today
     else:
-        lastmod = "2026-10-12"
+        committed = _git("show", f"HEAD:{rel}")
+        stamp = (_git("log", "-1", "--format=%cs", "--", rel) or b"").decode().strip()
+        date = stamp if (committed == built and stamp) else _today
+    _manifest[u] = {"sha256": digest, "date": date}
+    return date
+
+for u, p in urls:
+    lastmod = _lastmod_for(u)
     sm += f'  <url><loc>{BASE}/{u}</loc><lastmod>{lastmod}</lastmod><priority>{p}</priority></url>\n'
 write("sitemap.xml", sm + "</urlset>\n")
+with open(_manifest_path, "w", encoding="utf-8") as _f:
+    json.dump({u: _manifest[u] for u, _ in urls}, _f, indent=1, sort_keys=True)
+    _f.write("\n")
 
 # GitHub Pages serves the repo root. OUT stays site/ so a build can never rmtree
 # the repo (and .git). Mirror the generated files up, without deleting files the
