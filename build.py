@@ -28,10 +28,10 @@ INDEXNOW_KEY = "a71fcdfabfa286138f9794efd2bc1478"
 BIZ_ID = f"{BASE}/#business"
 
 SERVICES = [
-    ("vinyl-fences",           "Vinyl Fences",                    "Vinyl Fence Installation"),
-    ("wood-privacy-fences",    "Wood &amp; Privacy Fences",       "Wood &amp; Privacy Fence Installation"),
-    ("aluminum-pool-fences",   "Aluminum &amp; Pool-Code Fences", "Aluminum &amp; Pool-Code Fence Installation"),
-    ("chain-link-fences",      "Chain Link Fences",               "Chain Link Fence Installation"),
+    ("vinyl-fences",           "Vinyl Fences",                    "Vinyl Fence Installation Quotes"),
+    ("wood-privacy-fences",    "Wood &amp; Privacy Fences",       "Wood &amp; Privacy Fence Installation Quotes"),
+    ("aluminum-pool-fences",   "Aluminum &amp; Pool-Code Fences", "Aluminum &amp; Pool-Code Fence Installation Quotes"),
+    ("chain-link-fences",      "Chain Link Fences",               "Chain Link Fence Installation Quotes"),
 ]
 AREAS = [
     ("fuquay-varina", "Fuquay-Varina", "27526"),
@@ -105,7 +105,7 @@ def header(depth):
     return f"""<header class="site-header" id="top">
 <div class="container header-inner">
   <a class="brand" href="{home}" aria-label="{BRAND} home">{MARK}
-    <span class="brand-text"><span class="brand-line1">{BRAND_L1}</span><span class="brand-line2">{BRAND_L2}</span></span></a>
+    <span class="brand-text"><span class="brand-line1">{BRAND_L1}</span> <span class="brand-line2">{BRAND_L2}</span></span></a>
   <nav class="main-nav" aria-label="Primary">
     <a href="{up}services/vinyl-fences.html">Vinyl</a>
     <a href="{up}services/wood-privacy-fences.html">Wood</a>
@@ -167,8 +167,10 @@ def crumbs(depth, trail, current_url=None):
         name = json.dumps(it["name"], ensure_ascii=False)
         url = json.dumps(it["url"], ensure_ascii=False)
         li.append(f'{{"@type":"ListItem","position":{i},"name":{name},"item":{url}}}')
+    # A list-level name keeps Search Console from labeling the list "Unnamed item".
+    list_name = json.dumps(f'{kept[-1]["name"]} breadcrumbs', ensure_ascii=False)
     ld = ('<script type="application/ld+json">{"@context":"https://schema.org",'
-          '"@type":"BreadcrumbList","itemListElement":[' + ",".join(li) + ']}</script>')
+          '"@type":"BreadcrumbList","name":' + list_name + ',"itemListElement":[' + ",".join(li) + ']}</script>')
     return nav, ld
 
 def _form_anchor(page_source):
@@ -251,7 +253,7 @@ def footer(depth):
 <div class="container footer-inner">
   <div class="footer-brand">
     <span class="brand-text"><span class="brand-line1">{BRAND_L1}</span><span class="brand-line2">{BRAND_L2}</span></span>
-    <p class="footer-tag">Residential fence installation for {CITY} and southern Wake County.</p>
+    <p class="footer-tag">We connect {CITY} and southern Wake County homeowners with independent local fence pros. We don't build fences.</p>
   </div>
   <div class="footer-col"><h2 class="footer-h">Contact</h2>
     <p><a data-call href="tel:{PHONE_TEL}">{PHONE_TEXT}</a></p>
@@ -266,7 +268,7 @@ def footer(depth):
   <p><a href="{up}privacy.html">Privacy Policy</a> &middot; <a href="{up}terms.html">Terms</a></p>
 </div></div>
 </footer>
-<a class="mobile-call-bar" data-call href="tel:{PHONE_TEL}" aria-label="Call {BRAND}">{PHONE_SVG} Call {PHONE_TEXT}</a>
+<a class="mobile-call-bar" data-call href="tel:{PHONE_TEL}">{PHONE_SVG} Call {PHONE_TEXT}</a>
 <script src="{up}main.js" defer></script>
 </body></html>
 """
@@ -296,7 +298,7 @@ def biz_ld():
 "image":"{BASE}/images/og-image.jpg","priceRange":"$$",
 "description":"Free fence estimates in {CITY}, NC and southern Wake County, connecting homeowners with an independent local fence contractor. Vinyl, wood privacy, aluminum pool and chain link fencing.",
 "areaServed":[{areas}],
-"hasOfferCatalog":{{"@type":"OfferCatalog","name":"Fence Installation Services","itemListElement":[{offers}]}}}}
+"hasOfferCatalog":{{"@type":"OfferCatalog","name":"Fence Quotes from Independent Local Pros","itemListElement":[{offers}]}}}}
 </script>"""
 
 OG_ALT = "White vinyl privacy fence with square posts along a green backyard lawn"
@@ -341,7 +343,7 @@ def cta_band():
       <p class="eyebrow">Free Estimate</p>
       <h2 id="mid-cta-heading">Ready for a free fence estimate?</h2>
       <p>Tell us the street address, including the ZIP, and a little about the project.
-         We'll follow up to schedule a no-obligation visit.</p>
+         We'll follow up and connect you with a local fence pro for a no-obligation visit.</p>
     </div>
     <div class="cta-actions">{cta_actions("btn-lg")}</div>
   </div>
@@ -365,77 +367,94 @@ def write(path, content):
 
 SERVICE_BODY = {
 "vinyl-fences": ("""
-<h2>Why vinyl works well in Fuquay-Varina</h2>
-<p>Vinyl is the most-requested fence material around Fuquay-Varina, and the reason is maintenance. Central
-North Carolina gets about <strong>47 inches of rain a year</strong> across roughly 105 rainy days, with
-humidity that stays uncomfortable from June into September. Wood in that climate needs staining and
-sealing on a cycle. Vinyl does not &mdash; no painting, no staining, no rot.</p>
-<h2>What nobody tells you about white vinyl here: red clay</h2>
-<p>Our soil is <strong>Cecil series</strong> &mdash; North Carolina's official state soil &mdash; and it is
-iron-rich. When rain hits bare clay it splashes upward, and the iron oxide in it <em>chemically bonds</em>
-to surfaces rather than sitting on top like ordinary dirt. That is why the bottom 12 to 18 inches of a
-white vinyl fence is the first part to discolor, especially along a new-construction lot or a mulch bed
-where soil is still exposed.</p>
-<p>Two things fix it, and neither is a pressure washer on full blast:</p>
+<h2>Why people pick vinyl in Fuquay-Varina</h2>
+<p>Most people who pick vinyl are picking less upkeep. The area gets about <strong>46 inches of rain a year</strong>,
+and July's normal high is about 91&deg;F, based on 1991&ndash;2020 normals for Raleigh-Durham
+(<a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh</a>).
+Wood in a wet, hot climate needs stain and sealer on a schedule. Vinyl doesn't need paint or stain.</p>
+<h2>White vinyl and red clay</h2>
+<p>North Carolina's state soil is Cecil, a red Piedmont soil
+(<a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">NC state soil guide</a>).
+Its red color comes from iron, and the clay sits under a sandy top layer about 8 inches deep
+(<a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA Cecil soil series</a>).
+When rain splashes bare clay onto a white fence, the bottom of the fence is the first part to look orange,
+most of all on a new lot or next to a mulch bed where soil is still bare.</p>
+<p>Two habits help:</p>
 <ul class="prose-list">
-  <li><strong>Get something growing along the fence line.</strong> Grass or mulch stops the splash at the
-      source. This prevents more staining than any cleaning product removes.</li>
-  <li><strong>Clean it with the right chemistry, not high pressure.</strong> Vinyl is non-porous, so the
-      stain sits at the surface and lifts with the correct cleaner. High PSI can scar the panel and force
-      water into joints.</li>
+  <li><strong>Get something growing along the fence line.</strong> Grass or mulch cuts down on splash.</li>
+  <li><strong>Use a cleaner made for vinyl, not a pressure washer on full blast.</strong> Check the fence maker's
+      care guide first. High pressure can scar some panels.</li>
 </ul>
-<p>And a local timing note: <strong>pine pollen peaks from late March into early April</strong> here. Every
-white fence in town looks dirty for a few weeks. Wash after the pollen drops, not during.</p>
+<p>Pine pollen also coats fences in spring. Wash after it drops, not during.</p>
 <h2>Vinyl styles to choose from</h2>
 <ul class="prose-list">
-  <li><strong>Vinyl privacy</strong> &mdash; 6 ft solid panels, the standard choice for backyards in town limits</li>
-  <li><strong>Vinyl picket</strong> &mdash; a better fit for the older streets near the historic districts</li>
+  <li><strong>Vinyl privacy</strong> &mdash; solid panels, a common pick for backyards</li>
+  <li><strong>Vinyl picket</strong> &mdash; an open style that can work in a front yard</li>
   <li><strong>Semi-privacy and lattice-top</strong> &mdash; privacy with some light through</li>
 </ul>
-<p>A 6-foot solid panel is a common backyard choice inside Fuquay-Varina town limits. Front yards, corner lots, and the ETJ use different height rules. Those are in our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p>
-<p>Ask about UV-inhibited formulations. With <strong>216 sunny days</strong> and about 35 days over 90&deg;F
-a year, a south- or west-facing run takes noticeably more sun than the same fence on the north side.</p>
-""", "Vinyl fence installation in Fuquay-Varina, NC. Low-maintenance privacy and picket vinyl built for Piedmont humidity, red clay and sun. Free estimates."),
+<p>Inside Fuquay-Varina town limits, a side or rear fence can be up to 6 feet. A front yard fence can be up to
+4 feet and can't be solid (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
+Corner lots and the ETJ are in our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.
+An HOA can be stricter, so get its approval in writing first.</p>
+<p>A long run that faces south or west gets more sun than one on the north side. Ask the fence pro whether
+the vinyl has UV protection and what the maker's warranty covers.</p>
+<h2>Sources</h2>
+<ul class="prose-list">
+  <li><a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh, 1991&ndash;2020 climate normals (Raleigh-Durham)</a></li>
+  <li><a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">Soil Science Society of America, North Carolina state soil booklet</a></li>
+  <li><a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA NRCS, Cecil soil series description</a></li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+</ul>
+""", "Vinyl fences in Fuquay-Varina, NC: privacy and picket styles, red clay stains, and sun. Get matched with an independent local fence pro. Free quotes."),
 
 "wood-privacy-fences": ("""
-<h2>Wood privacy fencing, built for Piedmont conditions</h2>
-<p>A wood privacy fence is still the most common request in Fuquay-Varina backyards, and done properly it
-holds up well here. Done carelessly it does not &mdash; and the failure points in central North Carolina
-are specific.</p>
-<h2>What actually breaks a wood fence here</h2>
+<h2>Wood privacy fences in Piedmont conditions</h2>
+<p>A wood privacy fence is a common backyard pick in Fuquay-Varina. Done well, it can hold up here. Done
+carelessly, it fails in a few predictable places.</p>
+<h2>What wears out a wood fence here</h2>
 <ul class="prose-list">
-  <li><strong>Humidity and 47 inches of rain a year.</strong> The north-facing side of a board fence stays
-      damp longest and mildews first. Pressure-treated or naturally rot-resistant species in ground contact
-      is not optional in this climate.</li>
+  <li><strong>Rain and humidity.</strong> The area gets about 46 inches of rain a year, based on 1991&ndash;2020
+      normals for Raleigh-Durham (<a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh</a>).
+      A shaded side of a board fence can stay damp longer and grow mildew. Posts in the ground should be
+      treated for ground contact, often labeled UC4A
+      (<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>).</li>
   <li><strong>Ground contact.</strong> Inside town limits, Fuquay-Varina's ordinance calls for a <strong>2-inch
-      minimum clearance</strong> between the bottom of most fences and finished grade, so stormwater can drain
+      clearance</strong> between the bottom of most fences and the ground, so stormwater can drain. In the ETJ,
+      the 2-inch gap applies to privacy fences
       (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance</a>, <a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). That gap also keeps the bottom
-      board from sitting in wet soil.</li>
-  <li><strong>Freeze-thaw ratcheting.</strong> We average a January low near 30&deg;F but only about 3
-      inches of snow. That means dozens of shallow freeze-thaw cycles a season rather than one deep freeze.
-      In high-clay soil that cycling works a post loose over time &mdash; arguably harder on a fence than a
-      northern winter.</li>
-  <li><strong>Native subterranean termites</strong> are a year-round concern statewide. Any untreated wood
-      in ground contact is at risk.</li>
+      board out of wet soil.</li>
+  <li><strong>Freeze and thaw.</strong> January's normal low is about 32&deg;F, and the area averages about 5 inches
+      of snow a year (<a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">NWS Raleigh</a>).
+      Nights near freezing mean wet clay can freeze and thaw many times in a winter, which can work a post loose.</li>
+  <li><strong>Termites and rot.</strong> Untreated wood in the ground breaks down faster. Treatment for ground
+      contact slows rot and insect damage, but it can't save a post that sits in a wet hole.</li>
 </ul>
-<p>The 2-inch gap and the 6-foot side and rear cap are town-limits rules. Front yards, corner lots, and the ETJ are different. See our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p>
-<h2>Posts are where the job is won or lost</h2>
-<p>Under about eight inches of friendly sandy loam, Fuquay-Varina is <strong>dense red clay</strong> &mdash;
-35 to 70 percent clay content. Essentially every post hole in this town is a clay hole. A few consequences
-worth knowing before you compare quotes:</p>
+<p>Inside town limits, side and rear fences can be up to 6 feet. In the ETJ, the Town sets no side or rear
+height cap. Front yards and corner lots are different. See our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p>
+<h2>Posts make or break the fence</h2>
+<p>Cecil, a common soil here, has a sandy top layer about 8 inches deep. Below that is red clay, listed at
+<strong>35 to 70 percent clay</strong> (<a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA Cecil soil series</a>).
+Many post holes in town end up in clay. A few things to know before you compare quotes:</p>
 <ul class="prose-list">
-  <li><strong>Auger refusal is normal.</strong> Our clay formed over weathered rock, so on slopes and eroded
-      lots a hole or two in a run will hit saprolite. That is the ground, not a bad crew.</li>
-  <li><strong>A clay hole holds water.</strong> Gravel at the base and a concrete collar crowned to shed
-      water away from the post are what keep the post from sitting in a bathtub.</li>
-  <li><strong>New-construction lots are different.</strong> On recently built lots the native soil profile
-      has been stripped, graded and compacted, so we're working in disturbed subsoil &mdash; denser and less
-      predictable than an established yard.</li>
+  <li><strong>Some holes hit hard ground.</strong> Cecil formed from weathered rock, so a hole on a slope or
+      eroded lot can hit harder material.</li>
+  <li><strong>A clay hole holds water.</strong> Gravel at the base and a concrete top crowned to shed water
+      help keep the post from sitting in a puddle. Our <a href="../blog/piedmont-red-clay-fence-posts/">red clay guide</a> explains why.</li>
+  <li><strong>New-construction lots are different.</strong> Builders often strip, grade, and pack the soil, so
+      a new lot can be denser and less predictable than an older yard.</li>
 </ul>
-<p>Industry practice in this soil is roughly <strong>one third of post length below grade</strong> &mdash;
-about 24 to 36 inches for a 6-foot fence. That is a practice standard, not a code requirement. Fuquay-Varina
-does not require a permit for a fence inside town limits or the ETJ (<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>).</p>
-""", "Wood privacy fence installation in Fuquay-Varina, NC. Board-on-board and shadowbox privacy fencing set properly in Piedmont red clay. Free estimates."),
+<p>A common practice is to bury about <strong>one third of the post</strong>, often about 24 to 36 inches for a
+6-foot fence. That is common practice, not a code rule. Fuquay-Varina does not require a permit for a fence
+inside town limits or the ETJ (<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>).</p>
+<h2>Sources</h2>
+<ul class="prose-list">
+  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+  <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>
+  <li><a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh, 1991&ndash;2020 climate normals (Raleigh-Durham)</a></li>
+  <li><a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA NRCS, Cecil soil series description</a></li>
+  <li><a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service, Guidelines for selection and use of pressure-treated wood</a></li>
+</ul>
+""", "Wood privacy fences in Fuquay-Varina, NC: board-on-board, shadowbox, and posts in red clay. Get matched with a local fence pro. Free quotes."),
 
 "aluminum-pool-fences": ("""
 <h2>Aluminum fencing for pools and open yards</h2>
@@ -498,17 +517,18 @@ Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, 
 
 "chain-link-fences": ("""
 <h2>Chain link &mdash; the practical option</h2>
-<p>When the job is containing a dog, marking a property line, or enclosing a large back lot on a budget,
-chain link still does it better per dollar than anything else. Galvanized or black vinyl-coated, and the
-coated version disappears against a treeline far better than most people expect.</p>
+<p>When the job is keeping a dog in, marking a property line, or closing in a large back lot on a budget,
+chain link is a common pick. It comes galvanized (silver) or with a black or green coating, and the coated
+kind blends in better against trees and grass.</p>
 <h2>What Fuquay-Varina's ordinance says about chain link specifically</h2>
 <p>The Town's Land Development Ordinance calls chain link out by name. Inside the corporate limits,
 <strong>chain link must be coated in black or green</strong>. In a nonresidential front yard it is not allowed
 at all (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance, fence section</a>; full ordinance on the Town's
 <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>).</p>
-<p>Out in the <strong>ETJ</strong>, the rules loosen considerably: the ordinance states that no fence
-material is prohibited and there is no maximum height in side and rear yards. Same mailing address,
-different rules. Check which one covers your lot before anyone quotes the job.</p>
+<p>Out in the <strong>ETJ</strong>, the rules loosen: the ordinance says no fence material is prohibited, and
+there is no maximum height in side and rear yards
+(<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance, Sec. 9-1303</a>).
+Same mailing address, different rules. Check which one covers your lot before anyone quotes the job.</p>
 <h2>Chain link in Angier and Willow Spring</h2>
 <p>Chain link rules change once you leave Fuquay-Varina. Inside Angier's town limits, a fence needs a land use
 permit. The Town's fence table also says which materials can go in each yard. Ask Angier Planning about chain link
@@ -525,11 +545,18 @@ Willow Spring has no town government. Wake County or Johnston County rules usual
 </ul>
 <p>Dogs, bigger lots, budget, airflow, and black or green coated chain link versus
 galvanized are covered in <a href="../blog/chain-link-fence-southern-wake/">when chain link still makes sense in southern Wake</a>.</p>
-<p>Other Town details still apply. The finished side faces out, and the Town's fence FAQ says to keep a fence
-at least 3 inches inside the property line so there's no boundary dispute later
-(<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). The ordinance's 2-inch ground gap does not apply to chain link inside town
-limits.</p>
-""", "Chain link fence installation in Fuquay-Varina, NC. Galvanized and black vinyl-coated chain link for pets, property lines and large lots. Free estimates."),
+<p>Other Town details still apply. The ordinance says the finished side faces out, and the Town's fence FAQ
+says to keep a fence at least 3 inches from the property line
+(<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). Inside town limits, the
+ordinance's 2-inch ground gap does not apply to chain link
+(<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Sec. 9-1303</a>).</p>
+<h2>Sources</h2>
+<ul class="prose-list">
+  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+  <li><a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">Town of Fuquay-Varina document downloads (full ordinance)</a></li>
+  <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>
+</ul>
+""", "Chain link fences in Fuquay-Varina, NC: black or green coating in town limits, ETJ rules, and uses. Get matched with a local fence pro. Free quotes."),
 }
 
 AREA_BODY = {
@@ -626,10 +653,10 @@ depot.</p>
   <li><a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">Wake County: iMAPS</a></li>
   <li><a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a></li>
 </ul>
-""", "Fence installation in Fuquay-Varina, NC 27526. Serving Fuquay-Varina — Town 6-ft ordinance, ETJ rules, HOA approvals and Piedmont red clay. Free estimates."),
+""", "Get matched with a local fence pro in Fuquay-Varina, NC 27526. Town 6-ft limit, ETJ rules, HOA approval, and red clay, with Town sources. Free quotes."),
 
 "holly-springs": ("""
-<h2>Fence installation in Holly Springs, NC</h2>
+<h2>Fences in Holly Springs, NC</h2>
 <p>Holly Springs sits about five miles northwest of Fuquay-Varina, and it is growing fast. The U.S. Census
 Bureau counted <strong>41,239</strong> people here in 2020 and estimates about <strong>50,288</strong> in 2025
 (<a href="https://www.census.gov/quickfacts/fact/table/hollyspringstownnorthcarolina/POP060210" rel="noopener">Census QuickFacts</a>). A lot of new homes means a lot of bare
@@ -733,7 +760,7 @@ link. A newer house here may come with a bare backyard when the builder didn't i
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
   <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">N.C. General Statutes, Chapter 87, Article 8A (G.S. 87-122)</a></li>
 </ul>
-""", "Fence installation in Holly Springs, NC 27540. Town height limits, corner-lot and easement rules, and HOA steps, with sources. Free estimates."),
+""", "Get matched with a local fence pro in Holly Springs, NC 27540. Town height limits, corner-lot and easement rules, and HOA steps, with sources."),
 
 "angier": ("""
 <h2>Fences in Angier, NC</h2>
@@ -856,7 +883,7 @@ independent local fence pro, and they are free.</p>
   <li><a href="https://www.census.gov/quickfacts/angiertownnorthcarolina" rel="noopener">U.S. Census Bureau QuickFacts: Angier town</a></li>
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
 </ul>
-""", "Fence installation in Angier, NC 27501: the Town's land use permit, 4- and 6-foot limits, easements, and Harnett County basics. Free estimates."),
+""", "Get matched with a local fence pro in Angier, NC 27501. The Town's land use permit, 4- and 6-foot limits, easements, and Harnett County basics."),
 
 "willow-spring": ("""
 <h2>Fences in Willow Spring, NC</h2>
@@ -956,7 +983,7 @@ out here, so the same care with post drainage does too. This page is homeowner i
 """, "No town government in Willow Spring, so county rules usually apply. Check your county, see permit basics, and get matched with a local fence pro."),
 
 "garner": ("""
-<h2>Fence installation in Garner, NC</h2>
+<h2>Fences in Garner, NC</h2>
 <p>Garner sits northeast of Fuquay-Varina on the southern edge of Raleigh, in zip code
 <strong>27529</strong>. It is its own town, so Fuquay-Varina's fence rules do not carry over. Here is what
 the Town of Garner posts about residential fences (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>).</p>
@@ -968,7 +995,7 @@ Fuquay-Varina, where the Town says a fence needs no permit.</p>
 <h2>How tall can a fence be in Garner?</h2>
 <p>Garner sorts fences into two kinds. A <strong>solid</strong> fence is a privacy-style fence, or any fence
 that is hard to see through. An <strong>open</strong> fence is one you can see through, like chain link or
-split rail. In residential districts, the Town lists these heights:</p>
+split rail. In residential districts, the Town lists these heights (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>):</p>
 <div class="table-scroll"><table class="mini-table">
   <thead><tr><th>Yard</th><th>Open fence</th><th>Solid fence</th></tr></thead>
   <tbody>
@@ -982,7 +1009,7 @@ height.</p>
 <h2>Where can a fence go on my lot?</h2>
 <ul class="prose-list">
   <li><strong>Property line.</strong> The Town's ordinance has no fence setback, but the Town recommends
-      putting the fence at least <strong>6 inches inside</strong> your property line.</li>
+      putting the fence at least <strong>6 inches inside</strong> your property line (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>).</li>
   <li><strong>Access and utility easements.</strong> A fence is not allowed in an access or utility
       easement.</li>
   <li><strong>Drainage easements.</strong> A fence may be allowed in a drainage easement under certain
@@ -995,12 +1022,12 @@ If you live in an HOA, get its written approval too. We can't approve a fence fo
 your HOA will.</p>
 <h2>Pool fences in Garner</h2>
 <p>The Town says a pool must be fully separated from neighboring lots and streets by a fence or wall at least
-4 feet tall, built so small children can't pass through. North Carolina's pool barrier code also applies.
+4 feet tall, built so small children can't pass through (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>). North Carolina's pool barrier rules also apply
+(<a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal</a>).
 Our <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a> covers the state rules.</p>
 <h2>Replacing an older fence</h2>
-<p>Garner has many established neighborhoods, and a lot of fence work here is replacement. Old posts have to
-come out, and in Piedmont clay a post set in concrete years ago does not want to leave. A replacement is also a
-chance to fix drainage at the post base. Our <a href="../blog/piedmont-red-clay-fence-posts/">red clay fence
+<p>If you're replacing an older fence, the old posts have to come out first, and a post set in concrete in clay
+can be hard to pull. A replacement is also a chance to fix drainage at the post base. Our <a href="../blog/piedmont-red-clay-fence-posts/">red clay fence
 post guide</a> explains why.</p>
 <h2>Garner fence FAQ</h2>
 <h3>Do I need a permit to build a fence in Garner?</h3>
@@ -1015,8 +1042,9 @@ signed easement waiver.</p>
 <h2>Sources</h2>
 <ul class="prose-list">
   <li><a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner Planning: Fences</a></li>
+  <li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
 </ul>
-""", "Fence installation in Garner, NC 27529: the Town's zoning permit, 4- and 6-foot height limits, easement rules, and pool fences, with sources. Free estimates."),
+""", "Get matched with a local fence pro in Garner, NC 27529. Zoning permit, 4- and 6-foot height limits, easement rules, and pool fences, with sources."),
 }
 
 FAQS = [
@@ -1029,17 +1057,17 @@ FAQS = [
  ("Does my HOA have to approve the fence?",
   "If your home is in an HOA, get its written approval before work starts. The [Town's fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says HOA rules or deed restrictions can be stricter than the Town's, and the Town's standards still apply on top of them. We can't approve a fence for your HOA or promise that it will be approved. Our [HOA fence approval guide](/blog/hoa-fence-approval-fuquay-varina/) walks through the steps."),
  ("How deep do fence posts need to go here?",
-  "There is no inspected code depth for a residential fence post in Fuquay-Varina, because fences aren't permitted. Industry practice in our soil is roughly one third of the post length below grade — about 24 to 36 inches for a 6-foot fence. In Piedmont clay, drainage at the base of the hole matters as much as depth."),
+  "There is no inspected code depth for a residential fence post in Fuquay-Varina, because fences don't need a Town permit. A common practice is to bury about one third of the post, often about 24 to 36 inches for a 6-foot fence. In Piedmont clay, drainage at the bottom of the hole matters as much as depth. Our [red clay fence post guide](/blog/piedmont-red-clay-fence-posts/) explains why."),
  ("Why does my white vinyl fence look orange at the bottom?",
-  "Red clay. Our Cecil-series soil is iron-rich, and rain splashing off bare ground carries iron oxide that bonds chemically to the surface rather than sitting on it. It concentrates in the bottom 12 to 18 inches. Getting grass or mulch established along the fence line prevents it better than any cleaner removes it, and it should be cleaned with the right chemistry rather than high pressure."),
+  "Red clay. Cecil, North Carolina's state soil, gets its red color from iron oxides ([NC state soil guide](https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf)). When rain splashes bare clay onto a white fence, the bottom stains first. Grass or mulch along the fence line cuts down on splash. Clean with a product made for vinyl, and check the fence maker's care guide before using high pressure."),
  ("When is the best time of year to install a fence?",
-  "Spring and fall. Piedmont clay is sticky and gums an auger when saturated, and close to concrete when baked in midsummer. Fences go in year-round, but those are the easiest working windows. One scheduling note: pine pollen peaks from late March into early April, so if appearance matters for photos, plan around it."),
+  "Many people aim for spring or fall. Clay is sticky when wet and hard when dry ([NC State Extension](https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients)), so very wet weeks and baked midsummer ground can both slow digging. Fences can go in year-round, so ask a local fence pro about their schedule."),
  ("What does North Carolina require for a pool fence?",
   "The 2018 North Carolina Residential Code is still in effect, because the 2024 code was postponed ([NC Office of the State Fire Marshal](https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-delays-implementation-2024-state-building-code)). Its Appendix V says a pool barrier must be at least 48 inches tall, with no more than a 2-inch gap at the bottom (4 inches over a solid surface), no opening that passes a 4-inch sphere, and gates that open outward and are self-closing and self-latching ([OSFM interpretation](https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open)). Our [aluminum and pool fence page](/services/aluminum-pool-fences.html) has the details."),
 ]
 
 SERVICE_TITLES = {
-    "vinyl-fences": "Vinyl Fence Installation in Fuquay-Varina, NC",
+    "vinyl-fences": "Vinyl Fences in Fuquay-Varina, NC: Care, Styles, Quotes",
     "wood-privacy-fences": "Wood Privacy Fences in Fuquay-Varina, NC",
     "aluminum-pool-fences": "Aluminum Pool Fences in Fuquay-Varina: NC Code Basics",
     "chain-link-fences": "Chain Link Fences in Fuquay-Varina, NC",
@@ -1065,6 +1093,7 @@ SERVICE_RELATED = {
     ],
     "chain-link-fences": [
         ("blog/chain-link-fence-southern-wake/", "Chain link in southern Wake"),
+        ("blog/fences-for-dogs-fuquay-varina/", "Fences for dogs"),
         ("areas/fuquay-varina.html", "Fuquay-Varina fences"),
         ("areas/holly-springs.html", "Holly Springs fences"),
         ("areas/angier.html", "Angier fences"),
@@ -1075,6 +1104,7 @@ SERVICE_RELATED = {
 AREA_RELATED = {
     "fuquay-varina": [
         ("blog/fence-height-limits-fuquay-varina/", "Fence height limits"),
+        ("blog/fences-for-dogs-fuquay-varina/", "Fences for dogs"),
         ("services/aluminum-pool-fences.html", "Pool fence rules"),
         ("faq.html", "Fence FAQ"),
         ("blog/fence-permit-fuquay-varina/", "Fence permit guide"),
@@ -1121,7 +1151,7 @@ def service_page(slug, nav_name, head_name):
         "@context": "https://schema.org",
         "@type": "Service",
         "name": plain_name,
-        "serviceType": plain_name,
+        "serviceType": "Fence contractor matching",
         "provider": _biz_node(),
         "areaServed": {"@type": "City", "name": f"{CITY}, {STATE}"},
         "description": desc,
@@ -1221,7 +1251,7 @@ AREA_TITLES = {
 
 def area_page(slug, name, zipc):
     body, desc = AREA_BODY[slug]
-    title = AREA_TITLES.get(slug, f"Fence Company in {name}, {STATE} | {BRAND}")
+    title = AREA_TITLES.get(slug, f"Find a Fence Company in {name}, {STATE} | Free Quotes")
     canon = f"{BASE}/areas/{slug}.html"
     nav, bc_ld = crumbs(1, [("Service Area", None), (name, None)], canon)
     faqs = AREA_FAQS.get(slug) or []
@@ -1229,8 +1259,8 @@ def area_page(slug, name, zipc):
     return (head(title, desc, canon, 1, page_ld + bc_ld) + header(1) + nav +
             f'<main><section class="hero hero-inner"><div class="container hero-content">'
             f'<p class="hero-eyebrow">{name}, {STATE} &middot; {zipc}</p>'
-            f'<h1>Fence Installation in {name}, {STATE}</h1>'
-            f'<p class="hero-sub">Wood, vinyl, aluminum and chain link. Serving {name}.</p>'
+            f'<h1>Fence Installation Quotes in {name}, {STATE}</h1>'
+            f'<p class="hero-sub">Wood, vinyl, aluminum, or chain link. We connect you with an independent local fence pro who serves {name}.</p>'
             f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>'
             f'<a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a></div>'
             f'</div></section><section class="section"><div class="container prose">{body}'
@@ -1244,14 +1274,14 @@ def area_page(slug, name, zipc):
             '</main>' + footer(1))
 
 def home():
-    title = f"{CITY} Fence Installation | Free Estimates"
-    desc = (f"Vinyl, wood, aluminum, and chain link fence installation in {CITY}, NC "
-            f"and southern Wake County. Free estimates.")
+    title = f"{CITY} Fence Installation Quotes from Local Pros"
+    desc = (f"Get matched with an independent local fence pro in {CITY}, NC and southern Wake County. "
+            f"Vinyl, wood, aluminum, and chain link. Town rules linked.")
     cards = ""
     for s, n, h in SERVICES:
-        blurb = {"vinyl-fences":"Low-maintenance privacy and picket vinyl &mdash; no painting, no staining, and it shrugs off Piedmont humidity.",
-                 "wood-privacy-fences":"Board-on-board and shadowbox privacy, set deep with proper drainage for red clay.",
-                 "aluminum-pool-fences":"Rust-proof powder-coated aluminum, including enclosures built to North Carolina pool-barrier code.",
+        blurb = {"vinyl-fences":"Privacy and picket vinyl. No painting or staining, though white vinyl near red clay needs washing.",
+                 "wood-privacy-fences":"Board-on-board and shadowbox privacy. Ask how posts will drain in red clay.",
+                 "aluminum-pool-fences":"Powder-coated aluminum, including pool barriers. See the NC pool barrier basics first.",
                  "chain-link-fences":"Affordable and durable for pets, property lines and larger lots. Black or green coated in town limits."}[s]
         cards += (f'<article class="service-card"><div class="service-body"><h3>{n}</h3><p>{blurb}</p>'
                   f'<p class="card-link"><a href="services/{s}.html">{n} details &rarr;</a></p></div></article>')
@@ -1264,22 +1294,22 @@ f"""<main>
   <div class="container hero-content">
     {content_img(0, lazy=False)}
     <p class="hero-eyebrow">{CITY} &amp; Southern Wake County, {STATE}</p>
-    <h1 id="hero-heading">Fence Installation in {CITY}, {STATE} &mdash; Done Right the First Time</h1>
-    <p class="hero-sub">Vinyl, wood privacy, aluminum and chain link, built for Piedmont clay and Carolina
-       humidity. Always a <strong>free estimate</strong>.</p>
+    <h1 id="hero-heading">Fence Installation Quotes in {CITY}, {STATE}</h1>
+    <p class="hero-sub">We connect you with an independent local fence pro for vinyl, wood privacy, aluminum, or
+       chain link. We don't build fences. Asking for a <strong>free estimate</strong> costs nothing.</p>
     <div class="hero-cta">
       <a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>
       <a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">{PHONE_SVG} Call {PHONE_TEXT}</a>
     </div>
-    <ul class="hero-badges"><li>Free on-site estimates</li><li>Serving {CITY} and nearby</li><li>We handle the HOA paperwork question</li></ul>
+    <ul class="hero-badges"><li>Free to ask for an estimate</li><li>Serving {CITY} and nearby</li><li>Town rules linked on every guide</li></ul>
   </div>
 </section>
 
 <section class="section services" id="services">
   <div class="container">
-    <div class="section-head"><p class="eyebrow">Our Services</p>
-      <h2>Fence Installation for {CITY} Homeowners</h2>
-      <p class="section-lead">Every style is matched to your yard, your HOA, and the ground under it.</p></div>
+    <div class="section-head"><p class="eyebrow">Fence Types</p>
+      <h2>Fence Quotes for {CITY} Homeowners</h2>
+      <p class="section-lead">Pick a style that fits your yard, your HOA, and the ground under it.</p></div>
     <div class="card-grid">{cards}</div>
   </div>
 </section>
@@ -1287,23 +1317,29 @@ f"""<main>
 <section class="section why" id="why">
   <div class="container">
     <div class="section-head"><p class="eyebrow">Why {BRAND}</p>
-      <h2>We Actually Know This Town</h2></div>
+      <h2>We Know the Local Rules</h2></div>
     <div class="why-grid">
-      <div class="why-item"><h3>We know which rules apply to your lot</h3>
-        <p>Inside the town limits, side and rear fences cap at 6 feet. In the ETJ there's no maximum. Same
-           27526 address, different rules &mdash; we check before we quote. Front, side, rear, corner lots,
-           and the ETJ are in our <a href="blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p></div>
+      <div class="why-item"><h3>Which rules apply to your lot</h3>
+        <p>Inside town limits, side and rear fences can be up to 6 feet. In the ETJ, the Town sets no maximum
+           for side and rear yards (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
+           Same 27526 address, different rules, so check which one covers your lot before anyone quotes the job.
+           Front, side, rear, corner lots, and the ETJ are in our <a href="blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p></div>
       <div class="why-item"><h3>No permit needed &mdash; but your HOA matters</h3>
-        <p>Fuquay-Varina doesn't require a fence permit in town limits or the ETJ. If you're in an HOA, plan on
+        <p>The Town says a fence needs no permit in town limits or the ETJ
+           (<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). If you're in an HOA, plan on
            getting its written approval first. Our <a href="blog/fence-permit-fuquay-varina/">fence permit
            guide</a> links the Town's own rules.</p></div>
-      <div class="why-item"><h3>Built for red clay</h3>
-        <p>Under about eight inches of topsoil this town is dense Cecil clay. Post drainage and a crowned
-           collar are what keep a fence plumb through our freeze-thaw cycles.
+      <div class="why-item"><h3>Red clay under the yard</h3>
+        <p>Cecil, a common soil here, has a sandy top layer about 8 inches deep over red clay
+           (<a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA soil series</a>).
+           A post hole in clay can hold water, so ask any fence pro how the posts will drain.
            <a href="blog/piedmont-red-clay-fence-posts/">Why red clay loosens fence posts</a>.</p></div>
       <div class="why-item"><h3>Every fence style</h3>
-        <p>Vinyl, wood, aluminum and chain link &mdash; serving {CITY} and nearby, whatever the property needs.</p></div>
+        <p>Vinyl, wood, aluminum, and chain link. Tell us what the property needs, and we'll connect you with a local pro.</p></div>
     </div>
+    <p class="prose-cross">Sources: <a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a> &middot;
+       <a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a> &middot;
+       <a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA Cecil soil series</a></p>
   </div>
 </section>
 
@@ -1312,8 +1348,8 @@ f"""<main>
     <p class="eyebrow">Service Area</p>
     <h2>Serving {CITY} &amp; Southern Wake County</h2>
     <p>From downtown Fuquay-Varina out to Holly Springs, Angier, Willow Spring and Garner. Zip 27526 reaches
-       well past town limits and into Harnett County, so tell us your street address and we'll confirm we can
-       reach you.</p>
+       well past town limits and into Harnett County, so tell us your street address and we'll check whether a
+       local fence pro serves your street.</p>
     <ul class="zip-list">{zips}</ul>
     <p class="area-note">Not sure if you're in our area?
       <a data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a> and we'll let you know.</p>
@@ -1328,6 +1364,17 @@ def faq_page():
     nav, bc_ld = crumbs(0, [("FAQ", None)], f"{BASE}/faq.html")
     body = "".join(f'<div class="faq-item"><h2>{html.escape(q)}</h2><p>{_inline(a, 0)}</p></div>'
                    for q, a in FAQS)
+    body += (
+        '<h2>Sources</h2><ul class="prose-list">'
+        '<li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>'
+        '<li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>'
+        '<li><a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">Wake County iMAPS</a></li>'
+        '<li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>'
+        '<li><a href="https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-delays-implementation-2024-state-building-code" rel="noopener">NC Office of the State Fire Marshal, 2024 code delay</a></li>'
+        '<li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation, 2018 NCRC pool barriers</a></li>'
+        '<li><a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">North Carolina state soil booklet</a></li>'
+        '<li><a href="https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients" rel="noopener">NC State Extension Gardener Handbook, soils chapter</a></li>'
+        '</ul>')
     more = related_links(0, [
         ("services/wood-privacy-fences.html", "Wood privacy fences"),
         ("services/vinyl-fences.html", "Vinyl fences"),
@@ -2048,6 +2095,8 @@ def extract_faqs(md):
             continue
         if not in_faq:
             continue
+        if line.startswith("## "):
+            break  # the FAQ ends at the next section, such as Sources
         if line.startswith("### "):
             if question:
                 faqs.append((question, " ".join(buf).strip()))
@@ -2057,6 +2106,38 @@ def extract_faqs(md):
     if question:
         faqs.append((question, " ".join(buf).strip()))
     return faqs
+
+_SRC_LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+_PUBLISHERS = [
+    ("online.flippingbook.com/view/1031340238", "Town of Fuquay-Varina"), ("fuquay-varina.org", "Town of Fuquay-Varina"),
+    ("hollyspringsnc.gov", "Town of Holly Springs"), ("angier.org", "Town of Angier"),
+    ("municode.com/nc/angier", "Town of Angier"), ("municode.com/nc/wake_county", "Wake County"),
+    ("garnernc.gov", "Town of Garner"), ("wake.gov", "Wake County"), ("maps.raleighnc.gov", "Wake County and City of Raleigh"),
+    ("harnett.org", "Harnett County"), ("johnstonnc.gov", "Johnston County"), ("ncleg.gov", "NC General Assembly"),
+    ("nc811.org", "NC 811"), ("ncosfm.gov", "NC Office of the State Fire Marshal"), ("ncdot.gov", "NCDOT"),
+    ("ces.ncsu.edu", "NC State Extension"), ("usda.gov", "USDA"), ("soils4teachers.org", "Soil Science Society of America"),
+    ("iccsafe.org", "International Code Council"), ("census.gov", "U.S. Census Bureau"),
+    ("weather.gov", "National Weather Service"), ("akc.org", "American Kennel Club"),
+]
+
+def _publisher(url):
+    return next((name for key, name in _PUBLISHERS if key in url), "")
+
+def with_sources(md):
+    """Append a Sources list built from the post's own external links, unless it has one."""
+    if re.search(r"^## Sources\s*$", md, re.M):
+        return md
+    seen, rows = set(), []
+    for text, url in _SRC_LINK.findall(md):
+        if DOMAIN in url or url in seen:
+            continue
+        seen.add(url)
+        who = _publisher(url)
+        rows.append(f"- {who}: [{text}]({url})" if who else f"- [{text}]({url})")
+    if not rows:
+        return md
+    return md.rstrip() + "\n\n## Sources\n\n" + "\n".join(rows) + "\n"
 
 POSTS = [
     {
@@ -2206,6 +2287,7 @@ No. You can ask for an estimate before any marks are on the ground. The person w
         "meta_desc": "Town by town: no permit in Fuquay-Varina or Holly Springs. Angier needs a land use permit in town limits. Garner may need a zoning compliance permit.",
         "h1": "Do You Need a Fence Permit? Rules by Town Near Fuquay-Varina",
         "date": "2026-11-03",
+        "updated": "2026-12-07",
         "short_answer": "It depends on the town or county that covers your lot, not your mailing address. Fuquay-Varina and Holly Springs say a fence does not need a permit, Angier requires a land use permit inside town limits, and Garner requires a zoning compliance permit for certain home fences. Harnett County does not regulate fences on home lots outside its towns, but height limits, easement rules, and maybe an HOA can still apply, so check your own lot before you build.",
         "body": """# Do You Need a Fence Permit? Rules by Town Near Fuquay-Varina
 
@@ -2464,7 +2546,7 @@ Yes. HOA rules can be stricter, the Town's rules still apply, and you need the H
         "meta_desc": "Chain link fence in Fuquay-Varina for dogs, bigger lots, and budget. Coated versus galvanized in Holly Springs and Southern Wake.",
         "h1": "When Chain Link Still Makes Sense in Southern Wake",
         "date": "2026-10-19",
-        "updated": "2026-11-16",
+        "updated": "2026-12-07",
         "short_answer": "A chain link fence in Fuquay-Varina still makes sense for a dog, a long property line, or a big back lot, and it is usually less per foot than wood or vinyl. You can see through the mesh, and air can move through it, but it will not give you a private yard. Inside Fuquay-Varina town limits, the Town's Land Development Ordinance says chain link must be black or green coated, and your HOA may still say no.",
         "body": """# When Chain Link Still Makes Sense in Southern Wake
 
@@ -2476,7 +2558,7 @@ Homeowners around Southern Wake still pick this fence for pets, property lines, 
 
 A chain link fence for dogs lets you watch the pet from a porch or a window. The dog can see the yard instead of a blank wall. A climber may still get over the mesh, and a digger may still go under it, so describe the dog when you ask for an estimate.
 
-Fuquay-Varina rules include a 2-inch clearance at grade for drainage so rainwater can pass, and that gap is for water rather than a promise that every pet stays in. If the dog digs, ask what still lets water drain, and remember that a gate that does not latch is an open door. This is not a pool barrier. Pool rules are separate, and our [aluminum and pool-code fence page](/services/aluminum-pool-fences.html) plus our [fence FAQ](/faq.html) cover them.
+Inside town limits, the Town's 2-inch ground gap rule does not apply to chain link, according to the [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/), so the fabric can sit closer to the ground than a wood or vinyl fence. If the dog digs, ask how the pro will keep the bottom tight while water still drains, and remember that a gate that does not latch is an open door. This is not a pool barrier. Pool rules are separate, and our [aluminum and pool-code fence page](/services/aluminum-pool-fences.html) plus our [fence FAQ](/faq.html) cover them.
 
 ## Bigger lots, where the length adds up
 
@@ -2514,7 +2596,7 @@ Holly Springs uses its own material list, posted on the [Town's fence page](http
 
 If looks and privacy come first, wood or vinyl may be worth more per foot where people see the fence. Keep chain link on the long run that stays out of sight. Some HOAs allow chain link only in the back, and some do not allow it at all, so get that answer in writing before materials arrive.
 
-Other Fuquay-Varina details still apply, the same as any other fence: finished side facing outward, a 2-inch clearance at grade for drainage, and keep it about 3 inches inside the property line so there's no boundary dispute later. Find the survey pins and call 811 before anyone digs, because that call marks utility lines and is not a fence permit. Then [request a free estimate](/#quote) or call or text **(919) 276-8406** with the street and ZIP.
+Other Fuquay-Varina details still apply: the ordinance says the finished side faces outward, and the [Town fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says to keep a fence at least 3 inches from the property line. Find the survey pins and call 811 before anyone digs, because that call marks utility lines and is not a fence permit. Then [request a free estimate](/#quote) or call or text **(919) 276-8406** with the street and ZIP.
 
 ## Chain link fence FAQ
 
@@ -3036,6 +3118,84 @@ Builders often strip, grade, and pack down the soil. That fill is denser and les
 
 Yes. Pool barriers have their own North Carolina code requirements, so plan ahead to avoid replacing part of your fence later.""",
     },
+    {
+        "slug": "fences-for-dogs-fuquay-varina",
+        "meta_title": "Dog Fence Tips for Fuquay-Varina: Height, Digging, Rules",
+        "meta_desc": "Picking a fence for your dog in Fuquay-Varina? Height, dig guards, gates, and the Town rules that limit what you can build. Sources linked.",
+        "h1": "Fences for Dogs in Fuquay-Varina: Height, Digging, and Town Rules",
+        "date": "2026-12-07",
+        "short_answer": "Inside Fuquay-Varina town limits, a fence can be up to 6 feet tall on the side and back, and up to 4 feet in the front, where it can't be solid. Pick a height and style that fit how your dog gets out. Use strong gates, leave no gaps, and check with your HOA first.",
+        "body": """# Fences for Dogs in Fuquay-Varina: Height, Digging, and Town Rules
+
+**Quick answer:** Inside Fuquay-Varina town limits, a fence can be up to 6 feet tall on the side and back, and up to 4 feet in the front, where it can't be solid. Pick a height and style that fit how your dog gets out. Use strong gates, leave no gaps, and check with your HOA first.
+
+## How tall should a dog fence be?
+
+Start with your dog. A small, calm dog may be fine with 4 feet. A big dog or a jumper usually needs more.
+
+The Town limits how tall you can go. Inside town limits, its [Land Development Ordinance (Sec. 9-1303)](https://online.flippingbook.com/view/1031340238/223/) allows up to 4 feet in the front yard, and a front fence can't be solid. On the side and back, the limit is 6 feet. In the ETJ, the Town sets no height cap for side and back yards, but your HOA might. Our [fence height guide](/blog/fence-height-limits-fuquay-varina/) covers front yards, corner lots, and the ETJ.
+
+If your dog can clear the tallest fence you're allowed, height alone won't fix it. Use the tips below.
+
+## Match the fence to how your dog gets out
+
+**Diggers.** The [American Kennel Club](https://www.akc.org/expert-advice/home-living/types-dog-fences/) suggests burying metal, concrete, or large rocks 1 to 2 feet down along the fence line. Inside town limits, the ordinance asks for a 2-inch gap under most fences so rainwater can drain, but that gap does not apply to chain link, split rail, masonry, or hedges. In the ETJ, the 2-inch gap applies to privacy fences. Ask Town Planning how a dig guard fits your fence type before you add one.
+
+**Climbers.** Rails and mesh can work like a ladder. The AKC says to move chairs, woodpiles, and bins away from the fence so your dog can't use them to climb.
+
+**Squeezers.** Small dogs can slip through wide gaps. The AKC notes this with metal picket fences. Ask about spacing before you pick a style.
+
+**Barkers.** A solid wood or vinyl fence blocks the view, which can calm some dogs. Keep in mind that a front fence in town can't be solid. Our [vinyl vs. wood guide](/blog/vinyl-vs-wood-privacy-fuquay-varina/) compares the two.
+
+## Gates are a weak spot
+
+The AKC stresses strong, secure gates. A few things to ask about:
+
+- Hinges that swing the gate shut on their own
+- A latch your dog can't nose open
+- A small gap under the gate, so your dog can't crawl out
+- A lock, if lawn crews or guests use the gate
+
+## Town rules to check first
+
+- **Permit:** The Town says you don't need a fence permit in town limits or the ETJ ([Town fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218)). See our [permit guide](/blog/fence-permit-fuquay-varina/).
+- **Placement:** The same FAQ says to keep a fence at least 3 inches from the property line, and out of the street right-of-way and utility or drainage easements. The ordinance says the finished side faces out.
+- **Chain link:** Inside town limits, chain link must be black or green coated, per the ordinance. See our [chain link guide](/blog/chain-link-fence-southern-wake/).
+- **HOA:** Your HOA can have its own rules, and NC law gives HOAs power to enforce them ([G.S. 47F-3-102](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_47F/GS_47F-3-102.html)). Get approval in writing before work starts. Our [HOA approval guide](/blog/hoa-fence-approval-fuquay-varina/) walks through it.
+- **Holly Springs:** Different rules apply. See the [Town of Holly Springs fence page](https://www.hollyspringsnc.gov/2174/Fences) and our [Holly Springs page](/areas/holly-springs.html).
+- **Harnett County side of 27526:** County rules apply, not the Town's. Our [permit guide](/blog/fence-permit-fuquay-varina/) explains the split.
+
+## Before anyone digs: call NC 811
+
+[NC 811](https://nc811.org/) is free. It marks public utility lines. It does not mark private lines you put in yourself, like a buried pet-fence wire. Mark those yourself before posts go in.
+
+## Questions to ask a fence pro
+
+- What spacing will you use? Will my dog fit through?
+- How will the gates close and latch?
+- How will you handle the bottom gap rule and digging?
+- Will the finished side face out?
+- Who calls 811, and when?
+
+## Get matched with a local fence pro
+
+We don't build fences. We connect you with an independent local fence pro who can look at your yard and your dog's habits. [Request a free estimate](/#quote) or call or text **(919) 276-8406**.
+
+## Dog fence FAQ
+
+### How tall can a dog fence be in Fuquay-Varina?
+
+Inside town limits, up to 6 feet on the side and back and up to 4 feet in the front, where it can't be solid. In the ETJ, the Town sets no side or back height cap. Your HOA may set lower limits.
+
+### Can a dog fence sit right on the ground?
+
+It depends on the fence type. Inside town limits, the Town asks for a 2-inch gap under most fences, but not under chain link, split rail, masonry, or hedges. In the ETJ, the gap applies to privacy fences. Ask Town Planning before you add a dig guard.
+
+### Does NC 811 mark my buried pet fence wire?
+
+No. NC 811 marks public utility lines, not private lines you put in yourself. Mark the wire before anyone digs.
+""",
+    },
 ]
 
 def _post_date_label(iso):
@@ -3138,7 +3298,7 @@ def blog_post(post):
     )
     nav, bc_ld = crumbs(depth, [("Blog", "blog/"), (h1, None)], canon)
     blocks = _ld(article) + (_ld(faq_ld) if faqs else "") + bc_ld
-    body = md_to_html(post["body"], depth, insert_ctas=True)
+    body = md_to_html(with_sources(post["body"]), depth, insert_ctas=True)
     answer = short_answer_html(post["short_answer"])
     return (head(post["meta_title"], desc, canon, depth, blocks,
                  og_type="article", extra_meta=extra_meta) + header(depth) + nav +
