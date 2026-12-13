@@ -11,10 +11,10 @@ Open `build.py`, edit the CONFIG block, re-run `python3 build.py`:
 | `PHONE_TEXT` / `PHONE_TEL` | `(919) 276-8406` / `+19192768406` | CallRail NC tracking number |
 | `GA4_ID` | `G-D8RTHW2GYN` | real GA4 measurement ID |
 | `PIXEL_ID` | `28277699775183703` | real Meta Pixel ID |
-| `WEBHOOK` | `https://hooks.zapier.com/hooks/catch/24209228/4dq1xf8/` | Zapier Catch Hook URL |
+| `WEBHOOK` | `https://fuquay-lead-relay.jacksonrsmith.workers.dev/` | Lead relay URL (Cloudflare Worker), never the Zapier hook |
 | `DOMAIN` | `fuquayfencingpros.com` | final domain if different |
 
-`PHONE_TEXT` / `PHONE_TEL` are set to the CallRail tracking number `(919) 276-8406` (`tel:+19192768406`). `GA4_ID` is set (`G-D8RTHW2GYN`); every page loads gtag with that measurement ID. `WEBHOOK` is set. Lead forms POST `application/x-www-form-urlencoded` fields to that Zapier Catch Hook (same names as before: fullName, phone, email, address, zip, fenceType, timeline, source, pageSource, submittedAt, pageUrl). A JSON content type is not used: it triggers a CORS preflight the Catch Hook rejects. Turn the Zap **On** so submissions are received. If `WEBHOOK` is blank, forms run in demo mode (success state + console log, no send). `PIXEL_ID` is set (`28277699775183703`); every page loads fbq with that Pixel ID.
+`PHONE_TEXT` / `PHONE_TEL` are set to the CallRail tracking number `(919) 276-8406` (`tel:+19192768406`). `GA4_ID` is set (`G-D8RTHW2GYN`); every page loads gtag with that measurement ID. `WEBHOOK` is set to the lead relay. Lead forms POST `application/x-www-form-urlencoded` fields to it (fullName, phone, email, address, zip, fenceType, timeline, source, pageSource, submittedAt, pageUrl), and the relay forwards them to the Zapier Catch Hook it keeps as a secret (see "Lead relay" below). Turn the Zap **On** so submissions are received. If `WEBHOOK` is blank, forms run in demo mode (success state + console log, no send). `PIXEL_ID` is set (`28277699775183703`); every page loads fbq with that Pixel ID.
 
 ## What's in here
 
@@ -55,6 +55,19 @@ Site files live at the repository root (`index.html`, `CNAME`, etc.). Repo:
 https://github.com/JSmitty37/fuquay-fencing-pros
 
 `python3 build.py` writes `site/`, then mirrors those files onto the repo root. Pages serves the root, not `site/`.
+
+## Lead relay
+
+The forms post to a Cloudflare Worker (`lead-relay/`), not to Zapier. The worker keeps the Zapier
+Catch Hook URL as the secret `ZAPIER_HOOK_URL`, checks the request comes from this site
+(`ALLOWED_ORIGINS`), drops posts with no phone or email, and forwards the same fields to Zapier.
+Never commit a `hooks.zapier.com` URL: anything in this repo is public. The `secret-scan` workflow
+(gitleaks, `.gitleaks.toml`) fails a push that contains one.
+
+To deploy the worker: Cloudflare dashboard > Workers > `fuquay-lead-relay` > edit code (paste
+`lead-relay/worker.js`), then Settings > Variables: `ZAPIER_HOOK_URL` as a **Secret**, plus
+`ALLOWED_ORIGINS`. Or `npx wrangler deploy` inside `lead-relay/` and
+`npx wrangler secret put ZAPIER_HOOK_URL`.
 
 `build.py` also writes `a71fcdfabfa286138f9794efd2bc1478.txt` at the site root. The file body is the IndexNow key and nothing else. There is no `.nojekyll` file. GitHub Pages still runs Jekyll for a branch deploy, and Jekyll already copies that root `.txt` through, which is why `https://fuquayfencingpros.com/a71fcdfabfa286138f9794efd2bc1478.txt` is a public file. After `pages-build-deployment` succeeds on `main`, `.github/workflows/indexnow.yml` POSTs to IndexNow. It sends the HTML pages that changed in that commit, or every URL in `sitemap.xml` when the diff has no page URLs. A failed ping does not fail the Pages deploy. The key is public by design. No secret is required.
 
