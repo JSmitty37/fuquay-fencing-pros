@@ -2,3 +2,9 @@
 site/
 __pycache__/
 *.pyc
+
+# Secrets and local Cloudflare state
+.env
+.env.*
+.dev.vars
+lead-relay/.wrangler/

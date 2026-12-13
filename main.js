@@ -1,5 +1,5 @@
 /* Fuquay Fencing Pros — nav, lead forms, analytics events */
-const LEAD_WEBHOOK_URL = "https://hooks.zapier.com/hooks/catch/24209228/4dq1xf8/"; // Zapier Catch Hook. Blank = demo mode (logs, no send).
+const LEAD_WEBHOOK_URL = "https://fuquay-lead-relay.jacksonrsmith.workers.dev/"; // Cloudflare lead relay (forwards to Zapier). Blank = demo mode (logs, no send).
 
 /* ---------- mobile nav ---------- */
 (function(){
@@ -109,10 +109,8 @@ const LEAD_WEBHOOK_URL = "https://hooks.zapier.com/hooks/catch/24209228/4dq1xf8/
       try{
         if(LEAD_WEBHOOK_URL){
           /* Form-urlencoded is CORS-safelisted, so the browser POSTs without a
-             preflight. application/json is not: Zapier's Catch Hook omits
-             Access-Control-Allow-Headers on OPTIONS, and the browser blocks the
-             lead ("content-type is not allowed") before the POST is sent.
-             Field names are unchanged so existing Zap maps still match. */
+             preflight. The lead relay forwards the same fields to Zapier, so
+             existing Zap maps still match. */
           const r = await fetch(LEAD_WEBHOOK_URL,{method:"POST",
             body: new URLSearchParams(payload)});
           if(!r.ok) throw new Error("HTTP "+r.status);
