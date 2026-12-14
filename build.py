@@ -295,7 +295,7 @@ def biz_ld():
     return f"""<script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness",
 "@id":"{BIZ_ID}","name":"{BRAND}","url":"{BASE}/","telephone":"{PHONE_TEL}",
-"image":"{BASE}/images/og-image.jpg","priceRange":"$$",
+"image":"{BASE}/images/og-image.jpg",
 "description":"Free fence estimates in {CITY}, NC and southern Wake County, connecting homeowners with an independent local fence contractor. Vinyl, wood privacy, aluminum pool and chain link fencing.",
 "areaServed":[{areas}],
 "hasOfferCatalog":{{"@type":"OfferCatalog","name":"Fence Quotes from Independent Local Pros","itemListElement":[{offers}]}}}}
@@ -523,7 +523,7 @@ Your inspector checks those details.</p>
 <h2>Do I need a permit for a pool fence in Fuquay-Varina?</h2>
 <p>A fence by itself does not need a permit inside Fuquay-Varina town limits or the ETJ, but a pool does
 (<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a>). OSFM has said the barrier for a new pool is part of the
-pool's permit, not a separate one (<a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">OSFM: swimming pool barrier permits</a>). Ask the office
+pool's permit, not a separate one (<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">OSFM: swimming pool barrier permits</a>). Ask the office
 that issues your pool permit when the barrier will be inspected.</p>
 <h2>Watch the 4-foot front yard limit</h2>
 <p>Inside Fuquay-Varina town limits, a front yard fence can't be taller than 4 feet, and solid fences aren't
@@ -539,7 +539,7 @@ Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, 
   <li><a href="https://www.ncosfm.gov/codes/codes-current-and-past" rel="noopener">NC Office of the State Fire Marshal: Codes, current and past</a></li>
   <li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">OSFM formal interpretation, 2018 NCRC AV105 barrier requirements (Feb. 14, 2025)</a></li>
   <li><a href="https://www.ncosfm.gov/residential/av1052-pool-barriers-automated-covers-and-other-common-questions-addressed/open" rel="noopener">OSFM: AV105.2 pool barriers, automated covers and other common questions</a></li>
-  <li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">OSFM: Swimming pool barrier permits</a></li>
+  <li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">OSFM: Swimming pool barrier permits</a></li>
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina: fence FAQ</a></li>
   <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
 </ul>
@@ -911,7 +911,7 @@ Planning before you pick one
       (<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>). See our
       <a href="../services/wood-privacy-fences.html">wood privacy page</a>.</li>
   <li><strong>Aluminum.</strong> Often picked for a front yard look or a pool. A pool fence also has to meet state
-      pool barrier rules (<a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal</a>). See our <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</li>
+      pool barrier rules (<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal</a>). See our <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</li>
 </ul>
 <h2>"No-dig" fences in Angier</h2>
 <p>Some fences are sold as "no-dig," with posts driven or anchored instead of set in dug holes. The Town's
@@ -939,7 +939,7 @@ independent local fence pro, and they are free.</p>
   <li><a href="https://www.census.gov/quickfacts/angiertownnorthcarolina" rel="noopener">U.S. Census Bureau QuickFacts: Angier town</a></li>
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
   <li><a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service, Guidelines for selection and use of pressure-treated wood</a></li>
-  <li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
+  <li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
   <li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation, 2018 NCRC pool barriers</a></li>
 </ul>
 """, "Get matched with a local fence pro in Angier, NC 27501. The Town's land use permit, 4- and 6-foot limits, easements, and Harnett County basics."),
@@ -1080,7 +1080,7 @@ works for the fence types people ask about most (<a href="https://www.garnernc.g
   <li><strong>Aluminum or other see-through fence.</strong> If you can see through it, ask Planning to confirm it
       counts as an open fence before you plan the height.</li>
   <li><strong>Pool fence.</strong> The Town says a pool must be fully separated from neighboring lots and streets
-      by a fence or wall at least 4 feet tall. State pool barrier rules also apply (<a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal</a>). See our
+      by a fence or wall at least 4 feet tall. State pool barrier rules also apply (<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal</a>). See our
       <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</li>
 </ul>
 <p>The view rule above still applies to every type. An HOA can also be stricter than the Town.</p>
@@ -1119,7 +1119,7 @@ prevention law is in <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/
 <h2>Pool fences in Garner</h2>
 <p>The Town says a pool must be fully separated from neighboring lots and streets by a fence or wall at least
 4 feet tall, built so small children can't pass through (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>). North Carolina's pool barrier rules also apply
-(<a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal</a>).
+(<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal</a>).
 Our <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a> covers the state rules.</p>
 <h2>Replacing an older fence</h2>
 <p>If you're replacing an older fence, the old posts have to come out first, and a post set in concrete in clay
@@ -1138,7 +1138,7 @@ signed easement waiver.</p>
 <h2>Sources</h2>
 <ul class="prose-list">
   <li><a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner Planning: Fences</a></li>
-  <li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
+  <li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
   <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">N.C. Gen. Stat. Chapter 87, Article 8A</a></li>
 </ul>
@@ -1147,7 +1147,7 @@ signed easement waiver.</p>
 
 FAQS = [
  ("Do I need a permit to build a fence in Fuquay-Varina?",
-  "No. The [Town of Fuquay-Varina's fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says a permit is not required to install a fence inside the corporate limits or the ETJ. Pools, sheds, detached garages and other accessory structures do require permits. A barrier around a new pool is part of the pool's permit ([NC Office of the State Fire Marshal](https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits))."),
+  "No. The [Town of Fuquay-Varina's fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says a permit is not required to install a fence inside the corporate limits or the ETJ. Pools, sheds, detached garages and other accessory structures do require permits. A barrier around a new pool is part of the pool's permit ([NC Office of the State Fire Marshal](https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open))."),
  ("How tall can my fence be?",
   "Inside Fuquay-Varina's corporate limits, side and rear yard fences max out at 6 feet and front yard fences at 4 feet, with opaque fences prohibited in front yards. In the ETJ there is no maximum height for side and rear yards. Some websites list 8 feet for Fuquay-Varina — the Town's own [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/) says six. Front yards, side and rear yards, corner lots, and the ETJ are covered in our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/)."),
  ("How do I know if I'm in the town limits or the ETJ?",
@@ -1466,7 +1466,7 @@ def faq_page():
         '<li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>'
         '<li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>'
         '<li><a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">Wake County iMAPS</a></li>'
-        '<li><a href="https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>'
+        '<li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>'
         '<li><a href="https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-delays-implementation-2024-state-building-code" rel="noopener">NC Office of the State Fire Marshal, 2024 code delay</a></li>'
         '<li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation, 2018 NCRC pool barriers</a></li>'
         '<li><a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">North Carolina state soil booklet</a></li>'
@@ -2945,7 +2945,7 @@ This guide covers what does matter: which rules cover your lot, how tall you can
 
 The Town's own answer is no. Its [fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says a permit is not required to install a fence inside Fuquay-Varina's town limits or its ETJ. We summarize this on our [fence FAQ page](/faq.html).
 
-Other projects are different, because pools, sheds, detached garages, and other outbuildings all need permits. If your fence goes around a new pool, the barrier is part of the pool's permit, according to the [NC Office of the State Fire Marshal](https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits).
+Other projects are different, because pools, sheds, detached garages, and other outbuildings all need permits. If your fence goes around a new pool, the barrier is part of the pool's permit, according to the [NC Office of the State Fire Marshal](https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open).
 
 So a normal backyard privacy fence in town usually needs no Town permit. For unusual cases, like corner lots, fences near easements, or commercial property, check with the Town's Planning Department first.
 
@@ -3248,7 +3248,7 @@ Builders often strip, grade, and pack down the soil. That fill is denser and les
 
 ### Should I plan my fence around a future pool?
 
-Yes. Pool barriers have their own North Carolina rules, according to the [NC Office of the State Fire Marshal](https://ncosfm.gov/administrative/2043-swimming-pool-barrier-permits), so plan ahead to avoid replacing part of your fence later.""",
+Yes. Pool barriers have their own North Carolina rules, according to the [NC Office of the State Fire Marshal](https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open), so plan ahead to avoid replacing part of your fence later.""",
     },
     {
         "slug": "fences-for-dogs-fuquay-varina",
