@@ -253,7 +253,7 @@ def footer(depth):
 <div class="container footer-inner">
   <div class="footer-brand">
     <span class="brand-text"><span class="brand-line1">{BRAND_L1}</span><span class="brand-line2">{BRAND_L2}</span></span>
-    <p class="footer-tag">We connect {CITY} and southern Wake County homeowners with independent local fence pros. We don't build fences.</p>
+    <p class="footer-tag">{BRAND} connects homeowners with independent, licensed local fence contractors.</p>
   </div>
   <div class="footer-col"><h2 class="footer-h">Contact</h2>
     <p><a data-call href="tel:{PHONE_TEL}">{PHONE_TEXT}</a></p>
@@ -767,7 +767,7 @@ link. A newer house here may come with a bare backyard when the builder didn't i
 <p>Angier is about six miles southeast of Fuquay-Varina, and it is growing fast. The U.S. Census Bureau
 counted <strong>5,265</strong> people in 2020 and estimates about <strong>9,410</strong> in 2025, a jump of
 nearly 80% (<a href="https://www.census.gov/quickfacts/angiertownnorthcarolina" rel="noopener">Census QuickFacts</a>). Zip code <strong>27501</strong>.</p>
-<p>We don't build fences. We connect Angier homeowners with an independent local fence pro for a free estimate.</p>
+<p>We connect Angier homeowners with an independent local fence pro for a free estimate.</p>
 <h2>Angier is a Harnett County town</h2>
 <p>The Town of Angier is based in Harnett County, not Wake. That means different town and county offices than
 Fuquay-Varina or Holly Springs. It cuts the other way too: zip 27526 crosses into Harnett County, so some homes
@@ -919,7 +919,7 @@ independent local fence pro, and they are free.</p>
 <p>Willow Spring is about seven miles east of Fuquay-Varina, zip code <strong>27592</strong>. It's worth getting the
 name right, because locals notice: the community is <strong>Willow Spring, singular</strong>, even though
 the high school out here is Willow Springs High School.</p>
-<p>We don't build fences. We connect Willow Spring homeowners with an independent local fence pro for a free
+<p>We connect Willow Spring homeowners with an independent local fence pro for a free
 estimate. This page covers the rules to check first and the questions to ask that pro.</p>
 <h2>Unincorporated &mdash; which changes the rules</h2>
 <p>Willow Spring has <strong>no town government</strong>. Johnston County's town list says some parts of Willow Spring
@@ -1016,7 +1016,7 @@ out here, so the same care with post drainage does too. This page is homeowner i
 <p>Garner sits northeast of Fuquay-Varina on the southern edge of Raleigh, in zip code
 <strong>27529</strong>. It is its own town, so Fuquay-Varina's fence rules do not carry over. Here is what
 the Town of Garner posts about residential fences (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>).</p>
-<p>We don't build fences. We connect Garner homeowners with an independent local fence pro for a free estimate.</p>
+<p>We connect Garner homeowners with an independent local fence pro for a free estimate.</p>
 <h2>Do I need a permit for a fence in Garner?</h2>
 <p>Sometimes. The Town says an approved <strong>Zoning Compliance Permit</strong> is required before
 building certain residential fences and walls. The page does not list which ones, so the Town asks you to
@@ -1362,14 +1362,14 @@ f"""<main>
   <div class="container hero-content">
     {content_img(0, lazy=False)}
     <p class="hero-eyebrow">{CITY} &amp; Southern Wake County, {STATE}</p>
-    <h1 id="hero-heading">Fence Installation Quotes in {CITY}, {STATE}</h1>
-    <p class="hero-sub">We connect you with an independent local fence pro for vinyl, wood privacy, aluminum, or
-       chain link. We don't build fences. Asking for a <strong>free estimate</strong> costs nothing.</p>
+    <h1 id="hero-heading">Fence Installation in {CITY}, {STATE}</h1>
+    <p class="hero-sub">Get a <strong>free quote</strong> from a trusted local fence crew for vinyl, wood privacy,
+       aluminum or chain link.</p>
     <div class="hero-cta">
       <a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>
       <a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">{PHONE_SVG} Call {PHONE_TEXT}</a>
     </div>
-    <ul class="hero-badges"><li>Free to ask for an estimate</li><li>Serving {CITY} and nearby</li><li>Town rules linked on every guide</li></ul>
+    <ul class="hero-badges"><li>Free, no-obligation quotes</li><li>Serving {CITY} and nearby</li><li>Town fence rules covered in every guide</li></ul>
   </div>
 </section>
 
@@ -2225,10 +2225,10 @@ POSTS = [
         "meta_desc": "What changes fence cost in Fuquay-Varina and southern Wake? Length, height, gates, clay, old fences, permits, and HOA rules. No made-up prices.",
         "h1": "What Changes the Cost of a Fence in Fuquay-Varina?",
         "date": "2026-11-16",
-        "short_answer": "Fence cost in Fuquay-Varina changes with the material, the length, the height, the gates, the ground, and the rules on your lot. A long solid fence on a slope is a bigger job than a short open fence on flat ground, and this page does not list prices. We connect homeowners with a local fence pro who has to see the yard, and we do not install the fence ourselves.",
+        "short_answer": "Fence cost in Fuquay-Varina changes with the material, the length, the height, the gates, the ground, and the rules on your lot. A long solid fence on a slope is a bigger job than a short open fence on flat ground, and this page does not list prices. We connect homeowners with a local fence pro who has to see the yard.",
         "body": """# What Changes the Cost of a Fence in Fuquay-Varina?
 
-**Quick answer:** Fence cost in Fuquay-Varina changes with the material, the length, the height, the gates, the ground, and the rules on your lot. A long solid fence on a slope is a bigger job than a short open fence on flat ground. This page does not list prices. A local fence pro has to see the yard. We connect homeowners with that pro. We do not install the fence ourselves.
+**Quick answer:** Fence cost in Fuquay-Varina changes with the material, the length, the height, the gates, the ground, and the rules on your lot. A long solid fence on a slope is a bigger job than a short open fence on flat ground. This page does not list prices. A local fence pro has to see the yard. We connect homeowners with that pro.
 
 ## What should I look at before I ask about price?
 
@@ -2331,7 +2331,7 @@ A few notes make the visit clearer:
 - Your HOA rules, if you have them
 - The town or county you think covers the lot
 
-When you want someone to see the yard, [request a free estimate](/#quote) or call or text **(919) 276-8406**. We connect you with a local fence pro who can price the real line. We do not install the fence ourselves.
+When you want someone to see the yard, [request a free estimate](/#quote) or call or text **(919) 276-8406**. We connect you with a local fence pro who can price the real line.
 
 ## Fence cost FAQ
 
@@ -3259,7 +3259,7 @@ The AKC stresses strong, secure gates. A few things to ask about:
 
 ## Get matched with a local fence pro
 
-We don't build fences. We connect you with an independent local fence pro who can look at your yard and your dog's habits. [Request a free estimate](/#quote) or call or text **(919) 276-8406**.
+We connect you with an independent local fence pro who can look at your yard and your dog's habits. [Request a free estimate](/#quote) or call or text **(919) 276-8406**.
 
 ## Dog fence FAQ
 
