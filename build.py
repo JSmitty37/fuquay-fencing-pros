@@ -301,20 +301,48 @@ def biz_ld():
 "hasOfferCatalog":{{"@type":"OfferCatalog","name":"Fence Quotes from Independent Local Pros","itemListElement":[{offers}]}}}}
 </script>"""
 
-OG_ALT = "White vinyl privacy fence with square posts along a green backyard lawn"
+OG_ALT = "Cedar privacy fence with a matching gate in a backyard"
 
-def content_img(depth, lazy):
-    """Brand image. Hero uses eager; anything after the hero uses lazy."""
+# On-page photos: (file stem, alt). Each stem has a 560x294 .jpg and .webp in images/.
+PHOTOS = {
+    "cedar": ("cedar-privacy-fence-gate-560", OG_ALT),
+    "board-on-board": ("board-on-board-wood-fence-560",
+                       "Board-on-board wood privacy fence with a top cap"),
+    "aluminum-pool": ("black-aluminum-pool-fence-560",
+                      "Black aluminum fence around a backyard lawn and pool"),
+}
+# Pages that get a photo other than the cedar one. None means no photo (no real vinyl photo yet).
+SERVICE_PHOTO = {"wood-privacy-fences": "board-on-board", "aluminum-pool-fences": "aluminum-pool",
+                 "vinyl-fences": None}
+
+def content_img(depth, lazy, photo="cedar"):
+    """Photo shown after the page body (lazy). photo=None renders nothing."""
+    if photo is None:
+        return ""
     up = "../" * depth
     loading = "lazy" if lazy else "eager"
+    stem, alt = PHOTOS[photo]
     return (
         # Shown at most 280px wide, so serve a 560px (2x) copy of the photo. og-image.jpg stays
         # the 1200x630 social image.
         f'<figure class="content-figure"><picture>'
-        f'<source type="image/webp" srcset="{up}images/vinyl-fence-560.webp" />'
-        f'<img class="content-img" src="{up}images/vinyl-fence-560.jpg" '
-        f'alt="{html.escape(OG_ALT, quote=True)}" width="560" height="294" '
+        f'<source type="image/webp" srcset="{up}images/{stem}.webp" />'
+        f'<img class="content-img" src="{up}images/{stem}.jpg" '
+        f'alt="{html.escape(alt, quote=True)}" width="560" height="294" '
         f'loading="{loading}" decoding="async" /></picture></figure>'
+    )
+
+def hero_photo():
+    """Homepage hero photo: large, eager, real photo."""
+    return (
+        '<figure class="hero-photo"><picture>'
+        '<source type="image/webp" srcset="images/cedar-privacy-fence-gate-800.webp 800w, '
+        'images/cedar-privacy-fence-gate-1200.webp 1200w" sizes="(max-width: 860px) 92vw, 540px" />'
+        '<img src="images/cedar-privacy-fence-gate-1200.jpg" '
+        'srcset="images/cedar-privacy-fence-gate-800.jpg 800w, images/cedar-privacy-fence-gate-1200.jpg 1200w" '
+        'sizes="(max-width: 860px) 92vw, 540px" '
+        f'alt="{html.escape(OG_ALT, quote=True)}" width="1200" height="800" '
+        'loading="eager" fetchpriority="high" decoding="async" /></picture></figure>'
     )
 
 def related_links(depth, pairs):
@@ -1235,7 +1263,7 @@ def service_page(slug, nav_name, head_name):
             f'<p class="prose-cross">Other services: ' +
             " &middot; ".join(f'<a href="{s}.html">{n}</a>' for s, n, _ in SERVICES if s != slug) +
             f'</p>' + related_links(1, SERVICE_RELATED[slug]) +
-            f'</div></section>' + content_img(1, lazy=True) + form(f"services/{slug}", depth=1) + '</main>' + footer(1))
+            f'</div></section>' + content_img(1, lazy=True, photo=SERVICE_PHOTO.get(slug, "cedar")) + form(f"services/{slug}", depth=1) + '</main>' + footer(1))
 
 AREA_FAQS = {
     "fuquay-varina": [
@@ -1357,10 +1385,9 @@ def home():
                    for s, n, z in AREAS)
     return (head(title, desc, f"{BASE}/", 0, biz_ld()) + header(0) +
 f"""<main>
-<section class="hero" aria-labelledby="hero-heading">
-  <div class="hero-overlay"></div>
-  <div class="container hero-content">
-    {content_img(0, lazy=False)}
+<section class="hero-home" aria-labelledby="hero-heading">
+  <div class="container hero-home-grid">
+  <div class="hero-home-text">
     <p class="hero-eyebrow">{CITY} &amp; Southern Wake County, {STATE}</p>
     <h1 id="hero-heading">Fence Installation in {CITY}, {STATE}</h1>
     <p class="hero-sub">Get a <strong>free quote</strong> from a trusted local fence crew for vinyl, wood privacy,
@@ -1370,6 +1397,8 @@ f"""<main>
       <a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">{PHONE_SVG} Call {PHONE_TEXT}</a>
     </div>
     <ul class="hero-badges"><li>Free, no-obligation quotes</li><li>Serving {CITY} and nearby</li><li>Town fence rules covered in every guide</li></ul>
+  </div>
+  {hero_photo()}
   </div>
 </section>
 
@@ -1602,6 +1631,19 @@ color:#9ed3b4;margin:0 0 .6rem}
 .hero-badges{display:flex;flex-wrap:wrap;gap:1.2rem;list-style:none;padding:0;margin:1.8rem 0 0;
 font-size:.87rem;color:#a9cbb8}
 .hero-badges li::before{content:"✓ ";color:#6fc191;font-weight:700}
+.hero-home{background:var(--warm);border-bottom:1px solid var(--line);padding:3rem 0 3.2rem}
+.hero-home-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:2.4rem;align-items:center}
+.hero-home .hero-eyebrow{color:var(--accent)}
+.hero-home h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 .8rem;color:var(--ink)}
+.hero-home .hero-sub{color:var(--ink-2)}
+.hero-home .btn-ghost{background:#fff;color:var(--accent-d);border:1.5px solid var(--accent-d)}
+.hero-home .btn-ghost:hover{background:var(--warm)}
+.hero-home .hero-badges{color:var(--mute)}
+.hero-home .hero-badges li::before{color:var(--accent)}
+.hero-photo{margin:0}
+.hero-photo img{width:100%;border-radius:var(--rad);aspect-ratio:3/2;object-fit:cover}
+@media(max-width:860px){.hero-home{padding:1.6rem 0 2.4rem}.hero-home-grid{grid-template-columns:1fr;gap:1.4rem}
+.hero-photo{order:-1}.hero-photo img{aspect-ratio:16/9}}
 .section{padding:3.6rem 0}
 .services{background:var(--warm)}
 .section-head{max-width:640px;margin-bottom:2rem}
@@ -3412,12 +3454,14 @@ write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
 write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
 write("README.md", README)
 os.makedirs(os.path.join(OUT, "images"), exist_ok=True)
-write("images/README.md", """# Open Graph image
+write("images/README.md", """# Images
 
-`og-image.jpg` (1200×630) is the image every page uses for `og:image`.
+`og-image.jpg` (1200×630) is the image every page uses for `og:image` (cedar privacy fence with gate).
 
-`vinyl-fence-560.webp` and `vinyl-fence-560.jpg` (560×294) are smaller copies of the same photo for the on-page
-image, which is shown at most 280px wide. Width and height attributes match those pixels.
+`cedar-privacy-fence-gate-800` and `-1200` (.jpg and .webp, 3:2) are the homepage hero photo.
+
+The `-560` files (560×294, .jpg and .webp) are the on-page photos, shown at most 280px wide. `build.py`
+maps pages to them in `PHOTOS` and `SERVICE_PHOTO`. Width and height attributes match those pixels.
 """)
 
 # Article datePublished stays on each post; sitemap lastmod follows the built HTML (see below).
