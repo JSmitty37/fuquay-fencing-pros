@@ -1391,7 +1391,7 @@ f"""<main>
   {hero_photo()}
   <div class="container hero-full-content">
     <p class="hero-eyebrow">{CITY} &amp; Southern Wake County, {STATE}</p>
-    <h1 id="hero-heading">Fence Quotes in {CITY}, {STATE}</h1>
+    <h1 id="hero-heading">Ready for a New Fence in {CITY}?</h1>
     <p class="hero-sub">Get a free quote from an independent local fence pro for vinyl, wood privacy,
        aluminum or chain link.</p>
     <div class="hero-cta">
@@ -1653,6 +1653,7 @@ rgba(8,18,12,0) max(calc(4% + 980px),calc(50% + 440px)))}
 .hero-full::before{background:linear-gradient(180deg,rgba(8,18,12,.74) 0%,rgba(8,18,12,.84) 45%,rgba(8,18,12,.93) 100%)}
 .hero-full-content{padding:2.2rem 0 2rem}
 .hero-full .hero-cta .btn{width:100%}}
+@media(max-width:380px){.hero-full h1{font-size:1.75rem}}
 .section{padding:3.6rem 0}
 .services{background:var(--warm)}
 .section-head{max-width:640px;margin-bottom:2rem}
