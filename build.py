@@ -332,17 +332,19 @@ def content_img(depth, lazy, photo="cedar"):
         f'loading="{loading}" decoding="async" /></picture></figure>'
     )
 
+HERO_ALT = ("Cedar privacy fence with a matching gate in a grassy residential yard, "
+            "with trees behind it")
+HERO_SRCSET = "images/fence-hero-1200.webp 1200w, images/fence-hero-1920.webp 1920w"
+# Preload the hero photo so the browser fetches it before the CSS is parsed (it is the LCP element).
+HERO_PRELOAD = (f'<link rel="preload" as="image" type="image/webp" href="images/fence-hero-1200.webp" '
+                f'imagesrcset="{HERO_SRCSET}" imagesizes="100vw" fetchpriority="high" />\n')
+
 def hero_photo():
-    """Homepage hero photo: large, eager, real photo."""
+    """Homepage hero background photo: full width, eager, high priority."""
     return (
-        '<figure class="hero-photo"><picture>'
-        '<source type="image/webp" srcset="images/cedar-privacy-fence-gate-800.webp 800w, '
-        'images/cedar-privacy-fence-gate-1200.webp 1200w" sizes="(max-width: 860px) 92vw, 540px" />'
-        '<img src="images/cedar-privacy-fence-gate-1200.jpg" '
-        'srcset="images/cedar-privacy-fence-gate-800.jpg 800w, images/cedar-privacy-fence-gate-1200.jpg 1200w" '
-        'sizes="(max-width: 860px) 92vw, 540px" '
-        f'alt="{html.escape(OG_ALT, quote=True)}" width="1200" height="800" '
-        'loading="eager" fetchpriority="high" decoding="async" /></picture></figure>'
+        f'<img class="hero-bg-img" src="images/fence-hero-1200.webp" srcset="{HERO_SRCSET}" sizes="100vw" '
+        f'alt="{html.escape(HERO_ALT, quote=True)}" width="1920" height="1080" '
+        'loading="eager" fetchpriority="high" decoding="async" />'
     )
 
 def related_links(depth, pairs):
@@ -1383,22 +1385,20 @@ def home():
                   f'<p class="card-link"><a href="services/{s}.html">{n} details &rarr;</a></p></div></article>')
     zips = "".join(f'<li><strong><a href="areas/{s}.html">{n}</a></strong> <span>{z}</span></li>'
                    for s, n, z in AREAS)
-    return (head(title, desc, f"{BASE}/", 0, biz_ld()) + header(0) +
+    return (head(title, desc, f"{BASE}/", 0, biz_ld(), extra_meta=HERO_PRELOAD) + header(0) +
 f"""<main>
-<section class="hero-home" aria-labelledby="hero-heading">
-  <div class="container hero-home-grid">
-  <div class="hero-home-text">
+<section class="hero-full" aria-labelledby="hero-heading">
+  {hero_photo()}
+  <div class="container hero-full-content">
     <p class="hero-eyebrow">{CITY} &amp; Southern Wake County, {STATE}</p>
-    <h1 id="hero-heading">Fence Installation in {CITY}, {STATE}</h1>
-    <p class="hero-sub">Get a <strong>free quote</strong> from a trusted local fence crew for vinyl, wood privacy,
+    <h1 id="hero-heading">Fence Quotes in {CITY}, {STATE}</h1>
+    <p class="hero-sub">Get a free quote from an independent local fence pro for vinyl, wood privacy,
        aluminum or chain link.</p>
     <div class="hero-cta">
-      <a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>
+      <a class="btn btn-primary btn-xl" href="#quote">Get My Free Estimate</a>
       <a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">{PHONE_SVG} Call {PHONE_TEXT}</a>
     </div>
     <ul class="hero-badges"><li>Free, no-obligation quotes</li><li>Serving {CITY} and nearby</li><li>Town fence rules covered in every guide</li></ul>
-  </div>
-  {hero_photo()}
   </div>
 </section>
 
@@ -1631,19 +1631,28 @@ color:#9ed3b4;margin:0 0 .6rem}
 .hero-badges{display:flex;flex-wrap:wrap;gap:1.2rem;list-style:none;padding:0;margin:1.8rem 0 0;
 font-size:.87rem;color:#a9cbb8}
 .hero-badges li::before{content:"✓ ";color:#6fc191;font-weight:700}
-.hero-home{background:var(--warm);border-bottom:1px solid var(--line);padding:3rem 0 3.2rem}
-.hero-home-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:2.4rem;align-items:center}
-.hero-home .hero-eyebrow{color:var(--accent)}
-.hero-home h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 .8rem;color:var(--ink)}
-.hero-home .hero-sub{color:var(--ink-2)}
-.hero-home .btn-ghost{background:#fff;color:var(--accent-d);border:1.5px solid var(--accent-d)}
-.hero-home .btn-ghost:hover{background:var(--warm)}
-.hero-home .hero-badges{color:var(--mute)}
-.hero-home .hero-badges li::before{color:var(--accent)}
-.hero-photo{margin:0}
-.hero-photo img{width:100%;border-radius:var(--rad);aspect-ratio:3/2;object-fit:cover}
-@media(max-width:860px){.hero-home{padding:1.6rem 0 2.4rem}.hero-home-grid{grid-template-columns:1fr;gap:1.4rem}
-.hero-photo{order:-1}.hero-photo img{aspect-ratio:16/9}}
+.hero-full{position:relative;display:flex;align-items:center;min-height:max(560px,76vh);
+background:#16241b;color:#fff;overflow:hidden}
+.hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero-full::before{content:"";position:absolute;inset:0;z-index:1;
+/* Dark behind the 600px text column wherever the container sits, then fade out. */
+background:linear-gradient(90deg,rgba(8,18,12,.88) 0,rgba(8,18,12,.8) max(calc(4% + 620px),calc(50% + 60px)),
+rgba(8,18,12,0) max(calc(4% + 980px),calc(50% + 440px)))}
+.hero-full-content{position:relative;z-index:2;padding:3.5rem 0}
+.hero-full-content>*{max-width:600px}
+.hero-full .hero-eyebrow{color:#cfe9d9}
+.hero-full h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.1;margin:0 0 1rem;color:#fff}
+.hero-full .hero-sub{font-size:clamp(1.125rem,1.6vw,1.25rem);line-height:1.5;color:#f4f7f5;max-width:34em;margin:0 0 1.7rem}
+.hero-full .hero-badges{color:#fff;font-size:.95rem;font-weight:500;gap:.6rem 1.4rem}
+.hero-full .hero-badges li::before{color:#8fe0b0}
+.btn-xl{padding:1.15rem 2rem;font-size:1.15rem;font-weight:700}
+.hero-full .btn-primary{background:#f2b633;color:#14281d;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.hero-full .btn-primary:hover{background:#ffc94d}
+.hero-full .btn-ghost{background:rgba(0,0,0,.25);border-color:rgba(255,255,255,.85)}
+@media(max-width:900px){.hero-full{min-height:max(480px,60vh);align-items:flex-end}
+.hero-full::before{background:linear-gradient(180deg,rgba(8,18,12,.74) 0%,rgba(8,18,12,.84) 45%,rgba(8,18,12,.93) 100%)}
+.hero-full-content{padding:2.2rem 0 2rem}
+.hero-full .hero-cta .btn{width:100%}}
 .section{padding:3.6rem 0}
 .services{background:var(--warm)}
 .section-head{max-width:640px;margin-bottom:2rem}
@@ -3458,7 +3467,7 @@ write("images/README.md", """# Images
 
 `og-image.jpg` (1200×630) is the image every page uses for `og:image` (cedar privacy fence with gate).
 
-`cedar-privacy-fence-gate-800` and `-1200` (.jpg and .webp, 3:2) are the homepage hero photo.
+`fence-hero-1920.webp` and `fence-hero-1200.webp` are the homepage hero background (srcset, preloaded).
 
 The `-560` files (560×294, .jpg and .webp) are the on-page photos, shown at most 280px wide. `build.py`
 maps pages to them in `PHOTOS` and `SERVICE_PHOTO`. Width and height attributes match those pixels.
