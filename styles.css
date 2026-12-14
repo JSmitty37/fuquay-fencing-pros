@@ -48,6 +48,19 @@ color:#9ed3b4;margin:0 0 .6rem}
 .hero-badges{display:flex;flex-wrap:wrap;gap:1.2rem;list-style:none;padding:0;margin:1.8rem 0 0;
 font-size:.87rem;color:#a9cbb8}
 .hero-badges li::before{content:"✓ ";color:#6fc191;font-weight:700}
+.hero-home{background:var(--warm);border-bottom:1px solid var(--line);padding:3rem 0 3.2rem}
+.hero-home-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:2.4rem;align-items:center}
+.hero-home .hero-eyebrow{color:var(--accent)}
+.hero-home h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 .8rem;color:var(--ink)}
+.hero-home .hero-sub{color:var(--ink-2)}
+.hero-home .btn-ghost{background:#fff;color:var(--accent-d);border:1.5px solid var(--accent-d)}
+.hero-home .btn-ghost:hover{background:var(--warm)}
+.hero-home .hero-badges{color:var(--mute)}
+.hero-home .hero-badges li::before{color:var(--accent)}
+.hero-photo{margin:0}
+.hero-photo img{width:100%;border-radius:var(--rad);aspect-ratio:3/2;object-fit:cover}
+@media(max-width:860px){.hero-home{padding:1.6rem 0 2.4rem}.hero-home-grid{grid-template-columns:1fr;gap:1.4rem}
+.hero-photo{order:-1}.hero-photo img{aspect-ratio:16/9}}
 .section{padding:3.6rem 0}
 .services{background:var(--warm)}
 .section-head{max-width:640px;margin-bottom:2rem}
