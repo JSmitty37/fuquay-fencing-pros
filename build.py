@@ -253,7 +253,7 @@ def footer(depth):
 <div class="container footer-inner">
   <div class="footer-brand">
     <span class="brand-text"><span class="brand-line1">{BRAND_L1}</span><span class="brand-line2">{BRAND_L2}</span></span>
-    <p class="footer-tag">{BRAND} connects homeowners with independent, licensed local fence contractors.</p>
+    <p class="footer-tag">{BRAND} connects homeowners with independent local fence contractors.</p>
   </div>
   <div class="footer-col"><h2 class="footer-h">Contact</h2>
     <p><a data-call href="tel:{PHONE_TEL}">{PHONE_TEXT}</a></p>
