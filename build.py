@@ -398,14 +398,15 @@ def write(path, content):
 SERVICE_BODY = {
 "vinyl-fences": ("""
 <h2>Why people pick vinyl in Fuquay-Varina</h2>
-<p>Most people who pick vinyl are picking less upkeep. The area gets about <strong>46 inches of rain a year</strong>,
-and July's normal high is about 91&deg;F, based on 1991&ndash;2020 normals for Raleigh-Durham
+<p>Most people who pick vinyl want a fence they never have to paint or stain. The trade-off is heat and sun.
+July's normal high here is about 91&deg;F, based on 1991&ndash;2020 normals for Raleigh-Durham
 (<a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh</a>).
-Wood in a wet, hot climate needs stain and sealer on a schedule. Vinyl doesn't need paint or stain.</p>
+A long vinyl run that faces south or west takes the most sun, so ask the fence pro whether the vinyl has UV
+protection and what the maker's warranty covers for fading and warping.</p>
 <h2>White vinyl and red clay</h2>
 <p>North Carolina's state soil is Cecil, a red Piedmont soil
 (<a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">NC state soil guide</a>).
-Its red color comes from iron, and the clay sits under a sandy top layer about 8 inches deep
+The USDA says its red color comes from iron
 (<a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA Cecil soil series</a>).
 When rain splashes bare clay onto a white fence, the bottom of the fence is the first part to look orange,
 most of all on a new lot or next to a mulch bed where soil is still bare.</p>
@@ -422,18 +423,27 @@ most of all on a new lot or next to a mulch bed where soil is still bare.</p>
   <li><strong>Vinyl picket</strong> &mdash; an open style that can work in a front yard</li>
   <li><strong>Semi-privacy and lattice-top</strong> &mdash; privacy with some light through</li>
 </ul>
-<p>Inside Fuquay-Varina town limits, a side or rear fence can be up to 6 feet. A front yard fence can be up to
-4 feet and can't be solid (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
-Corner lots and the ETJ are in our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.
-An HOA can be stricter, so get its approval in writing first.</p>
-<p>A long run that faces south or west gets more sun than one on the north side. Ask the fence pro whether
-the vinyl has UV protection and what the maker's warranty covers.</p>
+<h2>Can a vinyl privacy fence go in my front yard?</h2>
+<p>Not inside Fuquay-Varina town limits. The Town's ordinance says a front yard fence can be up to 4 feet and
+can't be solid (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
+That makes solid vinyl privacy panels a side and rear yard choice, where the limit is 6 feet. Vinyl picket or
+semi-privacy is the usual way to get the vinyl look out front. Corner lots and the ETJ are in our
+<a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>. An HOA can be stricter, so get
+its approval in writing first.</p>
+<h2>Which side of a vinyl fence faces the neighbor?</h2>
+<p>The finished side. The Town's ordinance says fencing is installed with the finished surface facing out to a
+public street or an adjacent property
+(<a href="https://online.flippingbook.com/view/1031340238/222/" rel="noopener">Land Development Ordinance, Sec. 9-1303(a)</a>), and the Town's fence
+FAQ says to keep a fence at least 3 inches from the property line
+(<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). Many vinyl panels look
+the same on both sides, but rails and post caps don't always, so ask which way the panels will face.</p>
 <h2>Sources</h2>
 <ul class="prose-list">
   <li><a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh, 1991&ndash;2020 climate normals (Raleigh-Durham)</a></li>
   <li><a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">Soil Science Society of America, North Carolina state soil booklet</a></li>
   <li><a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA NRCS, Cecil soil series description</a></li>
   <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+  <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>
 </ul>
 """, "Vinyl fences in Fuquay-Varina, NC: privacy and picket styles, red clay stains, and sun. Get matched with an independent local fence pro. Free quotes."),
 
@@ -459,8 +469,11 @@ carelessly, it fails in a few predictable places.</p>
   <li><strong>Termites and rot.</strong> Untreated wood in the ground breaks down faster. Treatment for ground
       contact slows rot and insect damage, but it can't save a post that sits in a wet hole.</li>
 </ul>
-<p>Inside town limits, side and rear fences can be up to 6 feet. In the ETJ, the Town sets no side or rear
-height cap. Front yards and corner lots are different. See our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p>
+<h2>How tall can a wood privacy fence be?</h2>
+<p>Up to 6 feet in side and rear yards inside town limits. In the ETJ, the Town's ordinance sets no side or rear
+height cap (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance, Sec. 9-1303</a>).
+If you want an 8-foot wood fence, check whether your lot is in town or the ETJ first. Front yards and corner
+lots are different. See our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p>
 <h2>Posts make or break the fence</h2>
 <p>Cecil, a common soil here, has a sandy top layer about 8 inches deep. Below that is red clay, listed at
 <strong>35 to 70 percent clay</strong> (<a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA Cecil soil series</a>).
@@ -849,21 +862,6 @@ is inside a town's limits, that town's rules apply instead.</p>
   works. The decision is up to your HOA.</li>
   <li>Call <a href="https://nc811.org/" rel="noopener">NC 811</a> before anyone digs.</li>
 </ol>
-<h2>Angier fence FAQ</h2>
-<h3>Do I need a permit to build a fence in Angier?</h3>
-<p>Inside town limits, yes. The Town requires a land use permit for a fence. In unincorporated Harnett County,
-the county says no fence permit is required on a residential lot.</p>
-<h3>Can I build a fence taller than 6 feet in Angier?</h3>
-<p>Only with a special use permit from the Board of Adjustment on a residential property.</p>
-<h3>Can a fence go in an easement in Angier?</h3>
-<p>No. The ordinance says fences can't be installed within or across any private or public easement.</p>
-<h3>What if my yard is in a floodplain?</h3>
-<p>The ordinance requires at least four inches of open space at the base of the fence so water can flow
-through.</p>
-<h2>New lots, packed soil</h2>
-<p>Angier's growth means a lot of new construction, and new construction often means bare graded lots with
-packed fill soil. Packed clay drains slowly, so post depth and drainage at the post base matter. Our guide to
-<a href="../blog/piedmont-red-clay-fence-posts/">red clay and fence posts</a> explains why.</p>
 <h2>Chain link fences in Angier: what to check first</h2>
 <p>Chain link is a common pick for dogs and long property lines. In Angier, check these things before you pick
 it.</p>
@@ -884,11 +882,6 @@ it.</p>
       it recommends building 1 foot off the property line
       (<a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a>).</li>
 </ol>
-<h3>What changes the cost of a chain link fence</h3>
-<p>We don't list prices, because a local fence pro has to see the yard. These are the things that usually change
-the job: how many feet of fence, the height, galvanized or coated chain link, how many gates and how wide they are,
-how many corners and ends the line has, and the ground, like a slope, brush, or an old fence to remove. Our guide to
-<a href="../blog/fence-cost-factors-fuquay-varina/">what changes fence cost</a> goes through each one.</p>
 <h3>Questions to ask a fence pro about chain link in Angier</h3>
 <ul class="prose-list">
   <li>"Is my home inside Angier's town limits, and who will apply for the land use permit?"</li>
@@ -899,37 +892,52 @@ how many corners and ends the line has, and the ground, like a slope, brush, or 
   <li>"Who contacts NC 811, and when?" NC 811 says to call three working days before digging
       (<a href="https://nc811.org/" rel="noopener">NC 811</a>).</li>
 </ul>
-<h2>Vinyl, wood, and aluminum fences in Angier</h2>
-<p>Inside town limits, every one of these needs the Town's land use permit, and the same 4-foot front and
-6-foot side and rear limits apply. The Town's fence table also says which materials can go in each yard, so ask
-Planning before you pick one
-(<a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting</a>).</p>
-<ul class="prose-list">
-  <li><strong>Vinyl.</strong> No paint or stain. White vinyl near bare red clay can stain at the bottom, so grass or
-      mulch along the line helps. See our <a href="../services/vinyl-fences.html">vinyl fence page</a>.</li>
-  <li><strong>Wood privacy.</strong> Posts in the ground should be treated for ground contact, often labeled UC4A
-      (<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>). See our
-      <a href="../services/wood-privacy-fences.html">wood privacy page</a>.</li>
-  <li><strong>Aluminum.</strong> Often picked for a front yard look or a pool. A pool fence also has to meet state
-      pool barrier rules (<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal</a>). See our <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</li>
-</ul>
-<h2>"No-dig" fences in Angier</h2>
-<p>Some fences are sold as "no-dig," with posts driven or anchored instead of set in dug holes. The Town's
-permit and height rules still apply inside town limits, because the permit covers installing a fence, not how
-the posts go in. Driven posts still go into the ground, so contact NC 811 before work starts
-(<a href="https://nc811.org/" rel="noopener">NC 811</a>). Ask the fence pro how the posts are anchored in our
-clay and what holds the fence steady in wind.</p>
+<h2>Vinyl fences in Angier</h2>
+<p>Inside town limits, a vinyl fence needs the Town's Land Use Permit, the same as any fence. The Town's
+Planning &amp; Permitting page lists fences, along with pools, decks and sheds, among the projects that need
+one (<a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting</a>). Vinyl privacy can be up to 6 feet in
+side and rear yards and 4 feet in the front yard. The ordinance's fence table names vinyl among its materials,
+but it sets materials yard by yard, so ask Planning whether vinyl is allowed in the yard you want
+(<a href="https://www.angier.org/AgendaCenter/ViewFile/Agenda/_04222025-62" rel="noopener">Board of Adjustment packet, UDO 7.3.5</a>).</p>
+<p>If any part of the fence line is in a floodplain or wetland area, the ordinance requires at least four inches
+of open space at the base so water can flow through (<a href="https://www.angier.org/AgendaCenter/ViewFile/Agenda/_04222025-62" rel="noopener">UDO 7.3.5</a>). A solid vinyl panel
+set flush to the ground won't meet that, so ask the fence pro how they'll leave the gap. Care and style tips are
+on our <a href="../services/vinyl-fences.html">vinyl fence page</a>.</p>
+<h2>Wood privacy fences in Angier</h2>
+<p>A wood privacy fence can be up to 6 feet tall in an Angier side or rear yard. Going taller on a residential
+lot takes a special use permit from the Board of Adjustment (<a href="https://www.angier.org/AgendaCenter/ViewFile/Agenda/_04222025-62" rel="noopener">UDO 7.3.5</a>). The
+ordinance also says a fence can't be built within or across any private or public easement, so check your plat
+for easements along the back line before it's staked.</p>
+<p>Posts in the ground should be treated for ground contact, often labeled UC4A
+(<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>). Post and board tips are on our
+<a href="../services/wood-privacy-fences.html">wood privacy page</a>.</p>
+<h2>Aluminum and pool fences in Angier</h2>
+<p>A pool and its fence both need the Town's Land Use Permit inside town limits
+(<a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting</a>). The state's pool barrier rules apply on
+top of that. In a February 2025 letter, the NC Office of the State Fire Marshal quoted the 2018 code: the barrier
+must be at least 48 inches tall, and walk-through gates must open away from the pool and close and latch on
+their own (<a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation</a>). OSFM also says the barrier for a new pool is
+part of the pool's permit (<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC OSFM: pool barrier permits</a>).</p>
+<p>Angier's front yard limit is 4 feet, which is exactly 48 inches, so a pool barrier in a front yard has no
+room to spare (<a href="https://www.angier.org/AgendaCenter/ViewFile/Agenda/_04222025-62" rel="noopener">UDO 7.3.5</a>). More detail is on our
+<a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</p>
 <h2>Gates and repairs in Angier</h2>
 <p>The ordinance requires a land use permit for "the installation of a fence" inside town limits. It does not
 say how it treats a repair or a new gate on an old fence, so ask Planning before you start
 (<a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting</a>).
 For gates, think about what needs to get through: a mower, a trailer, or a truck. A pool gate must close and
 latch on its own under state rules (<a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation</a>).</p>
-<h2>Fence types for Angier homes</h2>
-<p>Vinyl privacy, wood privacy, aluminum and pool-code enclosures, and chain link for larger lots. When the run
-is long, our guide to <a href="../blog/chain-link-fence-southern-wake/">when chain link still makes sense in
-southern Wake</a> covers dogs, budget, and how coating rules differ by town. Estimates come from an
-independent local fence pro, and they are free.</p>
+<h2>Angier fence FAQ</h2>
+<h3>Do I need a permit to build a fence in Angier?</h3>
+<p>Inside town limits, yes. The Town requires a land use permit for a fence. In unincorporated Harnett County,
+the county says no fence permit is required on a residential lot.</p>
+<h3>Can I build a fence taller than 6 feet in Angier?</h3>
+<p>Only with a special use permit from the Board of Adjustment on a residential property.</p>
+<h3>Can a fence go in an easement in Angier?</h3>
+<p>No. The ordinance says fences can't be installed within or across any private or public easement.</p>
+<h3>What if my yard is in a floodplain?</h3>
+<p>The ordinance requires at least four inches of open space at the base of the fence so water can flow
+through.</p>
 <h2>Sources</h2>
 <ul class="prose-list">
   <li><a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting Information</a></li>
@@ -1066,24 +1074,28 @@ split rail. In residential districts, the Town lists these heights (<a href="htt
 <p>The Town adds that these heights apply only if the fence does not block the view drivers and people on
 foot need on driveways and streets. On a corner or next to a driveway, ask Planning before you pick a
 height.</p>
-<h2>Privacy, vinyl, aluminum, and chain link fences in Garner</h2>
-<p>Garner's height rules depend on whether a fence is solid or open, not on the material. Here is how that
-works for the fence types people ask about most (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>):</p>
-<ul class="prose-list">
-  <li><strong>Wood or vinyl privacy fence.</strong> A privacy fence is a solid fence. It can be up to 4 feet in a
-      front or corner side yard and up to 6 feet in side and rear yards. Going up to 8 feet takes a special
-      exception from the Board of Adjustment. See our <a href="../services/wood-privacy-fences.html">wood privacy</a>
-      and <a href="../services/vinyl-fences.html">vinyl</a> pages.</li>
-  <li><strong>Chain link.</strong> The Town names chain link as an open fence. It can be up to 4 feet in a front
-      or corner side yard. In side and rear yards, the Town lists any structurally sound height. See our
-      <a href="../services/chain-link-fences.html">chain link page</a>.</li>
-  <li><strong>Aluminum or other see-through fence.</strong> If you can see through it, ask Planning to confirm it
-      counts as an open fence before you plan the height.</li>
-  <li><strong>Pool fence.</strong> The Town says a pool must be fully separated from neighboring lots and streets
-      by a fence or wall at least 4 feet tall. State pool barrier rules also apply (<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal</a>). See our
-      <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</li>
-</ul>
-<p>The view rule above still applies to every type. An HOA can also be stricter than the Town.</p>
+<h2>Wood and vinyl privacy fences in Garner</h2>
+<p>Garner counts a privacy fence as a <strong>solid</strong> fence, whether it's wood or vinyl. A solid fence can be
+up to 4 feet in a front or corner side yard and up to 6 feet in side and rear yards. A solid fence up to 8 feet
+in a side or rear yard is allowed only as a special exception from the Board of Adjustment
+(<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>). The Town also requires a Zoning Compliance Permit for
+certain residential fences and asks you to talk with Planning before you apply. See our
+<a href="../services/wood-privacy-fences.html">wood privacy</a> and <a href="../services/vinyl-fences.html">vinyl</a> pages.</p>
+<h2>Chain link and split rail fences in Garner</h2>
+<p>The Town names chain link and split rail as <strong>open</strong> fences. An open fence can be up to 4 feet in a
+front or corner side yard. In side and rear yards, the Town allows any structurally sound height
+(<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>). So an open fence has no fixed height cap in a Garner
+backyard. The view rule still applies near driveways and streets. See our
+<a href="../services/chain-link-fences.html">chain link page</a>.</p>
+<h2>Aluminum and pool fences in Garner</h2>
+<p>The Town's fence page doesn't name aluminum. A see-through aluminum fence may count as open, but ask Planning to
+confirm before you plan the height. For pools, the Town says a pool must be fully separated from neighboring lots
+and streets by a fence or wall at least 4 feet tall, built so small children can't pass through
+(<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>). State rules call for a barrier at least 48 inches tall with
+gates that close and latch on their own (<a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation</a>), and OSFM says the
+barrier is part of the pool's permit (<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC OSFM: pool barrier permits</a>). See our
+<a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a>.</p>
+<p>An HOA can be stricter than the Town on any of these.</p>
 <h2>Where can a fence go on my lot?</h2>
 <ul class="prose-list">
   <li><strong>Property line.</strong> The Town's ordinance has no fence setback, but the Town recommends
@@ -1116,11 +1128,6 @@ your HOA will.</p>
 publicly managed underground lines for free. It does not mark private lines on private property
 (<a href="https://nc811.org/" rel="noopener">NC 811</a>). North Carolina's underground damage
 prevention law is in <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">G.S. Chapter 87, Article 8A</a>.</p>
-<h2>Pool fences in Garner</h2>
-<p>The Town says a pool must be fully separated from neighboring lots and streets by a fence or wall at least
-4 feet tall, built so small children can't pass through (<a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner: Fences</a>). North Carolina's pool barrier rules also apply
-(<a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal</a>).
-Our <a href="../services/aluminum-pool-fences.html">aluminum and pool fence page</a> covers the state rules.</p>
 <h2>Replacing an older fence</h2>
 <p>If you're replacing an older fence, the old posts have to come out first, and a post set in concrete in clay
 can be hard to pull. A replacement is also a chance to fix drainage at the post base. Our <a href="../blog/piedmont-red-clay-fence-posts/">red clay fence
@@ -1139,6 +1146,7 @@ signed easement waiver.</p>
 <ul class="prose-list">
   <li><a href="https://www.garnernc.gov/departments/planning/citizen-resources/fences" rel="noopener">Town of Garner Planning: Fences</a></li>
   <li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>
+  <li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation, 2018 NCRC pool barriers (Feb. 14, 2025)</a></li>
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
   <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html" rel="noopener">N.C. Gen. Stat. Chapter 87, Article 8A</a></li>
 </ul>
