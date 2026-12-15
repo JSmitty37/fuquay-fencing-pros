@@ -423,7 +423,7 @@ most of all on a new lot or next to a mulch bed where soil is still bare.</p>
   <li><strong>Semi-privacy and lattice-top</strong> &mdash; privacy with some light through</li>
 </ul>
 <p>Inside Fuquay-Varina town limits, a side or rear fence can be up to 6 feet. A front yard fence can be up to
-4 feet and can't be solid (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
+4 feet and can't be solid (<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
 Corner lots and the ETJ are in our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.
 An HOA can be stricter, so get its approval in writing first.</p>
 <p>A long run that faces south or west gets more sun than one on the north side. Ask the fence pro whether
@@ -433,7 +433,7 @@ the vinyl has UV protection and what the maker's warranty covers.</p>
   <li><a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh, 1991&ndash;2020 climate normals (Raleigh-Durham)</a></li>
   <li><a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">Soil Science Society of America, North Carolina state soil booklet</a></li>
   <li><a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA NRCS, Cecil soil series description</a></li>
-  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
 </ul>
 """, "Vinyl fences in Fuquay-Varina, NC: privacy and picket styles, red clay stains, and sun. Get matched with an independent local fence pro. Free quotes."),
 
@@ -451,7 +451,7 @@ carelessly, it fails in a few predictable places.</p>
   <li><strong>Ground contact.</strong> Inside town limits, Fuquay-Varina's ordinance calls for a <strong>2-inch
       clearance</strong> between the bottom of most fences and the ground, so stormwater can drain. In the ETJ,
       the 2-inch gap applies to privacy fences
-      (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance</a>, <a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). That gap also keeps the bottom
+      (<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Land Development Ordinance</a>, <a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). That gap also keeps the bottom
       board out of wet soil.</li>
   <li><strong>Freeze and thaw.</strong> January's normal low is about 32&deg;F, and the area averages about 5 inches
       of snow a year (<a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">NWS Raleigh</a>).
@@ -478,7 +478,7 @@ Many post holes in town end up in clay. A few things to know before you compare 
 inside town limits or the ETJ (<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>).</p>
 <h2>Sources</h2>
 <ul class="prose-list">
-  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>
   <li><a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh, 1991&ndash;2020 climate normals (Raleigh-Durham)</a></li>
   <li><a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA NRCS, Cecil soil series description</a></li>
@@ -527,7 +527,7 @@ pool's permit, not a separate one (<a href="https://ncosfm.gov/residential/av105
 that issues your pool permit when the barrier will be inspected.</p>
 <h2>Watch the 4-foot front yard limit</h2>
 <p>Inside Fuquay-Varina town limits, a front yard fence can't be taller than 4 feet, and solid fences aren't
-allowed there (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance, fence section</a>). A pool barrier has to be at
+allowed there (<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Land Development Ordinance, fence section</a>). A pool barrier has to be at
 least 48 inches, which is exactly 4 feet, so a front yard pool barrier has no room to spare. Most pools fit
 better in the side or back yard. Our <a href="../blog/fence-height-limits-fuquay-varina/">fence height
 limits guide</a> covers each yard. Before you plan a fence near the front of the house, call the Town of
@@ -541,7 +541,7 @@ Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, 
   <li><a href="https://www.ncosfm.gov/residential/av1052-pool-barriers-automated-covers-and-other-common-questions-addressed/open" rel="noopener">OSFM: AV105.2 pool barriers, automated covers and other common questions</a></li>
   <li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">OSFM: Swimming pool barrier permits</a></li>
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina: fence FAQ</a></li>
-  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
 </ul>
 """, "NC pool barrier basics for an aluminum pool fence in Fuquay-Varina: 48 inches tall, no gap a 4-inch ball fits through, self-closing gates. Sources linked."),
 
@@ -553,11 +553,11 @@ kind blends in better against trees and grass.</p>
 <h2>What Fuquay-Varina's ordinance says about chain link specifically</h2>
 <p>The Town's Land Development Ordinance calls chain link out by name. Inside the corporate limits,
 <strong>chain link must be coated in black or green</strong>. In a nonresidential front yard it is not allowed
-at all (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance, fence section</a>; full ordinance on the Town's
+at all (<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Land Development Ordinance, fence section</a>; full ordinance on the Town's
 <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>).</p>
 <p>Out in the <strong>ETJ</strong>, the rules loosen: the ordinance says no fence material is prohibited, and
 there is no maximum height in side and rear yards
-(<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance, Sec. 9-1303</a>).
+(<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Land Development Ordinance, Sec. 9-1303</a>).
 Same mailing address, different rules. Check which one covers your lot before anyone quotes the job.</p>
 <h2>Chain link in Angier and Willow Spring</h2>
 <p>Chain link rules change once you leave Fuquay-Varina. Inside Angier's town limits, a fence needs a land use
@@ -579,10 +579,10 @@ galvanized are covered in <a href="../blog/chain-link-fence-southern-wake/">when
 says to keep a fence at least 3 inches from the property line
 (<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>). Inside town limits, the
 ordinance's 2-inch ground gap does not apply to chain link
-(<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Sec. 9-1303</a>).</p>
+(<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Sec. 9-1303</a>).</p>
 <h2>Sources</h2>
 <ul class="prose-list">
-  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
   <li><a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">Town of Fuquay-Varina document downloads (full ordinance)</a></li>
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>
 </ul>
@@ -609,7 +609,7 @@ can be under different height limits, different school districts and different c
   </table></div>
   <p class="callout-note">You may see other sites claim 8 feet for side and rear yards. The Town's own Land
   Development Ordinance says <strong>six</strong> inside town limits
-  (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">fence section</a>; full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>).</p>
+  (<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">fence section</a>; full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>).</p>
 </div>
 <p>Front, side, and rear yards, corner lots, and the ETJ are covered in our <a href="../blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p>
 <h2>You probably don't need a permit &mdash; but you do need your HOA</h2>
@@ -621,7 +621,7 @@ restrictions can be stricter, and the Town's standards still apply on top of the
 fence for your HOA or promise that your HOA will.</p>
 <p>For how that approval usually works, see our <a href="../blog/hoa-fence-approval-fuquay-varina/">HOA fence approval guide</a>.</p>
 <h2>Other Town fence rules</h2>
-<p>These come from the Town's <a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">fence FAQ</a> and its <a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Land Development Ordinance</a>.</p>
+<p>These come from the Town's <a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">fence FAQ</a> and its <a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Land Development Ordinance</a>.</p>
 <ul class="prose-list">
   <li>Finished side faces outward, toward the street or your neighbor</li>
   <li>A <strong>2-inch clearance</strong> from the bottom of most fences to grade inside town limits, for
@@ -677,7 +677,7 @@ depot.</p>
 <h2>Sources</h2>
 <ul class="prose-list">
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina: fence FAQ</a></li>
-  <li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
   <li><a href="https://www.fuquay-varina.org/1688/ETJ-Expansion" rel="noopener">Town of Fuquay-Varina: ETJ expansion</a></li>
   <li><a href="https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2025-30.html" rel="noopener">N.C. Session Law 2025-30</a> and <a href="https://www.wake.gov/departments-government/planning/extraterritorial-jurisdiction-etj" rel="noopener">Wake County: extraterritorial jurisdiction</a></li>
   <li><a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">Wake County: iMAPS</a></li>
@@ -1149,7 +1149,7 @@ FAQS = [
  ("Do I need a permit to build a fence in Fuquay-Varina?",
   "No. The [Town of Fuquay-Varina's fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says a permit is not required to install a fence inside the corporate limits or the ETJ. Pools, sheds, detached garages and other accessory structures do require permits. A barrier around a new pool is part of the pool's permit ([NC Office of the State Fire Marshal](https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open))."),
  ("How tall can my fence be?",
-  "Inside Fuquay-Varina's corporate limits, side and rear yard fences max out at 6 feet and front yard fences at 4 feet, with opaque fences prohibited in front yards. In the ETJ there is no maximum height for side and rear yards. Some websites list 8 feet for Fuquay-Varina — the Town's own [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/) says six. Front yards, side and rear yards, corner lots, and the ETJ are covered in our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/)."),
+  "Inside Fuquay-Varina's corporate limits, side and rear yard fences max out at 6 feet and front yard fences at 4 feet, with opaque fences prohibited in front yards. In the ETJ there is no maximum height for side and rear yards. Some websites list 8 feet for Fuquay-Varina — the Town's own [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/) says six. Front yards, side and rear yards, corner lots, and the ETJ are covered in our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/)."),
  ("How do I know if I'm in the town limits or the ETJ?",
   "Your mailing address won't tell you. Zip 27526 reaches well past town limits, and its southern part is in Harnett County. Wake County's [iMAPS](https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information) shows a Jurisdiction line for an address, or you can call the Town of Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, not ours."),
  ("Does my HOA have to approve the fence?",
@@ -1418,7 +1418,7 @@ f"""<main>
     <div class="why-grid">
       <div class="why-item"><h3>Which rules apply to your lot</h3>
         <p>Inside town limits, side and rear fences can be up to 6 feet. In the ETJ, the Town sets no maximum
-           for side and rear yards (<a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
+           for side and rear yards (<a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town ordinance, Sec. 9-1303</a>).
            Same 27526 address, different rules, so check which one covers your lot before anyone quotes the job.
            Front, side, rear, corner lots, and the ETJ are in our <a href="blog/fence-height-limits-fuquay-varina/">fence height limits guide</a>.</p></div>
       <div class="why-item"><h3>No permit needed &mdash; but your HOA matters</h3>
@@ -1434,7 +1434,7 @@ f"""<main>
       <div class="why-item"><h3>Every fence style</h3>
         <p>Vinyl, wood, aluminum, and chain link. Tell us what the property needs, and we'll connect you with a local pro.</p></div>
     </div>
-    <p class="prose-cross">Sources: <a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a> &middot;
+    <p class="prose-cross">Sources: <a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a> &middot;
        <a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a> &middot;
        <a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA Cecil soil series</a></p>
   </div>
@@ -1464,7 +1464,7 @@ def faq_page():
     body += (
         '<h2>Sources</h2><ul class="prose-list">'
         '<li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>'
-        '<li><a href="https://online.flippingbook.com/view/1031340238/223/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>'
+        '<li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>'
         '<li><a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">Wake County iMAPS</a></li>'
         '<li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>'
         '<li><a href="https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-delays-implementation-2024-state-building-code" rel="noopener">NC Office of the State Fire Marshal, 2024 code delay</a></li>'
@@ -2447,7 +2447,7 @@ Start with the parcel. In Wake County, the [iMAPS](https://www.wake.gov/departme
 
 The Town's [fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says a permit is not required for a fence in the corporate limits or the ETJ. The ETJ is the area just outside town limits that still follows Town zoning. Pools, sheds, and detached garages do need permits.
 
-The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/) caps a front yard fence at 4 feet and bans solid fences there. Inside town limits, side and back yard fences can be up to 6 feet. In the ETJ, the Town sets no maximum for side and back yards. Our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/) and [Fuquay-Varina permit guide](/blog/fence-permit-fuquay-varina/) go deeper.
+The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/) caps a front yard fence at 4 feet and bans solid fences there. Inside town limits, side and back yard fences can be up to 6 feet. In the ETJ, the Town sets no maximum for side and back yards. Our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/) and [Fuquay-Varina permit guide](/blog/fence-permit-fuquay-varina/) go deeper.
 
 ## Holly Springs
 
@@ -2602,7 +2602,7 @@ A Fuquay-Varina mailing address does not tell you which rules cover the yard. Ou
 
 ## What is the front yard fence height in Fuquay-Varina, NC?
 
-The Town's Land Development Ordinance is the rule book for fences, and section 9-1303 says a front yard fence cannot be taller than 4 feet. That limit runs along the front property line, or the right-of-way, and along the side lines up to the front wall of the house. The Town posts the current book, amended May 4, 2026, on its [document downloads page](https://www.fuquay-varina.org/299/Document-Downloads), and the fence wording is on [this page](https://online.flippingbook.com/view/1031340238/223/).
+The Town's Land Development Ordinance is the rule book for fences, and section 9-1303 says a front yard fence cannot be taller than 4 feet. That limit runs along the front property line, or the right-of-way, and along the side lines up to the front wall of the house. The Town posts the current book, amended May 4, 2026, on its [document downloads page](https://www.fuquay-varina.org/299/Document-Downloads), and the fence wording is on [this page](https://online.flippingbook.com/view/1031340238/219/).
 
 The same sentence bans opaque fences in the front yard. Opaque means you cannot see through the fence, so a solid panel stays behind the front wall of the house, while a low open fence can sit out front if it is 4 feet or under. That front yard sentence is not split between town limits and the ETJ the way the side and back sentence is, so ask Planning how it applies if you are in the ETJ.
 
@@ -2689,7 +2689,7 @@ Homeowners around Southern Wake still pick this fence for pets, property lines, 
 
 A chain link fence for dogs lets you watch the pet from a porch or a window. The dog can see the yard instead of a blank wall. A climber may still get over the mesh, and a digger may still go under it, so describe the dog when you ask for an estimate.
 
-Inside town limits, the Town's 2-inch ground gap rule does not apply to chain link, according to the [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/), so the fabric can sit closer to the ground than a wood or vinyl fence. If the dog digs, ask how the pro will keep the bottom tight while water still drains, and remember that a gate that does not latch is an open door. This is not a pool barrier. Pool rules are separate, and our [aluminum and pool-code fence page](/services/aluminum-pool-fences.html) plus our [fence FAQ](/faq.html) cover them.
+Inside town limits, the Town's 2-inch ground gap rule does not apply to chain link, according to the [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/), so the fabric can sit closer to the ground than a wood or vinyl fence. If the dog digs, ask how the pro will keep the bottom tight while water still drains, and remember that a gate that does not latch is an open door. This is not a pool barrier. Pool rules are separate, and our [aluminum and pool-code fence page](/services/aluminum-pool-fences.html) plus our [fence FAQ](/faq.html) cover them.
 
 ## Bigger lots, where the length adds up
 
@@ -2717,7 +2717,7 @@ Privacy slats are strips, often plastic, woven into the mesh to block most of th
 
 Galvanized chain link is the silver-gray fence. The zinc layer slows rust, and black or green coating adds vinyl over the metal. The coated version disappears against a treeline far better than most people expect, while silver wire stands out against pines and grass.
 
-Inside Fuquay-Varina town limits, color is a rule. The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/) calls chain link out by name. Inside the corporate limits, **chain link must be black or green coated** — bare galvanized is not an approved material. In nonresidential zones it is prohibited in front yards entirely.
+Inside Fuquay-Varina town limits, color is a rule. The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/) calls chain link out by name. Inside the corporate limits, **chain link must be black or green coated** — bare galvanized is not an approved material. In nonresidential zones it is prohibited in front yards entirely.
 
 Out in the ETJ, the rules loosen considerably: the ordinance states that no fence material is prohibited and there is no maximum height in side and rear yards. Same mailing address, different rules. Our [fence permit guide](/blog/fence-permit-fuquay-varina/) explains town limits, the ETJ, and the Harnett County side of 27526.
 
@@ -2970,7 +2970,7 @@ It depends on whether you're inside town limits or in the ETJ, as summarized on 
 | Front yard | 4 ft max; no solid fences | 4 ft |
 | Side and back yard | 6 ft max | No Town maximum |
 
-You may see other websites say 8 feet is allowed. The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/) says 6 feet inside town limits. Front, side, and rear yards, corner lots, and the ETJ are covered in our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/).
+You may see other websites say 8 feet is allowed. The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/) says 6 feet inside town limits. Front, side, and rear yards, corner lots, and the ETJ are covered in our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/).
 
 "No Town maximum" in the ETJ does not mean "no rules." Your HOA rules, easements, and setbacks still apply. A setback is the distance a structure has to stay back from a property line or buffer.
 
@@ -3003,7 +3003,7 @@ We can help you understand what details usually go into an application. If your 
 
 A few details cause most of the costly mistakes:
 
-These come from the Town's [fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) and its [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/):
+These come from the Town's [fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) and its [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/):
 
 - **Property lines.** Find your survey pins, the metal markers buried at the corners of your lot. The Town's FAQ says to set a fence at least 3 inches inside the line to avoid disputes with neighbors.
 - **Easements.** An easement is a strip of your land that others, like utility companies, have the right to use. Fences are not allowed in utility, drainage, or stormwater easements, or in the public right-of-way along the street.
@@ -3093,7 +3093,7 @@ Wood has real strengths. It has a warm, familiar look, blends in well with trees
 Here's what shortens a wood fence's life in our area:
 
 - **Moisture.** A shaded side of a board fence can stay damp longer and grow mildew.
-- **Ground contact.** Wood that touches the dirt breaks down faster. Inside town limits, the Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/) asks for a 2-inch gap under most fences so water can drain, which also keeps the bottom board dry.
+- **Ground contact.** Wood that touches the dirt breaks down faster. Inside town limits, the Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/) asks for a 2-inch gap under most fences so water can drain, which also keeps the bottom board dry.
 - **Termites and rot.** Wood in the ground should be treated for ground contact, often labeled UC4A, according to the [USDA Forest Service](https://research.fs.usda.gov/treesearch/59612).
 - **Upkeep.** Staining and sealing are part of owning a wood fence, not an optional extra.
 
@@ -3107,7 +3107,7 @@ Depth isn't the whole story. Gravel at the bottom of the hole and a sloped colla
 
 ## Do height limits or HOA rules affect which material I can use?
 
-They can. Inside Fuquay-Varina town limits, back and side yard fences generally max out at 6 feet, and front yard fences at 4 feet with no solid fences ([Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/)). In the ETJ, which is the area just outside town limits that still follows town zoning rules, the Town sets no maximum for side and back yards. Our [fence FAQ](/faq.html) and our [Fuquay-Varina fence permit guide](/blog/fence-permit-fuquay-varina/) explain these rules.
+They can. Inside Fuquay-Varina town limits, back and side yard fences generally max out at 6 feet, and front yard fences at 4 feet with no solid fences ([Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/)). In the ETJ, which is the area just outside town limits that still follows town zoning rules, the Town sets no maximum for side and back yards. Our [fence FAQ](/faq.html) and our [Fuquay-Varina fence permit guide](/blog/fence-permit-fuquay-varina/) explain these rules.
 
 Many newer neighborhoods also need written HOA approval before any fence goes in. HOAs often care about color, height, how see-through the fence is, gate placement, and which side faces out, not just vinyl versus wood. We don't claim most HOAs require vinyl or ban wood, so check your own guidelines.
 
@@ -3151,7 +3151,7 @@ In many Fuquay-Varina neighborhoods, yes, so check your HOA's guidelines and get
 
 ### How tall can a privacy fence be in Fuquay-Varina?
 
-Inside town limits, side and back yard fences can be up to 6 feet. In the ETJ, the Town has no maximum for side and back yards, but your HOA may set its own limit. The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/223/) has the details.""",
+Inside town limits, side and back yard fences can be up to 6 feet. In the ETJ, the Town has no maximum for side and back yards, but your HOA may set its own limit. The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/) has the details.""",
     },
     {
         "slug": 'holly-springs-new-build-fence',
@@ -3265,7 +3265,7 @@ Yes. Pool barriers have their own North Carolina rules, according to the [NC Off
 
 Start with your dog. A small, calm dog may be fine with 4 feet. A big dog or a jumper usually needs more.
 
-The Town limits how tall you can go. Inside town limits, its [Land Development Ordinance (Sec. 9-1303)](https://online.flippingbook.com/view/1031340238/223/) allows up to 4 feet in the front yard, and a front fence can't be solid. On the side and back, the limit is 6 feet. In the ETJ, the Town sets no height cap for side and back yards, but your HOA might. Our [fence height guide](/blog/fence-height-limits-fuquay-varina/) covers front yards, corner lots, and the ETJ.
+The Town limits how tall you can go. Inside town limits, its [Land Development Ordinance (Sec. 9-1303)](https://online.flippingbook.com/view/1031340238/219/) allows up to 4 feet in the front yard, and a front fence can't be solid. On the side and back, the limit is 6 feet. In the ETJ, the Town sets no height cap for side and back yards, but your HOA might. Our [fence height guide](/blog/fence-height-limits-fuquay-varina/) covers front yards, corner lots, and the ETJ.
 
 If your dog can clear the tallest fence you're allowed, height alone won't fix it. Use the tips below.
 
