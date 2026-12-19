@@ -526,12 +526,13 @@ these rules from Section AV105.2 (<a href="https://ncosfm.gov/formal-interpretat
 </ul>
 <p>The spacing between pickets also has rules, and they depend on how far apart the horizontal rails are.
 Your inspector checks those details.</p>
-<p>OSFM's pool barrier question page adds a few more points (<a href="https://www.ncosfm.gov/residential/av1052-pool-barriers-automated-covers-and-other-common-questions-addressed/open" rel="noopener">OSFM: common pool barrier questions</a>):</p>
+<p>OSFM's pool barrier question page adds a few more points (<a href="https://www.ncosfm.gov/residential/av1052-pool-barriers-automated-covers-and-other-common-questions-addressed-final/open" rel="noopener">OSFM: common pool barrier questions</a>):</p>
 <ul class="prose-list">
-  <li>The barrier must be permanent. You should not be able to remove, lift, or move it without a tool.</li>
+  <li>The barrier must be permanent. OSFM says that means you cannot remove, lift, or relocate it without a tool.</li>
   <li>The barrier must be placed so nearby structures, equipment, or similar objects can't be used to climb
-      it. OSFM says a structure next to the barrier must be 3 feet away from it.</li>
-  <li>The code does not set a distance between the barrier and the edge of the pool.</li>
+      it. If a nearby structure has features that would let someone climb over the barrier, OSFM says that
+      structure must be 3 feet away from the barrier.</li>
+  <li>The code does not set a specific distance between the barrier and the edge of the pool.</li>
 </ul>
 <h2>Do I need a permit for a pool fence in Fuquay-Varina?</h2>
 <p>A fence by itself does not need a permit inside Fuquay-Varina town limits or the ETJ, but a pool does
@@ -551,7 +552,7 @@ Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, 
   <li><a href="https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-delays-implementation-2024-state-building-code" rel="noopener">NC Office of the State Fire Marshal: North Carolina delays implementation of 2024 State Building Code (April 7, 2025)</a></li>
   <li><a href="https://www.ncosfm.gov/codes/codes-current-and-past" rel="noopener">NC Office of the State Fire Marshal: Codes, current and past</a></li>
   <li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">OSFM formal interpretation, 2018 NCRC AV105 barrier requirements (Feb. 14, 2025)</a></li>
-  <li><a href="https://www.ncosfm.gov/residential/av1052-pool-barriers-automated-covers-and-other-common-questions-addressed/open" rel="noopener">OSFM: AV105.2 pool barriers, automated covers and other common questions</a></li>
+  <li><a href="https://www.ncosfm.gov/residential/av1052-pool-barriers-automated-covers-and-other-common-questions-addressed-final/open" rel="noopener">OSFM: AV105.2 pool barriers, automated covers and other common questions</a></li>
   <li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">OSFM: Swimming pool barrier permits</a></li>
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina: fence FAQ</a></li>
   <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
