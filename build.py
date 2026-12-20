@@ -12,8 +12,6 @@ BRAND_L1     = "Fuquay"
 BRAND_L2     = "Fencing Pros"
 DOMAIN       = "fuquayfencingpros.com"
 BASE         = f"https://{DOMAIN}"
-PHONE_TEXT   = "(919) 276-8406"          # CallRail tracking number
-PHONE_TEL    = "+19192768406"
 GA4_ID       = "G-D8RTHW2GYN"
 PIXEL_ID     = "28277699775183703"       # Meta Pixel ID
 WEBHOOK      = "https://fuquay-lead-relay.jacksonrsmith.workers.dev/"  # Cloudflare lead relay; it holds the Zapier hook as a secret. Never put a hooks.zapier.com URL here.
@@ -94,11 +92,6 @@ MARK = ('<svg class="brand-mark" width="34" height="34" viewBox="0 0 32 32" aria
         '<path d="M19 14l3-4 3 4v15h-6z"/><rect x="1" y="18" width="30" height="2.4"/>'
         '<rect x="1" y="24" width="30" height="2.4"/></g></svg>')
 
-PHONE_SVG = ('<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-             '<path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 '
-             '003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 '
-             '00.56 3.5 1 1 0 01-.24 1z"/></svg>')
-
 def header(depth):
     up = "../" * depth
     home = "/" if depth else "#top"
@@ -115,7 +108,6 @@ def header(depth):
     <a href="{up}blog/">Blog</a>
   </nav>
   <div class="header-actions">
-    <a class="phone-link" data-call href="tel:{PHONE_TEL}" aria-label="Call {BRAND} at {PHONE_TEXT}">{PHONE_SVG}<span>{PHONE_TEXT}</span></a>
     <a class="btn btn-primary btn-sm" href="#quote">Free Estimate</a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
   </div>
@@ -128,8 +120,7 @@ def header(depth):
   <a href="{up}areas/fuquay-varina.html">Service Area</a>
   <a href="{up}faq.html">FAQ</a>
   <a href="{up}blog/">Blog</a>
-  <a href="#quote">Get a Quote</a>
-  <a class="phone-link" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a>
+  <a class="mobile-nav-cta" href="#quote">Get a Free Estimate</a>
 </nav>
 </header>
 """
@@ -200,8 +191,8 @@ def form(page_source, heading="Get Your Free Fence Estimate", depth=0):
   <div class="quote-intro">
     <p class="eyebrow eyebrow-light">Free Estimate</p>
     <h2 id="q-{qid}">{heading}</h2>
-    <p>Tell us about your project and we'll reach out to schedule a free, no-obligation estimate.
-       Prefer to talk now? <a class="quote-phone" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a>.</p>
+    <p>Tell us about your project and we'll follow up about a free, no-obligation estimate.
+       The form takes about a minute.</p>
     <ul class="quote-points">
       <li>Free on-site measurement</li>
       <li>No obligation, no pressure</li>
@@ -236,10 +227,10 @@ def form(page_source, heading="Get Your Free Fence Estimate", depth=0):
       <button type="submit" class="btn btn-primary btn-block btn-lg">Get My Free Estimate</button>
       <p class="consent">By submitting, you agree to be contacted by {BRAND} by call or text at the number provided about your request. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="{up}terms.html">Terms</a> and <a href="{up}privacy.html">Privacy Policy</a>.</p>
       <div class="form-status form-success" role="status" hidden>
-        <strong>Thanks! We'll reach out shortly.</strong>
-        <span>Want to talk sooner? Call <a data-call href="tel:{PHONE_TEL}">{PHONE_TEXT}</a>.</span></div>
+        <strong>Thanks! Your request was sent.</strong>
+        <span>We'll follow up about your project.</span></div>
       <div class="form-status form-error" role="alert" hidden>
-        Something went wrong. Please call <a data-call href="tel:{PHONE_TEL}">{PHONE_TEXT}</a> or try again.</div>
+        Something went wrong. Please check your details and try again.</div>
     </form>
   </div>
 </div></section>
@@ -255,9 +246,9 @@ def footer(depth):
     <span class="brand-text"><span class="brand-line1">{BRAND_L1}</span><span class="brand-line2">{BRAND_L2}</span></span>
     <p class="footer-tag">{BRAND} connects homeowners with independent local fence contractors.</p>
   </div>
-  <div class="footer-col"><h2 class="footer-h">Contact</h2>
-    <p><a data-call href="tel:{PHONE_TEL}">{PHONE_TEXT}</a></p>
-    <p class="footer-hours">Call or text for your free estimate.</p></div>
+  <div class="footer-col"><h2 class="footer-h">Free Estimate</h2>
+    <p class="footer-hours">Tell us about your project online. It takes about a minute.</p>
+    <p><a class="btn btn-primary btn-sm" href="#quote">Get a Free Estimate</a></p></div>
   <div class="footer-col"><h2 class="footer-h">Fence Services</h2><p>{svc}</p>
     <p><a href="{up}faq.html">Fence FAQ</a> &middot; <a href="{up}blog/">Blog</a></p></div>
   <div class="footer-col"><h2 class="footer-h">Service Area</h2><p>{ar}</p>
@@ -268,7 +259,7 @@ def footer(depth):
   <p><a href="{up}privacy.html">Privacy Policy</a> &middot; <a href="{up}terms.html">Terms</a></p>
 </div></div>
 </footer>
-<a class="mobile-call-bar" data-call href="tel:{PHONE_TEL}">{PHONE_SVG} Call {PHONE_TEXT}</a>
+<a class="mobile-cta-bar" href="#quote">Get a Free Estimate</a>
 <script src="{up}main.js" defer></script>
 </body></html>
 """
@@ -280,13 +271,12 @@ def _biz_node():
         "@id": BIZ_ID,
         "name": BRAND,
         "url": f"{BASE}/",
-        "telephone": PHONE_TEL,
         "areaServed": [{"@type": "City", "name": f"{n}, NC"} for _, n, _ in AREAS],
     }
 
 def biz_ld():
     # No PostalAddress: a Fuquay-Varina 27526 address would imply a public location.
-    # Keep @id, name, url, telephone, and areaServed.
+    # Keep @id, name, url, and areaServed. No telephone: the site is form-only.
     areas = ",".join(f'{{"@type":"City","name":"{n}, NC"}}' for _, n, _ in AREAS)
     # Names are stored with HTML entities for the visible nav. JSON-LD needs the raw "&".
     offers = ",".join(
@@ -294,7 +284,7 @@ def biz_ld():
         for _, _, h in SERVICES)
     return f"""<script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness",
-"@id":"{BIZ_ID}","name":"{BRAND}","url":"{BASE}/","telephone":"{PHONE_TEL}",
+"@id":"{BIZ_ID}","name":"{BRAND}","url":"{BASE}/",
 "image":"{BASE}/images/og-image.jpg",
 "description":"Free fence estimates in {CITY}, NC and southern Wake County, connecting homeowners with an independent local fence contractor. Vinyl, wood privacy, aluminum pool and chain link fencing.",
 "areaServed":[{areas}],
@@ -357,13 +347,9 @@ def related_links(depth, pairs):
     return f'<p class="prose-cross">Related reading: {bits}</p>'
 
 def cta_actions(extra_class=""):
-    """Estimate anchor + tel link. extra_class is a button-size class such as btn-lg."""
+    """Estimate anchor. extra_class is a button-size class such as btn-lg."""
     size = f" {extra_class}" if extra_class else ""
-    return (
-        f'<a class="btn btn-primary{size}" href="#quote">Free Estimate</a>'
-        f'<a class="btn btn-outline{size}" data-call href="tel:{PHONE_TEL}">'
-        f'{PHONE_SVG} Call {PHONE_TEXT}</a>'
-    )
+    return f'<a class="btn btn-primary{size}" href="#quote">Get My Free Estimate</a>'
 
 def cta_band():
     """Mid-page conversion band. Light, no proof claims."""
@@ -381,9 +367,9 @@ def cta_band():
 """
 
 def inline_cta():
-    """In-article estimate + call links. Same-page #quote form; public phone only."""
+    """In-article estimate link. Same-page #quote form."""
     return f"""<aside class="inline-cta" aria-label="Free estimate">
-  <p>Want a free estimate for your yard? Share the project, or call and we'll talk it through. No obligation.</p>
+  <p>Want a free estimate for your yard? Share the project in the form below. No obligation.</p>
   <div class="inline-cta-actions">{cta_actions()}</div>
 </aside>"""
 
@@ -1268,8 +1254,7 @@ def service_page(slug, nav_name, head_name):
             f'<main><section class="hero hero-inner"><div class="container hero-content">'
             f'<p class="hero-eyebrow">{CITY}, {STATE}</p><h1>{head_name} in {CITY}</h1>'
             f'<p class="hero-sub">Serving {CITY} and nearby. We connect you with an independent local fence pro, and we link this town\'s rules so you know what applies.</p>'
-            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>'
-            f'<a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a></div>'
+            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a></div>'
             f'</div></section><section class="section"><div class="container prose">{body}'
             f'<p class="prose-cross">Other services: ' +
             " &middot; ".join(f'<a href="{s}.html">{n}</a>' for s, n, _ in SERVICES if s != slug) +
@@ -1368,8 +1353,7 @@ def area_page(slug, name, zipc):
             f'<p class="hero-eyebrow">{name}, {STATE} &middot; {zipc}</p>'
             f'<h1>Fence Installation Quotes in {name}, {STATE}</h1>'
             f'<p class="hero-sub">Wood, vinyl, aluminum, or chain link. We connect you with an independent local fence pro who serves {name}.</p>'
-            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>'
-            f'<a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a></div>'
+            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a></div>'
             f'</div></section><section class="section"><div class="container prose">{body}'
             f'<h2>Fence services in {name}</h2><ul class="prose-list">' +
             "".join(f'<li><a href="../services/{s}.html">{n}</a></li>' for s, n, _ in SERVICES) +
@@ -1405,7 +1389,6 @@ f"""<main>
        aluminum or chain link.</p>
     <div class="hero-cta">
       <a class="btn btn-primary btn-xl" href="#quote">Get My Free Estimate</a>
-      <a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">{PHONE_SVG} Call {PHONE_TEXT}</a>
     </div>
     <ul class="hero-badges"><li>Free, no-obligation quotes</li><li>Serving {CITY} and nearby</li><li>Town fence rules covered in every guide</li></ul>
   </div>
@@ -1458,7 +1441,7 @@ f"""<main>
        local fence pro serves your street.</p>
     <ul class="zip-list">{zips}</ul>
     <p class="area-note">Not sure if you're in our area?
-      <a data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a> and we'll let you know.</p>
+      <a href="#quote">Send your street address and ZIP</a> and we'll let you know.</p>
   </div></div>
 </section>
 """ + cta_band() + form("home", depth=0) + "</main>" + footer(0))
@@ -1525,17 +1508,16 @@ prepare your estimate. We also use service providers &mdash; including analytics
 These services may set cookies. You can opt out of personalized advertising through your Meta and Google
 account settings.</p>
 <h2>Your choices</h2>
-<p>You can ask us to delete your information at any time by calling {PHONE_TEXT}. If you no longer wish to be
-contacted, tell us and we will stop.</p>
+<p>You can ask us to delete your information at any time. If you no longer wish to be contacted, reply STOP
+to any text from us, or tell us when we follow up, and we will stop.</p>
 <h2>Text Messaging (SMS)</h2>
 <p>If you submit an estimate request, we may text you at the number you provide about that request &mdash;
-follow-up on your fence estimate, scheduling, and related project updates. Reply STOP to opt out. You can
-also call {PHONE_TEXT}. Program details, including message frequency and help instructions, are in our
+follow-up on your fence estimate, scheduling, and related project updates. Reply STOP to opt out. Program details, including message frequency and help instructions, are in our
 <a href="terms.html">Terms and Conditions</a>.</p>
 <p>No mobile information will be shared with third parties or affiliates for marketing or promotional
 purposes. Text-messaging originator opt-in data and consent will not be shared with any third parties.</p>
 <h2>Contact</h2>
-<p>Questions about this policy? Call {PHONE_TEXT}.</p>
+<p>Questions about this policy? Send them through the estimate form on this page and we'll follow up.</p>
 </div></section>""" + content_img(0, lazy=True) + form("privacy", depth=0) + "</main>" + footer(0))
 
 def terms_page():
@@ -1549,7 +1531,7 @@ def terms_page():
 <h2>Who operates this site</h2>
 <p>This website is operated by {BRAND} (the operator of this website) (&ldquo;we&rdquo; or
 &ldquo;us&rdquo;). {BRAND} is a referral and lead service for homeowners in {CITY}, North Carolina and
-nearby communities. The only public contact for this site is {PHONE_TEXT}.</p>
+nearby communities. The only public contact for this site is the estimate request form.</p>
 <h2>We are not the fence contractor</h2>
 <p>We connect you with an independent local fence contractor. We are not that contractor, and we
 do not install the fence ourselves. If you decide to hire the contractor, your agreement for the work is
@@ -1577,8 +1559,7 @@ Facebook or Instagram form we use for estimate requests &mdash; we may text you 
 Messages are follow-up about your fence estimate, scheduling, and related project updates. They are not
 marketing blasts.</p>
 <p>Message frequency varies. Message and data rates may apply.</p>
-<p>Reply <strong>STOP</strong> to opt out of further texts. Reply <strong>HELP</strong> for help, or call
-{PHONE_TEXT}.</p>
+<p>Reply <strong>STOP</strong> to opt out of further texts. Reply <strong>HELP</strong> for help.</p>
 <p>Carriers are not liable for delayed or undelivered messages.</p>
 <p>Consent to receive texts is not a condition of purchase. You can opt out at any time by replying STOP.</p>
 <p>How we handle your information, including mobile numbers and text-message consent, is described in our
@@ -1586,7 +1567,7 @@ marketing blasts.</p>
 <h2>North Carolina law</h2>
 <p>These terms are governed by the laws of the State of North Carolina.</p>
 <h2>Contact</h2>
-<p>Questions about these terms? Call {PHONE_TEXT}.</p>
+<p>Questions about these terms? Send them through the estimate form on this page and we'll follow up.</p>
 </div></section>""" + content_img(0, lazy=True) + form("terms", depth=0) + "</main>" + footer(0))
 
 # ================================= ASSETS =================================
@@ -1619,8 +1600,6 @@ backdrop-filter:saturate(180%) blur(8px)}
 .main-nav a{color:var(--ink-2);text-decoration:none;font-size:.93rem;font-weight:550}
 .main-nav a:hover{color:var(--accent)}
 .header-actions{display:flex;align-items:center;gap:.7rem}
-.phone-link{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);text-decoration:none;
-font-weight:700;font-size:.93rem;white-space:nowrap}
 .nav-toggle{display:none;flex-direction:column;gap:4px;background:0;border:0;padding:.45rem;cursor:pointer}
 .nav-toggle span{width:21px;height:2px;background:var(--ink);border-radius:2px}
 .mobile-nav{display:none;flex-direction:column;padding:.4rem 4% 1rem;border-top:1px solid var(--line)}
@@ -1730,7 +1709,6 @@ letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .quote-inner{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:start}
 .quote-intro h2{font-size:clamp(1.45rem,3vw,2rem);margin:0 0 .7rem;letter-spacing:-.02em}
 .quote-intro p{color:#cfe0d6;margin:0 0 1rem}
-.quote-phone{color:#9ed3b4;font-weight:700}
 .quote-points{list-style:none;padding:0;margin:0;font-size:.92rem;color:#a9cbb8}
 .quote-points li{padding:.28rem 0}
 .quote-points li::before{content:"✓ ";color:#6fc191;font-weight:700}
@@ -1761,14 +1739,15 @@ font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink)}
 .footer-bottom{border-top:1px solid #1d3527}
 .footer-bottom-inner{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font-size:.82rem}
 .footer-bottom p{margin:0}
-.mobile-call-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--accent);
+.mobile-nav a.mobile-nav-cta{color:var(--accent);font-weight:700}
+.mobile-cta-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--accent);
 color:#fff;text-align:center;padding:.85rem;font-weight:700;text-decoration:none;align-items:center;
 justify-content:center;gap:.5rem}
 @media(max-width:900px){.quote-inner{grid-template-columns:1fr;gap:1.6rem}
 .footer-inner{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.main-nav{display:none}.nav-toggle{display:flex}
-.phone-link span{display:none}.hero{padding:3rem 0 2.8rem}
-.mobile-call-bar{display:flex}body{padding-bottom:3.4rem}
+.hero{padding:3rem 0 2.8rem}
+.mobile-cta-bar{display:flex}body{padding-bottom:3.4rem}
 .footer-inner{grid-template-columns:1fr}.footer-bottom-inner{flex-direction:column}}
 @media(max-width:420px){.field-row{grid-template-columns:1fr}
 .header-inner{gap:.4rem}
@@ -1945,13 +1924,12 @@ Open `build.py`, edit the CONFIG block, re-run `python3 build.py`:
 
 | Constant | Current placeholder | Replace with |
 |---|---|---|
-| `PHONE_TEXT` / `PHONE_TEL` | `{PHONE_TEXT}` / `{PHONE_TEL}` | CallRail NC tracking number |
 | `GA4_ID` | `{GA4_ID}` | real GA4 measurement ID |
 | `PIXEL_ID` | `{PIXEL_ID}` | real Meta Pixel ID |
 | `WEBHOOK` | `{WEBHOOK or "*(blank — demo mode)*"}` | Lead relay URL (Cloudflare Worker), never the Zapier hook |
 | `DOMAIN` | `{DOMAIN}` | final domain if different |
 
-`PHONE_TEXT` / `PHONE_TEL` are set to the CallRail tracking number `{PHONE_TEXT}` (`tel:{PHONE_TEL}`). `GA4_ID` is set (`{GA4_ID}`); every page loads gtag with that measurement ID. `WEBHOOK` is set to the lead relay. Lead forms POST `application/x-www-form-urlencoded` fields to it (fullName, phone, email, address, zip, fenceType, timeline, source, pageSource, submittedAt, pageUrl), and the relay forwards them to the Zapier Catch Hook it keeps as a secret (see "Lead relay" below). Turn the Zap **On** so submissions are received. If `WEBHOOK` is blank, forms run in demo mode (success state + console log, no send). `PIXEL_ID` is set (`{PIXEL_ID}`); every page loads fbq with that Pixel ID.
+The site is form-only: there is no public phone number, and the quote form is the only contact. `GA4_ID` is set (`{GA4_ID}`); every page loads gtag with that measurement ID. `WEBHOOK` is set to the lead relay. Lead forms POST `application/x-www-form-urlencoded` fields to it (fullName, phone, email, address, zip, fenceType, timeline, source, pageSource, submittedAt, pageUrl), and the relay forwards them to the Zapier Catch Hook it keeps as a secret (see "Lead relay" below). Turn the Zap **On** so submissions are received. If `WEBHOOK` is blank, forms run in demo mode (success state + console log, no send). `PIXEL_ID` is set (`{PIXEL_ID}`); every page loads fbq with that Pixel ID.
 
 ## What's in here
 
@@ -1970,7 +1948,7 @@ Open `build.py`, edit the CONFIG block, re-run `python3 build.py`:
 1. **A lead form on every page**, not just the home page. Each posts a `pageSource` so you know which page
    produced the lead.
 2. **Analytics wired in** — GA4 + Meta Pixel, with `generate_lead` and `Lead` events on submit and
-   `click_to_call` / `Contact` events on every phone link.
+   a dormant `click_to_call` / `Contact` hook for `a[data-call]` links (none are on the site now).
 3. **Spam gates** — honeypot field, plus a drop when a submit never had a focus, input, or change on a
    form field and never had a click, touch, or keydown inside the form. Those drops log a
    `form_submit_dropped` GA4 event and `console.warn`. There is no time delay, so autofill-then-click
@@ -2392,7 +2370,7 @@ A few notes make the visit clearer:
 - Your HOA rules, if you have them
 - The town or county you think covers the lot
 
-When you want someone to see the yard, [request a free estimate](/#quote) or call or text **(919) 276-8406**. We connect you with a local fence pro who can price the real line.
+When you want someone to see the yard, [request a free estimate](/#quote). We connect you with a local fence pro who can price the real line.
 
 ## Fence cost FAQ
 
@@ -2484,7 +2462,7 @@ Willow Spring is not its own town, so the county rules decide. Johnston County's
 - **Check for an HOA.** HOA rules can be stricter than the town's. Get written approval before anyone digs. We can't approve a fence for your HOA or promise that your HOA will. Our [HOA fence approval guide](/blog/hoa-fence-approval-fuquay-varina/) shows the steps.
 - **Pools are separate.** A pool barrier follows North Carolina's pool code, not these yard heights. See our [aluminum and pool fence page](/services/aluminum-pool-fences.html).
 
-When you know which rules cover your lot, [request a free estimate](/#quote) or call or text **(919) 276-8406**.
+When you know which rules cover your lot, [request a free estimate](/#quote).
 
 ## Fence permit FAQ
 
@@ -2560,7 +2538,7 @@ The Wake County pages used here do not print that same no-fence sentence for eve
 
 North Carolina law says the person who will dig must give notice first. For a normal yard, that notice has to be at least three full working days before the start date. The law is [G.S. 87-122](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html). [G.S. 87-119](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html) says the notification center may not charge you for giving that notice.
 
-You reach the center through [NC 811](https://nc811.org/). Dial 811, or 1-800-632-4949. NC 811 says it marks primary utility lines. Private lines on private property are not marked. The call is a safety step. It is not a fence permit, and it does not replace your HOA. When you want a look at the line, [request a free estimate](/#quote) or call or text **(919) 276-8406**.
+You reach the center through [NC 811](https://nc811.org/). Dial 811, or 1-800-632-4949. NC 811 says it marks primary utility lines. Private lines on private property are not marked. The call is a safety step. It is not a fence permit, and it does not replace your HOA. When you want a look at the line, [request a free estimate](/#quote).
 
 ## What if an HOA has its own fence rules?
 
@@ -2574,7 +2552,7 @@ If the lot is large, fencing every foot of the boundary is a different job from 
 
 A full line means more posts, more gates, and a better chance of crossing a ditch, woods, or an easement. A partial fence around the yard you use, a dog area, or a garden is often the simpler plan. On a long run, our guide to [chain link in southern Wake](/blog/chain-link-fence-southern-wake/) covers dogs, budget, and how coat rules differ once you are inside a town. For a solid section, see our [wood privacy fence page](/services/wood-privacy-fences.html).
 
-Bring the plat, the map result, and any HOA rules to the estimate. [Request a free estimate](/#quote) or call or text **(919) 276-8406**.
+Bring the plat, the map result, and any HOA rules to the estimate. [Request a free estimate](/#quote).
 
 ## Willow Spring fence FAQ
 
@@ -2659,7 +2637,7 @@ For a backyard fence inside town limits, compare our [wood privacy page](/servic
 
 ## Why should you call NC 811 before anyone digs?
 
-The Town's [Call Before You Dig page](https://www.fuquay-varina.org/315/Call-Before-You-Dig) says North Carolina law requires notice to the utilities at least 3 working days before you dig. Call 811. North Carolina 811 alerts the utilities at no charge, and they mark their lines. Skipping the call can damage property or injure someone. The call is not a fence permit, and it does not replace your HOA. When you want a look at the line, [request a free estimate](/#quote) or call or text **(919) 276-8406**.
+The Town's [Call Before You Dig page](https://www.fuquay-varina.org/315/Call-Before-You-Dig) says North Carolina law requires notice to the utilities at least 3 working days before you dig. Call 811. North Carolina 811 alerts the utilities at no charge, and they mark their lines. Skipping the call can damage property or injure someone. The call is not a fence permit, and it does not replace your HOA. When you want a look at the line, [request a free estimate](/#quote).
 
 ## Fence height FAQ
 
@@ -2710,7 +2688,7 @@ In Holly Springs, coated chain link can be a practical first fence for pets whil
 
 Chain link is usually less per foot than wood or vinyl, which is why people still use it when the boundary is long. Length, gates, soil, and coating change the bill, so there is no dollar figure here. Our [fence cost factors guide](/blog/fence-cost-factors-fuquay-varina/) explains those same factors for a yard in Fuquay-Varina or southern Wake.
 
-Around Fuquay-Varina the soil under the grass is often dense red clay, and a post hole can hold water. Wood can rot there, and steel can rust on that same wet line. Gravel at the bottom, and a top that slopes off the post, give the water a way out. Our guide on [why red clay eats fence posts](/blog/piedmont-red-clay-fence-posts/) covers that step. For a look at your line, [request a free estimate](/#quote) or call or text **(919) 276-8406**.
+Around Fuquay-Varina the soil under the grass is often dense red clay, and a post hole can hold water. Wood can rot there, and steel can rust on that same wet line. Gravel at the bottom, and a top that slopes off the post, give the water a way out. Our guide on [why red clay eats fence posts](/blog/piedmont-red-clay-fence-posts/) covers that step. For a look at your line, [request a free estimate](/#quote).
 
 ## How chain link holds up in our weather
 
@@ -2736,7 +2714,7 @@ Holly Springs uses its own material list, posted on the [Town's fence page](http
 
 If looks and privacy come first, wood or vinyl may be worth more per foot where people see the fence. Keep chain link on the long run that stays out of sight. Some HOAs allow chain link only in the back, and some do not allow it at all, so get that answer in writing before materials arrive.
 
-Other Fuquay-Varina details still apply: the ordinance says the finished side faces outward, and the [Town fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says to keep a fence at least 3 inches from the property line. Find the survey pins and call 811 before anyone digs, because that call marks utility lines and is not a fence permit. Then [request a free estimate](/#quote) or call or text **(919) 276-8406** with the street and ZIP.
+Other Fuquay-Varina details still apply: the ordinance says the finished side faces outward, and the [Town fence FAQ](https://www.fuquay-varina.org/Faq.aspx?QID=218) says to keep a fence at least 3 inches from the property line. Find the survey pins and call 811 before anyone digs, because that call marks utility lines and is not a fence permit. Then [request a free estimate](/#quote) with the street and ZIP.
 
 ## Chain link fence FAQ
 
@@ -2809,7 +2787,7 @@ On a wood privacy fence, the post is the structure and the piece most likely to 
 
 ## What to notice before you ask for quotes
 
-After a hard rain, see if water stands on the fence line and if orange clay shows up in the first foot. Note whether the lot is fresh fill or an older yard, and mark the gates, because those posts carry more load. Bring those notes and any HOA rules to the estimate, and ask about the gravel, the concrete crown, and the tag on a wood post. When you want that visit, [request a free estimate](/#quote) or call or text **(919) 276-8406**.
+After a hard rain, see if water stands on the fence line and if orange clay shows up in the first foot. Note whether the lot is fresh fill or an older yard, and mark the gates, because those posts carry more load. Bring those notes and any HOA rules to the estimate, and ask about the gravel, the concrete crown, and the tag on a wood post. When you want that visit, [request a free estimate](/#quote).
 
 ## Red clay fence post FAQ
 
@@ -2911,7 +2889,7 @@ A few common mistakes cause most of the delays:
 
 ## What should I do next?
 
-Pull your covenants and design guidelines, check what your HOA says about fences, and then sketch where the fence would go on your survey. If you want a second set of eyes on your plan, [request a free estimate](/#quote) or call or text **(919) 276-8406**. We'll talk through fence types, heights, and what details usually go into an HOA request, with no pressure. If you're deciding on a material, see our [vinyl fence page](/services/vinyl-fences.html).
+Pull your covenants and design guidelines, check what your HOA says about fences, and then sketch where the fence would go on your survey. If you want a second set of eyes on your plan, [request a free estimate](/#quote). We'll talk through fence types, heights, and what details usually go into an HOA request, with no pressure. If you're deciding on a material, see our [vinyl fence page](/services/vinyl-fences.html).
 
 ## HOA Fence Approval FAQ
 
@@ -3030,7 +3008,7 @@ The barrier for a new pool is part of the pool's permit. Our [aluminum and pool-
 
 First, confirm whether you're in town limits, the ETJ, or somewhere else, and then pull your HOA guidelines. Picking a material comes next, and our [vinyl vs wood privacy fence guide](/blog/vinyl-vs-wood-privacy-fuquay-varina/) can help. If you live in Holly Springs, the Town rules are different, so see our [Holly Springs new construction fence guide](/blog/holly-springs-new-build-fence/). To compare nearby towns side by side, see our [fence permits by town guide](/blog/fence-permit-rules-southern-wake-towns/). For the HOA step, see our [HOA fence approval guide](/blog/hoa-fence-approval-fuquay-varina/).
 
-When you're ready, [request a free estimate](/#quote) or call or text **(919) 276-8406**. We'll check your address, look at your yard, and talk through your options with no pressure.
+When you're ready, [request a free estimate](/#quote). We'll check your address and connect you with a local fence pro who can look at your yard, with no pressure.
 
 ## Fence Permit FAQ
 
@@ -3142,7 +3120,7 @@ Just bought a new home in Holly Springs? Our [Holly Springs new construction fen
 
 ## Get a free estimate
 
-Want a second opinion on your yard? [Request a free estimate](/#quote) or call or text **(919) 276-8406**. We'll connect you with a local fence pro who can measure, look at your sun and soil, and talk through vinyl and wood with no pressure.
+Want a second opinion on your yard? [Request a free estimate](/#quote). We'll connect you with a local fence pro who can measure, look at your sun and soil, and talk through vinyl and wood with no pressure.
 
 ## Vinyl vs Wood FAQ
 
@@ -3239,7 +3217,7 @@ Spring pine pollen also coats white fences for a while. If you want your new fen
 4. Decide what you need, such as full backyard privacy, a pet area, or room for a future pool.
 5. Book an on-site estimate so the material and post plan match your actual soil and slope.
 
-When you're ready, [request a free estimate](/#quote) or call or text **(919) 276-8406**. We connect homeowners in Holly Springs and Fuquay-Varina with independent local fence pros, and there's no obligation.
+When you're ready, [request a free estimate](/#quote). We connect homeowners in Holly Springs and Fuquay-Varina with independent local fence pros, and there's no obligation.
 
 ## Holly Springs New Construction Fence FAQ
 
@@ -3320,7 +3298,7 @@ The AKC stresses strong, secure gates. A few things to ask about:
 
 ## Get matched with a local fence pro
 
-We connect you with an independent local fence pro who can look at your yard and your dog's habits. [Request a free estimate](/#quote) or call or text **(919) 276-8406**.
+We connect you with an independent local fence pro who can look at your yard and your dog's habits. [Request a free estimate](/#quote).
 
 ## Dog fence FAQ
 
@@ -3392,8 +3370,7 @@ def blog_index():
             f'<p class="hero-eyebrow">Fence guides</p>'
             f'<h1>Fence Guides for {CITY} &amp; Southern Wake</h1>'
             f'<p class="hero-sub">Height limits, permits, HOA approval, chain link, and clay &mdash; written for homeowners around {CITY}.</p>'
-            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>'
-            f'<a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a></div>'
+            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a></div>'
             f'</div></section><section class="section"><div class="container">'
             f'<div class="card-grid">{"".join(cards)}</div>{more}'
             f'</div></section>' + content_img(1, lazy=True) + cta_band() + form("blog", depth=1) + "</main>" + footer(1))
@@ -3445,8 +3422,7 @@ def blog_post(post):
                  og_type="article", extra_meta=extra_meta) + header(depth) + nav +
             f'<main><section class="hero hero-inner"><div class="container hero-content">'
             f'<p class="hero-eyebrow">Fence guide</p><h1>{html.escape(h1, quote=False)}</h1>'
-            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a>'
-            f'<a class="btn btn-ghost btn-lg" data-call href="tel:{PHONE_TEL}">Call {PHONE_TEXT}</a></div>'
+            f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a></div>'
             f'</div></section><section class="section"><div class="container prose blog-post">{answer}{body}'
             f'</div></section>' + content_img(depth, lazy=True) + form(f"blog/{slug}", depth=depth) + "</main>" + footer(depth))
 

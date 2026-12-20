@@ -8,13 +8,12 @@ Open `build.py`, edit the CONFIG block, re-run `python3 build.py`:
 
 | Constant | Current placeholder | Replace with |
 |---|---|---|
-| `PHONE_TEXT` / `PHONE_TEL` | `(919) 276-8406` / `+19192768406` | CallRail NC tracking number |
 | `GA4_ID` | `G-D8RTHW2GYN` | real GA4 measurement ID |
 | `PIXEL_ID` | `28277699775183703` | real Meta Pixel ID |
 | `WEBHOOK` | `https://fuquay-lead-relay.jacksonrsmith.workers.dev/` | Lead relay URL (Cloudflare Worker), never the Zapier hook |
 | `DOMAIN` | `fuquayfencingpros.com` | final domain if different |
 
-`PHONE_TEXT` / `PHONE_TEL` are set to the CallRail tracking number `(919) 276-8406` (`tel:+19192768406`). `GA4_ID` is set (`G-D8RTHW2GYN`); every page loads gtag with that measurement ID. `WEBHOOK` is set to the lead relay. Lead forms POST `application/x-www-form-urlencoded` fields to it (fullName, phone, email, address, zip, fenceType, timeline, source, pageSource, submittedAt, pageUrl), and the relay forwards them to the Zapier Catch Hook it keeps as a secret (see "Lead relay" below). Turn the Zap **On** so submissions are received. If `WEBHOOK` is blank, forms run in demo mode (success state + console log, no send). `PIXEL_ID` is set (`28277699775183703`); every page loads fbq with that Pixel ID.
+The site is form-only: there is no public phone number, and the quote form is the only contact. `GA4_ID` is set (`G-D8RTHW2GYN`); every page loads gtag with that measurement ID. `WEBHOOK` is set to the lead relay. Lead forms POST `application/x-www-form-urlencoded` fields to it (fullName, phone, email, address, zip, fenceType, timeline, source, pageSource, submittedAt, pageUrl), and the relay forwards them to the Zapier Catch Hook it keeps as a secret (see "Lead relay" below). Turn the Zap **On** so submissions are received. If `WEBHOOK` is blank, forms run in demo mode (success state + console log, no send). `PIXEL_ID` is set (`28277699775183703`); every page loads fbq with that Pixel ID.
 
 ## What's in here
 
@@ -33,7 +32,7 @@ Open `build.py`, edit the CONFIG block, re-run `python3 build.py`:
 1. **A lead form on every page**, not just the home page. Each posts a `pageSource` so you know which page
    produced the lead.
 2. **Analytics wired in** — GA4 + Meta Pixel, with `generate_lead` and `Lead` events on submit and
-   `click_to_call` / `Contact` events on every phone link.
+   a dormant `click_to_call` / `Contact` hook for `a[data-call]` links (none are on the site now).
 3. **Spam gates** — honeypot field, plus a drop when a submit never had a focus, input, or change on a
    form field and never had a click, touch, or keydown inside the form. Those drops log a
    `form_submit_dropped` GA4 event and `console.warn`. There is no time delay, so autofill-then-click
