@@ -1235,6 +1235,73 @@ AREA_RELATED = {
     ],
 }
 
+# Homeowner FAQs on each service page. Mirrored in FAQPage JSON-LD. Rule answers cite the
+# official source inline; the page's Sources list already carries every URL used here.
+_FV_FAQ = "https://www.fuquay-varina.org/Faq.aspx?QID=218"
+_FV_LDO = "https://online.flippingbook.com/view/1031340238/219/"
+_FV_LDO_A = "https://online.flippingbook.com/view/1031340238/220/"
+_OSFM_AV105 = "https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open"
+_OSFM_DELAY = "https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-delays-implementation-2024-state-building-code"
+_OSFM_PERMIT = "https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open"
+_USFS_PT = "https://research.fs.usda.gov/treesearch/59612"
+SERVICE_FAQS = {
+    "vinyl-fences": [
+        ("Do I need a permit for a vinyl fence in Fuquay-Varina?",
+         f"No. The Town says no permit is needed for a fence inside town limits or the ETJ ([Town fence FAQ]({_FV_FAQ})). If you have an HOA, get its approval in writing first. The Town says its own rules still apply too."),
+        ("How tall can a vinyl fence be?",
+         f"Inside town limits, up to 6 feet in the side and back yards. In the front yard, the limit is 4 feet, and the fence can't be solid ([Town ordinance, Sec. 9-1303]({_FV_LDO})). That is why vinyl picket is the usual pick out front."),
+        ("How close to the property line can a vinyl fence go?",
+         f"The Town says to set a fence at least 3 inches inside your property line ([Town fence FAQ]({_FV_FAQ})). The ordinance also says the finished side faces out, toward the street or your neighbor ([Sec. 9-1303(a)]({_FV_LDO_A}))."),
+        ("How do I get red clay stains off white vinyl?",
+         "Use a cleaner made for vinyl and a soft brush. Check the fence maker's care guide first. A pressure washer on full blast can scar some panels. Grass or mulch along the fence line cuts down on new splash."),
+    ],
+    "wood-privacy-fences": [
+        ("Do I need a permit for a wood fence in Fuquay-Varina?",
+         f"No. The Town says no permit is needed for a fence inside town limits or the ETJ ([Town fence FAQ]({_FV_FAQ})). An HOA may still need to approve it in writing."),
+        ("Can I build an 8-foot wood fence?",
+         f"Not inside town limits, where side and back yard fences top out at 6 feet. In the ETJ, the ordinance sets no height limit for side and back yards ([Town ordinance, Sec. 9-1303]({_FV_LDO})). Check which one covers your lot first."),
+        ("Does a wood fence need a gap at the bottom?",
+         f"Yes, for a privacy fence. The Town says privacy fences should have a 2-inch gap at the bottom so stormwater can drain ([Town fence FAQ]({_FV_FAQ})). The gap also keeps the bottom board out of wet soil."),
+        ("How deep do wood fence posts go?",
+         f"A common practice is to bury about one third of the post, often 24 to 36 inches for a 6-foot fence. That is common practice, not a Town rule. Ask for posts treated for ground contact, often labeled UC4A ([USDA Forest Service]({_USFS_PT}))."),
+    ],
+    "aluminum-pool-fences": [
+        ("Which pool fence code applies in North Carolina right now?",
+         f"The 2018 North Carolina Residential Code. The 2024 code was delayed, so the 2018 code stays in effect for now ([NC Office of the State Fire Marshal]({_OSFM_DELAY})). Ask your inspector which edition they use."),
+        ("How tall does a pool fence have to be?",
+         f"At least 48 inches, measured on the side away from the pool. The gap at the bottom can be no more than 2 inches, and no opening can let a 4-inch ball pass through ([OSFM, 2018 NCRC Sec. AV105.2]({_OSFM_AV105}))."),
+        ("What kind of gate does a pool fence need?",
+         f"A walk-through gate must open outward, away from the pool. It must close and latch by itself, and it must be able to take a lock ([OSFM, 2018 NCRC Sec. AV105.2]({_OSFM_AV105}))."),
+        ("Is the pool fence part of the pool permit?",
+         f"In Fuquay-Varina, a fence alone doesn't need a permit, but a pool does ([Town fence FAQ]({_FV_FAQ})). The state fire marshal's office says the barrier for a new pool is part of the pool's permit ([OSFM: pool barrier permits]({_OSFM_PERMIT}))."),
+        ("Can a pool fence go in the front yard?",
+         f"It's tight. Inside town limits, a front yard fence can be no taller than 4 feet and can't be solid ([Town ordinance, Sec. 9-1303]({_FV_LDO})). A pool fence must be at least 48 inches, which is exactly 4 feet. Most pools fit better in the side or back yard."),
+    ],
+    "chain-link-fences": [
+        ("Can I use plain silver chain link in Fuquay-Varina?",
+         f"Not inside town limits. The Town's ordinance says chain link there must be coated in black or green. In the ETJ, the ordinance doesn't ban any fence material ([Town ordinance, Sec. 9-1303]({_FV_LDO}))."),
+        ("Do I need a permit for a chain link fence?",
+         f"Not in Fuquay-Varina. The Town says no permit is needed for a fence inside town limits or the ETJ ([Town fence FAQ]({_FV_FAQ}))."),
+        ("Does chain link need a gap at the bottom?",
+         f"No. Inside town limits, the ordinance's 2-inch ground gap does not apply to chain link ([Town ordinance, Sec. 9-1303]({_FV_LDO}))."),
+        ("How tall can a chain link fence be?",
+         f"Inside town limits, up to 6 feet in the side and back yards and 4 feet in the front yard. In the ETJ, there is no height limit for side and back yards ([Town ordinance, Sec. 9-1303]({_FV_LDO}))."),
+    ],
+}
+
+def _faq_visible(text):
+    """Visible FAQ answer: markdown links become inline source links."""
+    return _MD_LINK.sub(lambda m: f'<a href="{m.group(2)}" rel="noopener">{m.group(1)}</a>', text)
+
+def service_faq_html(slug, label):
+    pairs = SERVICE_FAQS.get(slug) or []
+    if not pairs:
+        return ""
+    out = f"<h2>{html.escape(label, quote=False)} FAQ</h2>"
+    for q, a in pairs:
+        out += f'<h3>{html.escape(q, quote=False)}</h3><p>{_faq_visible(a)}</p>'
+    return out
+
 def service_page(slug, nav_name, head_name):
     body, desc = SERVICE_BODY[slug]
     plain_name = html.unescape(head_name)
@@ -1249,8 +1316,14 @@ def service_page(slug, nav_name, head_name):
         "areaServed": {"@type": "City", "name": f"{CITY}, {STATE}"},
         "description": desc,
     })
+    faqs = SERVICE_FAQS.get(slug) or []
+    faq_ld = _faqpage_ld(faqs) if faqs else ""
+    # FAQ sits right before the page's Sources list, so every cited URL is listed below it.
+    faq_label = html.unescape(nav_name).replace(" Fences", " Fence")
+    if faqs:
+        body = body.replace("<h2>Sources</h2>", service_faq_html(slug, faq_label) + "\n<h2>Sources</h2>", 1)
     nav, bc_ld = crumbs(1, [("Services", None), (nav_name.replace("&amp;", "&"), None)], canon)
-    return (head(title, desc, canon, 1, svc_ld + bc_ld) + header(1) + nav +
+    return (head(title, desc, canon, 1, svc_ld + faq_ld + bc_ld) + header(1) + nav +
             f'<main><section class="hero hero-inner"><div class="container hero-content">'
             f'<p class="hero-eyebrow">{CITY}, {STATE}</p><h1>{head_name} in {CITY}</h1>'
             f'<p class="hero-sub">Serving {CITY} and nearby. We connect you with an independent local fence pro, and we link this town\'s rules so you know what applies.</p>'
@@ -1384,7 +1457,7 @@ f"""<main>
   {hero_photo()}
   <div class="container hero-full-content">
     <p class="hero-eyebrow">{CITY} &amp; Southern Wake County, {STATE}</p>
-    <h1 id="hero-heading">Ready for a New Fence in {CITY}?</h1>
+    <h1 id="hero-heading">Find a Fence Company in {CITY}, {STATE}</h1>
     <p class="hero-sub">Get a free quote from an independent local fence pro for vinyl, wood privacy,
        aluminum or chain link.</p>
     <div class="hero-cta">
