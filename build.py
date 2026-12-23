@@ -1808,6 +1808,7 @@ font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink)}
 .footer-col p{margin:0 0 .45rem}
 .site-footer a{color:#b7cbc0;text-decoration:none}
 .site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer a.btn-primary{color:#ffffff}
 .footer-zip{font-size:.8rem;color:#7f9c8c}
 .footer-bottom{border-top:1px solid #1d3527}
 .footer-bottom-inner{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;font-size:.82rem}
