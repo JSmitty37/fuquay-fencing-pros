@@ -1562,7 +1562,7 @@ def privacy_page():
     return (head(title, desc, f"{BASE}/privacy.html", 0, web_page_ld(title, f"{BASE}/privacy.html", desc) + bc_ld)
             + header(0) + nav + f"""<main><section class="section"><div class="container prose">
 <h1>Privacy Policy</h1>
-<p><em>Last updated: October 2026</em></p>
+<p><em>Last updated: December 2026</em></p>
 <h2>What we collect</h2>
 <p>When you submit our estimate form we collect the name, phone number, email address, and property
 address you provide, along with your selected fence type and timeline. ZIP is not a separate field.
@@ -1570,8 +1570,8 @@ If the address includes a ZIP code, we read that ZIP from the address so we know
 service area the property is in. We also collect standard analytics
 data such as pages visited and referring source.</p>
 <h2>How we use it</h2>
-<p>We use your information solely to contact you about your fence estimate and to connect you with the local
-fence contractor who will perform the work. We do not sell your personal information.</p>
+<p>We use your information to contact you about your fence estimate and to connect you with a local
+fence contractor. That contractor may pay us a fee for connecting you.</p>
 <h2>Who we share it with</h2>
 <p>We share your project details with the independent local fence contractor serving your area so they can
 prepare your estimate. We also use service providers &mdash; including analytics and automation tools
