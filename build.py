@@ -1571,8 +1571,7 @@ service area the property is in. We also collect standard analytics
 data such as pages visited and referring source.</p>
 <h2>How we use it</h2>
 <p>We use your information to contact you about your fence estimate and to connect you with a local
-fence contractor. That contractor may pay us a fee for connecting you. We do not sell or rent your information
-to other companies for their own marketing.</p>
+fence contractor. That contractor may pay us a fee for connecting you.</p>
 <h2>Who we share it with</h2>
 <p>We share your project details with the independent local fence contractor serving your area so they can
 prepare your estimate. We also use service providers &mdash; including analytics and automation tools
