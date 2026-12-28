@@ -543,7 +543,7 @@ Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, 
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina: fence FAQ</a></li>
   <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
 </ul>
-""", "NC pool barrier basics for an aluminum pool fence in Fuquay-Varina: 48 inches tall, no gap a 4-inch ball fits through, self-closing gates. Sources linked."),
+""", "Request a free aluminum pool fence quote from a local fence pro serving Fuquay-Varina, NC. See sourced 2018 NC pool barrier rules on height and gates."),
 
 "chain-link-fences": ("""
 <h2>Chain link &mdash; the practical option</h2>
@@ -1162,7 +1162,7 @@ FAQS = [
 SERVICE_TITLES = {
     "vinyl-fences": "Vinyl Fences in Fuquay-Varina, NC: Care, Styles, Quotes",
     "wood-privacy-fences": "Wood Privacy Fences in Fuquay-Varina, NC",
-    "aluminum-pool-fences": "Aluminum Pool Fences in Fuquay-Varina: NC Code Basics",
+    "aluminum-pool-fences": "Aluminum Pool Fence Quotes in Fuquay-Varina, NC",
     "chain-link-fences": "Chain Link Fences in Fuquay-Varina, NC",
 }
 SERVICE_RELATED = {
