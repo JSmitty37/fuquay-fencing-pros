@@ -543,7 +543,7 @@ Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, 
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina: fence FAQ</a></li>
   <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, fence section</a> (full ordinance on the Town's <a href="https://www.fuquay-varina.org/299/Document-Downloads" rel="noopener">document downloads page</a>)</li>
 </ul>
-""", "Request free aluminum pool fence quotes from local contractors serving Fuquay-Varina, NC, plus sourced 2018 NC pool barrier rules on height and gates."),
+""", "Request a free aluminum pool fence quote from a local fence pro serving Fuquay-Varina, NC, plus sourced 2018 NC pool barrier rules on height and gates."),
 
 "chain-link-fences": ("""
 <h2>Chain link &mdash; the practical option</h2>
