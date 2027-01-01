@@ -1409,7 +1409,8 @@ def _faqpage_ld(pairs):
         ],
     })
 
-# Per-area title overrides. Searchers want a fence company; the title says we help them find one.
+# Per-area title overrides. Areas not listed here use the default "Find a Fence Company in ..." title.
+# Fuquay-Varina leads with its fence rules so it doesn't compete with the homepage title.
 AREA_TITLES = {
     "fuquay-varina": "Fuquay-Varina Fence Rules: Town, ETJ, and Harnett County",
     "willow-spring": "Find a Willow Spring, NC Fence Company: Rules + Free Quotes",
