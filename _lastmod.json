@@ -1,7 +1,7 @@
 {
  "": {
-  "date": "2026-12-21",
-  "sha256": "6488eb2bcbb585edd2ea8020e926fd9171b877bb9b69a51c68e292ef1c5a1284"
+  "date": "2027-01-01",
+  "sha256": "0f2254ba015f35d94101832aef2ffa6d13d232e8f6e1966065655d58e79bd1b0"
  },
  "areas/angier.html": {
   "date": "2027-01-01",
@@ -80,20 +80,24 @@
   "sha256": "09da5091b87d08ee86771f9a668312ee7127c13ecd2b64f90b5f68a17a3537c8"
  },
  "services/aluminum-pool-fences.html": {
-  "date": "2026-12-28",
-  "sha256": "ce78d7b09056406737f6fd62055ec265af09cf9568a486c4c99f1b07a5ca81bc"
+  "date": "2027-01-01",
+  "sha256": "18a0ba40639b686aa6ba82d8e82230409ebc4daae50be3f22bdecc4855778dea"
  },
  "services/chain-link-fences.html": {
-  "date": "2026-12-21",
-  "sha256": "029bd3a78e676ffd94b33fcbc22196f50038b12c58c14d6bec867b42443b46ed"
+  "date": "2027-01-01",
+  "sha256": "cff85ef55130b446d6cc1e9e50c5836ad1ddeefaf8aab710d06f252c13dd8ded"
+ },
+ "services/fence-repair.html": {
+  "date": "2027-01-01",
+  "sha256": "a769659bfa549692c436d347ca12ca4dc7dae64d0b6ca18a59d7418c49a7608f"
  },
  "services/vinyl-fences.html": {
-  "date": "2026-12-21",
-  "sha256": "24df29a35fcd45109e7d9288e06aebf644290434b801e7822b05f4026e59b656"
+  "date": "2027-01-01",
+  "sha256": "c653287d18c38a9d78291ee6e2a8ebfd6ca3d0c43dbd38aac03c8244dfda4bef"
  },
  "services/wood-privacy-fences.html": {
-  "date": "2026-12-21",
-  "sha256": "ffb1ada081ee3f7d557d4a8e4adb334cfd42380c0d2685701f44f6844e421c54"
+  "date": "2027-01-01",
+  "sha256": "5e3ce40e2c8005d6c2aec6fab61d9929480dc2fc737bc09c22a1436711bb5566"
  },
  "terms.html": {
   "date": "2026-12-19",

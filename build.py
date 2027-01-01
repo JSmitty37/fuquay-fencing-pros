@@ -31,6 +31,8 @@ SERVICES = [
     ("aluminum-pool-fences",   "Aluminum &amp; Pool-Code Fences", "Aluminum &amp; Pool-Code Fence Installation Quotes"),
     ("chain-link-fences",      "Chain Link Fences",               "Chain Link Fence Installation Quotes"),
 ]
+# Linked from the homepage and the service pages, not the site-wide footer or the area pages.
+REPAIR_PAGE = ("fence-repair", "Fence Repair", "Fence Repair &amp; Replacement Quotes")
 AREAS = [
     ("fuquay-varina", "Fuquay-Varina", "27526"),
     ("holly-springs", "Holly Springs", "27540"),
@@ -382,6 +384,82 @@ def write(path, content):
 # =============================== PAGE CONTENT ===============================
 
 SERVICE_BODY = {
+"fence-repair": ("""
+<h2>Should you repair your fence or replace it?</h2>
+<p>It comes down to two things: how much of the fence is bad, and whether the posts are still solid. A local fence
+pro has to see it to say for sure, but this table is a good place to start.</p>
+<div class="table-scroll"><table class="mini-table">
+  <thead><tr><th>Part</th><th>Often a repair</th><th>Often a new fence</th></tr></thead>
+  <tbody>
+    <tr><td>Boards or panels</td><td>A few are cracked, loose, or missing</td><td>Most are rotted, warped, or brittle</td></tr>
+    <tr><td>Posts</td><td>One or two lean or wobble</td><td>Posts are soft or loose all down the line</td></tr>
+    <tr><td>Gate</td><td>It sags or won't latch</td><td>The gate posts and the fence next to them are failing</td></tr>
+  </tbody>
+</table></div>
+<p>If you're in the middle, ask for both prices: one to fix it and one to replace it.</p>
+<h2>Why is my fence leaning?</h2>
+<p>Start with the posts. Wood in the ground tends to rot worst at or just below the ground line
+(<a href="https://research.fs.usda.gov/download/treesearch/25692.pdf" rel="noopener">USDA Forest Service</a>),
+so a post can look fine up top and still be failing. Red clay adds to it, because a hole in clay can hold water
+around the post. Our <a href="../blog/piedmont-red-clay-fence-posts/">red clay guide</a> explains why.</p>
+<p>Two quick checks you can do without digging:</p>
+<ul class="prose-list">
+  <li><strong>Push on the post.</strong> If it moves at the ground, the post is loose or broken down there.</li>
+  <li><strong>Press a screwdriver into the wood at the ground line.</strong> If it sinks in easily, the wood is
+      likely rotting.</li>
+</ul>
+<h2>Common fence problems and what to ask about</h2>
+<ul class="prose-list">
+  <li><strong>A leaning post.</strong> If the wood is solid, ask about resetting it. If it's soft, ask about a new
+      post treated for ground contact, often labeled UC4A
+      (<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>).</li>
+  <li><strong>Broken boards, rails, or panels.</strong> Ask if the same style and size is still sold. New wood won't
+      match old wood right away.</li>
+  <li><strong>A sagging gate.</strong> Ask if the problem is the hinges, the gate frame, or the post that holds it.</li>
+  <li><strong>Storm damage.</strong> Take photos before anything is moved. Then check if only the panels broke, or the
+      posts did too.</li>
+</ul>
+<h2>Do today's fence rules apply to a new fence?</h2>
+<p>Plan on it. The Town says you don't need a permit to install a fence inside town limits or the ETJ
+(<a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town fence FAQ</a>), but it still has rules
+for height, placement, and materials. A front yard fence can be up to 4 feet and can't be solid
+(<a href="https://online.flippingbook.com/view/1031340238/220/" rel="noopener">Land Development Ordinance, Sec. 9-1303</a>).
+A side or back yard fence can be up to 6 feet inside town limits, with no maximum in the ETJ
+(<a href="https://online.flippingbook.com/view/1031340238/221/" rel="noopener">same section, next page</a>).</p>
+<p>If your old fence breaks those rules, don't assume you can put the same one back. The Town has separate rules for
+fixing and rebuilding older structures that don't meet today's code, and they depend on how much is damaged
+(<a href="https://online.flippingbook.com/view/1031340238/396/" rel="noopener">Sec. 9-1503</a>). That section doesn't
+mention fences by name, so ask the Town's planning staff first.</p>
+<p>If you have an HOA, get its approval in writing before the new fence goes up. Our
+<a href="../blog/hoa-fence-approval-fuquay-varina/">HOA approval guide</a> walks through the steps.</p>
+<h2>Call 811 before new posts go in</h2>
+<p>A new post means digging, even for a small repair. NC 811 says to call three working days before you dig. It marks
+public utility lines, not private lines you put in yourself (<a href="https://nc811.org/" rel="noopener">NC 811</a>).
+Ask the fence pro who will make that call.</p>
+<h2>What happens to the old fence?</h2>
+<p>Ask if the price covers pulling the old posts, digging out old concrete, and hauling it all away. Don't burn old
+treated boards. From the late 1970s until 2004, most treated wood was made with a mix that contains arsenic. Used treated
+wood must not be burned in open fires
+(<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>).</p>
+<h2>What to have ready for a quote</h2>
+<ul class="prose-list">
+  <li>Photos of the bad spots, plus one of the whole fence line</li>
+  <li>A rough count of bad posts and sections</li>
+  <li>The fence type and height, and its age if you know it</li>
+  <li>Any gates that stick, sag, or won't latch</li>
+</ul>
+<p>Then <a href="#quote">send your address in the form below</a>. We'll check whether a local fence pro can take the job.</p>
+<h2>Sources</h2>
+<ul class="prose-list">
+  <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
+  <li><a href="https://online.flippingbook.com/view/1031340238/396/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1503</a></li>
+  <li><a href="https://research.fs.usda.gov/download/treesearch/25692.pdf" rel="noopener">USDA Forest Service, Wood Preservation</a></li>
+  <li><a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service, Guidelines for selection and use of pressure-treated wood</a></li>
+  <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
+</ul>
+""", "Leaning post, rotted boards, or a sagging gate in Fuquay-Varina? See when to repair or replace, then get matched with a local fence pro. Free quotes."),
+
 "vinyl-fences": ("""
 <h2>Why people pick vinyl in Fuquay-Varina</h2>
 <p>Most people who pick vinyl want a fence they never have to paint or stain. The trade-off is heat and sun.
@@ -1160,12 +1238,20 @@ FAQS = [
 ]
 
 SERVICE_TITLES = {
+    "fence-repair": "Fence Repair in Fuquay-Varina, NC: Repair or Replace?",
     "vinyl-fences": "Vinyl Fences in Fuquay-Varina, NC: Care, Styles, Quotes",
     "wood-privacy-fences": "Wood Privacy Fences in Fuquay-Varina, NC",
     "aluminum-pool-fences": "Aluminum Pool Fence Quotes in Fuquay-Varina, NC",
     "chain-link-fences": "Chain Link Fences in Fuquay-Varina, NC",
 }
 SERVICE_RELATED = {
+    "fence-repair": [
+        ("blog/piedmont-red-clay-fence-posts/", "Red clay fence posts"),
+        ("blog/fence-cost-factors-fuquay-varina/", "What changes fence cost"),
+        ("blog/fence-height-limits-fuquay-varina/", "Fence height limits"),
+        ("blog/hoa-fence-approval-fuquay-varina/", "HOA fence approval"),
+        ("faq.html", "Fence FAQ"),
+    ],
     "vinyl-fences": [
         ("areas/fuquay-varina.html", "Fuquay-Varina fences"),
         ("faq.html", "Fence FAQ"),
@@ -1245,6 +1331,16 @@ _OSFM_DELAY = "https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-
 _OSFM_PERMIT = "https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open"
 _USFS_PT = "https://research.fs.usda.gov/treesearch/59612"
 SERVICE_FAQS = {
+    "fence-repair": [
+        ("Can one leaning fence post be fixed without a new fence?",
+         "Often, yes, if the rest of the fence is solid. If the post is soft at the ground, the post itself usually has to be replaced. If many posts are soft, ask for a price on a new fence too."),
+        ("Do I need a permit to replace a fence in Fuquay-Varina?",
+         f"The Town says no permit is needed to install a fence inside town limits or the ETJ ([Town fence FAQ]({_FV_FAQ})). The Town's height and placement rules still apply, and your HOA may need to approve the new fence."),
+        ("Can I burn old fence boards?",
+         f"Not treated wood. The USDA Forest Service says used treated wood must not be burned in open fires, because it may give off toxic gases ([USDA Forest Service]({_USFS_PT}))."),
+        ("What do I pick in the form for a repair?",
+         "Pick the type of fence you have now, or \"Not sure yet.\" The form has no repair choice, so tell us it's a repair when we follow up."),
+    ],
     "vinyl-fences": [
         ("Do I need a permit for a vinyl fence in Fuquay-Varina?",
          f"No. The Town says no permit is needed for a fence inside town limits or the ETJ ([Town fence FAQ]({_FV_FAQ})). If you have an HOA, get its approval in writing first. The Town says its own rules still apply too."),
@@ -1330,7 +1426,7 @@ def service_page(slug, nav_name, head_name):
             f'<div class="hero-cta"><a class="btn btn-primary btn-lg" href="#quote">Get My Free Estimate</a></div>'
             f'</div></section><section class="section"><div class="container prose">{body}'
             f'<p class="prose-cross">Other services: ' +
-            " &middot; ".join(f'<a href="{s}.html">{n}</a>' for s, n, _ in SERVICES if s != slug) +
+            " &middot; ".join(f'<a href="{s}.html">{n}</a>' for s, n, _ in SERVICES + [REPAIR_PAGE] if s != slug) +
             f'</p>' + related_links(1, SERVICE_RELATED[slug]) +
             f'</div></section>' + content_img(1, lazy=True, photo=SERVICE_PHOTO.get(slug, "cedar")) + form(f"services/{slug}", depth=1) + '</main>' + footer(1))
 
@@ -1475,6 +1571,7 @@ f"""<main>
       <h2>Fence Quotes for {CITY} Homeowners</h2>
       <p class="section-lead">Pick a style that fits your yard, your HOA, and the ground under it.</p></div>
     <div class="card-grid">{cards}</div>
+    <p class="prose-cross">Already have a fence that's leaning or rotting? See <a href="services/fence-repair.html">fence repair or replacement</a>.</p>
   </div>
 </section>
 
@@ -2010,7 +2107,7 @@ The site is form-only: there is no public phone number, and the quote form is th
 ## What's in here
 
 - `index.html` — home
-- `services/` — 4 service pages (vinyl first: it's the validated 70/mo term)
+- `services/` — 4 fence type pages plus fence repair (vinyl first: it's the validated 70/mo term)
 - `areas/` — 5 city pages, each with genuinely distinct local content
 - `faq.html` — 8 Q&As with FAQPage schema
 - `blog/` — guides index and articles (`blog/index.html`, `blog/{{slug}}/index.html`)
@@ -3507,7 +3604,7 @@ if os.path.isdir(OUT): shutil.rmtree(OUT)
 os.makedirs(OUT, exist_ok=True)
 
 write("index.html", home())
-for s, n, h in SERVICES: write(f"services/{s}.html", service_page(s, n, h))
+for s, n, h in SERVICES + [REPAIR_PAGE]: write(f"services/{s}.html", service_page(s, n, h))
 for s, n, z in AREAS:    write(f"areas/{s}.html", area_page(s, n, z))
 write("faq.html", faq_page())
 write("privacy.html", privacy_page())
@@ -3537,7 +3634,7 @@ maps pages to them in `PHOTOS` and `SERVICE_PHOTO`. Width and height attributes 
 
 # Article datePublished stays on each post; sitemap lastmod follows the built HTML (see below).
 urls = [("", "1.0"), ("faq.html", "0.6"), ("privacy.html", "0.3"), ("terms.html", "0.3")]
-urls += [(f"services/{s}.html", "0.9") for s, _, _ in SERVICES]
+urls += [(f"services/{s}.html", "0.9") for s, _, _ in SERVICES + [REPAIR_PAGE]]
 urls += [(f"areas/{s}.html", "0.9" if s == "fuquay-varina" else "0.7") for s, _, _ in AREAS]
 urls += [("blog/", "0.7")]
 urls += [(f"blog/{p['slug']}/", "0.6") for p in POSTS]
