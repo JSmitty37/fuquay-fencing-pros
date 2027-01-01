@@ -683,7 +683,7 @@ depot.</p>
   <li><a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">Wake County: iMAPS</a></li>
   <li><a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a></li>
 </ul>
-""", "Get matched with a local fence pro in Fuquay-Varina, NC 27526. Town 6-ft limit, ETJ rules, HOA approval, and red clay, with Town sources. Free quotes."),
+""", "In town, the ETJ, or Harnett County? See which fence rules cover your 27526 lot, with Town sources, and get a free quote from a local fence pro."),
 
 "holly-springs": ("""
 <h2>Fences in Holly Springs, NC</h2>
@@ -1409,8 +1409,10 @@ def _faqpage_ld(pairs):
         ],
     })
 
-# Per-area title overrides. Searchers want a fence company; the title says we help them find one.
+# Per-area title overrides. Areas not listed here use the default "Find a Fence Company in ..." title.
+# Fuquay-Varina leads with its fence rules so it doesn't compete with the homepage title.
 AREA_TITLES = {
+    "fuquay-varina": "Fuquay-Varina Fence Rules: Town, ETJ, and Harnett County",
     "willow-spring": "Find a Willow Spring, NC Fence Company: Rules + Free Quotes",
 }
 
