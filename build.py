@@ -603,7 +603,7 @@ can be under different height limits, different school districts and different c
   <div class="table-scroll"><table class="mini-table">
     <thead><tr><th></th><th>Corporate limits</th><th>ETJ</th></tr></thead>
     <tbody>
-      <tr><td>Front yard</td><td>4 ft max, opaque fences prohibited</td><td>4 ft</td></tr>
+      <tr><td>Front yard</td><td>4 ft max, opaque fences prohibited</td><td>4 ft; ask the Town about solid fences</td></tr>
       <tr><td>Side / rear yard</td><td><strong>6 ft max</strong></td><td><strong>No maximum</strong></td></tr>
     </tbody>
   </table></div>
@@ -641,7 +641,7 @@ fence for your HOA or promise that your HOA will.</p>
 <p>The ETJ is bigger than it used to be. Wake County approved 9,215 acres for the Town's ETJ on October 21, 2019, and the change took effect on December 20, 2019 (<a href="https://www.fuquay-varina.org/1688/ETJ-Expansion" rel="noopener">Town: ETJ expansion</a>). So an older map, or a neighbor's memory of the area, may be out of date. State law now stops any town from growing its Wake County ETJ past its January 1, 2025 size, through December 31, 2028 (<a href="https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2025-30.html" rel="noopener">Session Law 2025-30</a>, <a href="https://www.wake.gov/departments-government/planning/extraterritorial-jurisdiction-etj" rel="noopener">Wake County: ETJ</a>).</p>
 <p>Two quick ways to check. Wake County's <a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">iMAPS</a> property search shows a &quot;Jurisdiction&quot; line that names the permitting agency for an address. You can also call the Town of Fuquay-Varina Planning Department at (919) 552-1429. That is the Town's number, not ours.</p>
 <h2>What if my home is on the Harnett County side of 27526?</h2>
-<p>The southern part of 27526 is in Harnett County. If the county map shows your lot in Harnett County and outside any town, Harnett County's planning office says the county does not regulate fences on residential lots, and no fence permit is required (<a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning</a>).</p>
+<p>The southern part of 27526 is in Harnett County. If the county map shows your lot in Harnett County and outside any town, Harnett County's planning office says the county does not regulate fences on residential lots, and no fence permit is required (<a href="https://www.harnett.org/planning/?btid=12" rel="noopener">Harnett County Planning</a>).</p>
 <p>That is not the same as &quot;anything goes.&quot; Harnett County's planning office says a fence:</p>
 <ul class="prose-list">
   <li>cannot sit in an easement or right-of-way;</li>
@@ -681,7 +681,7 @@ depot.</p>
   <li><a href="https://www.fuquay-varina.org/1688/ETJ-Expansion" rel="noopener">Town of Fuquay-Varina: ETJ expansion</a></li>
   <li><a href="https://ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2025-30.html" rel="noopener">N.C. Session Law 2025-30</a> and <a href="https://www.wake.gov/departments-government/planning/extraterritorial-jurisdiction-etj" rel="noopener">Wake County: extraterritorial jurisdiction</a></li>
   <li><a href="https://www.wake.gov/departments-government/geographic-information-services-gis/maps-apps-data/imaps-information" rel="noopener">Wake County: iMAPS</a></li>
-  <li><a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a></li>
+  <li><a href="https://www.harnett.org/planning/?btid=12" rel="noopener">Harnett County Planning Services</a></li>
 </ul>
 """, "In town, the ETJ, or Harnett County? See which fence rules cover your 27526 lot, with Town sources, and get a free quote from a local fence pro."),
 
@@ -837,7 +837,7 @@ site</a>.</p>
 fence permits are required to erect a fence.&rdquo; It also says a fence can't be in an easement or
 right-of-way, and it recommends building the fence 1 foot off the property line to avoid disputes with a
 neighbor. The county does regulate fences in a few special cases, such as a required landscape buffer or a
-manufactured home park (<a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a>). If your home
+manufactured home park (<a href="https://www.harnett.org/planning/?btid=12" rel="noopener">Harnett County Planning Services</a>). If your home
 is inside a town's limits, that town's rules apply instead.</p>
 <h2>A simple order of steps</h2>
 <ol class="prose-list">
@@ -867,7 +867,7 @@ it.</p>
       the bottom so water can flow through. Ask your fence pro to leave that gap under the chain link.</li>
   <li><strong>Outside town limits.</strong> Harnett County says it does not regulate fences on residential lots, and
       it recommends building 1 foot off the property line
-      (<a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a>).</li>
+      (<a href="https://www.harnett.org/planning/?btid=12" rel="noopener">Harnett County Planning Services</a>).</li>
 </ol>
 <h3>Questions to ask a fence pro about chain link in Angier</h3>
 <ul class="prose-list">
@@ -930,7 +930,7 @@ through.</p>
   <li><a href="https://www.angier.org/1244/Planning-Permitting-Information" rel="noopener">Town of Angier: Planning &amp; Permitting Information</a></li>
   <li><a href="https://www.angier.org/AgendaCenter/ViewFile/Agenda/_04222025-62" rel="noopener">Town of Angier: Board of Adjustment agenda, April 22, 2025 (reproduces UDO Section 7.3.5)</a></li>
   <li><a href="https://library.municode.com/nc/angier/codes/code_of_ordinances" rel="noopener">Town of Angier: Code of Ordinances</a></li>
-  <li><a href="https://www.harnett.org/planning/" rel="noopener">Harnett County Planning Services</a></li>
+  <li><a href="https://www.harnett.org/planning/?btid=12" rel="noopener">Harnett County Planning Services</a></li>
   <li><a href="https://www.census.gov/quickfacts/angiertownnorthcarolina" rel="noopener">U.S. Census Bureau QuickFacts: Angier town</a></li>
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
   <li><a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service, Guidelines for selection and use of pressure-treated wood</a></li>
@@ -2526,7 +2526,7 @@ The [Town of Garner fence page](https://www.garnernc.gov/departments/planning/ci
 
 ## Unincorporated Harnett County
 
-If your lot is in Harnett County and outside any town, [Harnett County Planning](https://www.harnett.org/planning/) says the county does not regulate fences on residential lots, and no fence permit is required. A fence still cannot sit in an easement or right-of-way, and it must stay outside the NCDOT 10-foot by 70-foot sight triangle. The county recommends building about 1 foot inside your property line.
+If your lot is in Harnett County and outside any town, [Harnett County Planning](https://www.harnett.org/planning/?btid=12) says the county does not regulate fences on residential lots, and no fence permit is required. A fence still cannot sit in an easement or right-of-way, and it must stay outside the NCDOT 10-foot by 70-foot sight triangle. The county recommends building about 1 foot inside your property line.
 
 ## Willow Spring and unincorporated Wake or Johnston County
 
@@ -2665,7 +2665,7 @@ A Fuquay-Varina mailing address does not tell you which rules cover the yard. Ou
 
 ## What is the front yard fence height in Fuquay-Varina, NC?
 
-The Town's Land Development Ordinance is the rule book for fences, and section 9-1303 says a front yard fence cannot be taller than 4 feet. That limit runs along the front property line, or the right-of-way, and along the side lines up to the front wall of the house. The Town posts the current book, amended May 4, 2026, on its [document downloads page](https://www.fuquay-varina.org/299/Document-Downloads), and the fence wording is on [this page](https://online.flippingbook.com/view/1031340238/219/).
+The Town's Land Development Ordinance is the rule book for fences, and section 9-1303 says a front yard fence cannot be taller than 4 feet. That limit runs along the front property line, or the right-of-way, and along the side lines up to the front wall of the house. The Town posts the current book, amended December 7, 2026, on its [document downloads page](https://www.fuquay-varina.org/299/Document-Downloads), and the fence wording is on [this page](https://online.flippingbook.com/view/1031340238/219/).
 
 The same sentence bans opaque fences in the front yard. Opaque means you cannot see through the fence, so a solid panel stays behind the front wall of the house, while a low open fence can sit out front if it is 4 feet or under. That front yard sentence is not split between town limits and the ETJ the way the side and back sentence is, so ask Planning how it applies if you are in the ETJ.
 
@@ -2675,7 +2675,7 @@ Inside town limits, a side or back yard fence can be up to 6 feet. That part of 
 
 | Yard | Inside town limits | In the ETJ |
 | --- | --- | --- |
-| Front yard | 4 ft max; no solid fences | 4 ft |
+| Front yard | 4 ft max; no solid fences | 4 ft; ask the Town about solid fences |
 | Side and back yard | 6 ft max | No Town maximum |
 
 Other websites sometimes say 8 feet is allowed in town. The Town's rule book says 6 feet inside town limits. No Town maximum in the ETJ still leaves the front yard limit, easements, the right-of-way, and your HOA in place.
@@ -3030,7 +3030,7 @@ It depends on whether you're inside town limits or in the ETJ, as summarized on 
 
 | Yard | Inside town limits | In the ETJ |
 | --- | --- | --- |
-| Front yard | 4 ft max; no solid fences | 4 ft |
+| Front yard | 4 ft max; no solid fences | 4 ft; ask the Town about solid fences |
 | Side and back yard | 6 ft max | No Town maximum |
 
 You may see other websites say 8 feet is allowed. The Town's [Land Development Ordinance](https://online.flippingbook.com/view/1031340238/219/) says 6 feet inside town limits. Front, side, and rear yards, corner lots, and the ETJ are covered in our [fence height limits guide](/blog/fence-height-limits-fuquay-varina/).
@@ -3041,7 +3041,7 @@ You may see other websites say 8 feet is allowed. The Town's [Land Development O
 
 If your home is in the southern part of 27526, you may be outside both the town limits and the ETJ. In that case, the Town of Fuquay-Varina's "no permit" answer may not apply to you, and Harnett County sets the rules.
 
-[Harnett County Planning](https://www.harnett.org/planning/) says the county does not regulate fences on residential lots, and no fence permit is required. It still says a fence:
+[Harnett County Planning](https://www.harnett.org/planning/?btid=12) says the county does not regulate fences on residential lots, and no fence permit is required. It still says a fence:
 
 - cannot sit in an easement or right-of-way;
 - must stay outside the NCDOT 10-foot by 70-foot sight triangle;
