@@ -393,7 +393,7 @@ pro has to see it to say for sure, but this table is a good place to start.</p>
   <tbody>
     <tr><td>Boards or panels</td><td>A few are cracked, loose, or missing</td><td>Most are rotted, warped, or brittle</td></tr>
     <tr><td>Posts</td><td>One or two lean or wobble</td><td>Posts are soft or loose all down the line</td></tr>
-    <tr><td>Gate</td><td>It sags or won't latch</td><td>The gate posts and the fence next to them are failing</td></tr>
+    <tr><td>Gate</td><td>It sags or won't latch</td><td>The gate, its posts, and much of the fence are failing</td></tr>
   </tbody>
 </table></div>
 <p>If you're in the middle, ask for both prices: one to fix it and one to replace it.</p>
@@ -411,7 +411,7 @@ around the post. Our <a href="../blog/piedmont-red-clay-fence-posts/">red clay g
 <h2>Common fence problems and what to ask about</h2>
 <ul class="prose-list">
   <li><strong>A leaning post.</strong> If the wood is solid, ask about resetting it. If it's soft, ask about a new
-      post treated for ground contact, often labeled UC4A
+      post rated for ground contact. The tag may say UC4A
       (<a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service</a>).</li>
   <li><strong>Broken boards, rails, or panels.</strong> Ask if the same style and size is still sold. New wood won't
       match old wood right away.</li>
@@ -433,8 +433,10 @@ mention fences by name, so ask the Town's planning staff first.</p>
 <p>If you have an HOA, get its approval in writing before the new fence goes up. Our
 <a href="../blog/hoa-fence-approval-fuquay-varina/">HOA approval guide</a> walks through the steps.</p>
 <h2>Call 811 before new posts go in</h2>
-<p>A new post means digging, even for a small repair. NC 811 says to call three working days before you dig. It marks
-public utility lines, not private lines you put in yourself (<a href="https://nc811.org/" rel="noopener">NC 811</a>).
+<p>A new post means digging, even for a small repair. State law says to give at least 3 working days' notice before
+you dig (<a href="https://www.fuquay-varina.org/315/Call-Before-You-Dig" rel="noopener">Town: Call Before You Dig</a>).
+The call gets public utility lines marked, but not private lines you put in yourself
+(<a href="https://nc811.org/" rel="noopener">NC 811</a>).
 Ask the fence pro who will make that call.</p>
 <h2>What happens to the old fence?</h2>
 <p>Ask if the price covers pulling the old posts, digging out old concrete, and hauling it all away. Don't burn old
@@ -456,6 +458,7 @@ wood must not be burned in open fires
   <li><a href="https://online.flippingbook.com/view/1031340238/396/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1503</a></li>
   <li><a href="https://research.fs.usda.gov/download/treesearch/25692.pdf" rel="noopener">USDA Forest Service, Wood Preservation</a></li>
   <li><a href="https://research.fs.usda.gov/treesearch/59612" rel="noopener">USDA Forest Service, Guidelines for selection and use of pressure-treated wood</a></li>
+  <li><a href="https://www.fuquay-varina.org/315/Call-Before-You-Dig" rel="noopener">Town of Fuquay-Varina: Call Before You Dig</a></li>
   <li><a href="https://nc811.org/" rel="noopener">NC 811</a></li>
 </ul>
 """, "Leaning post, rotted boards, or a sagging gate in Fuquay-Varina? See when to repair or replace, then get matched with a local fence pro. Free quotes."),
