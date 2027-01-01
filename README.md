@@ -18,7 +18,7 @@ The site is form-only: there is no public phone number, and the quote form is th
 ## What's in here
 
 - `index.html` — home
-- `services/` — 4 service pages (vinyl first: it's the validated 70/mo term)
+- `services/` — 4 fence type pages plus fence repair (vinyl first: it's the validated 70/mo term)
 - `areas/` — 5 city pages, each with genuinely distinct local content
 - `faq.html` — 8 Q&As with FAQPage schema
 - `blog/` — guides index and articles (`blog/index.html`, `blog/{slug}/index.html`)
