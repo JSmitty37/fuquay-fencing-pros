@@ -471,9 +471,9 @@ July's normal high here is about 91&deg;F, based on 1991&ndash;2020 normals for 
 A long vinyl run that faces south or west takes the most sun, so ask the fence pro whether the vinyl has UV
 protection and what the maker's warranty covers for fading and warping.</p>
 <h2>White vinyl and red clay</h2>
-<p>North Carolina's state soil is Cecil, a red Piedmont soil
-(<a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">NC state soil guide</a>).
-The USDA says its red color comes from iron
+<p>North Carolina's state soil is Cecil
+(<a href="https://chatham.ces.ncsu.edu/understanding-soils/" rel="noopener">NC State Extension</a>).
+It has red clay under its top layer
 (<a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA Cecil soil series</a>).
 When rain splashes bare clay onto a white fence, the bottom of the fence is the first part to look orange,
 most of all on a new lot or next to a mulch bed where soil is still bare.</p>
@@ -507,7 +507,7 @@ the same on both sides, but rails and post caps don't always, so ask which way t
 <h2>Sources</h2>
 <ul class="prose-list">
   <li><a href="https://www.weather.gov/rah/ClimateNormals1991-2020" rel="noopener">National Weather Service Raleigh, 1991&ndash;2020 climate normals (Raleigh-Durham)</a></li>
-  <li><a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">Soil Science Society of America, North Carolina state soil booklet</a></li>
+  <li><a href="https://chatham.ces.ncsu.edu/understanding-soils/" rel="noopener">NC State Extension, Understanding Soils</a></li>
   <li><a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA NRCS, Cecil soil series description</a></li>
   <li><a href="https://online.flippingbook.com/view/1031340238/219/" rel="noopener">Town of Fuquay-Varina Land Development Ordinance, Sec. 9-1303</a></li>
   <li><a href="https://www.fuquay-varina.org/Faq.aspx?QID=218" rel="noopener">Town of Fuquay-Varina fence FAQ</a></li>
@@ -1233,7 +1233,7 @@ FAQS = [
  ("How deep do fence posts need to go here?",
   "There is no inspected code depth for a residential fence post in Fuquay-Varina, because fences don't need a Town permit. A common practice is to bury about one third of the post, often about 24 to 36 inches for a 6-foot fence. In Piedmont clay, drainage at the bottom of the hole matters as much as depth. Our [red clay fence post guide](/blog/piedmont-red-clay-fence-posts/) explains why."),
  ("Why does my white vinyl fence look orange at the bottom?",
-  "Red clay. Cecil, North Carolina's state soil, gets its red color from iron oxides ([NC state soil guide](https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf)). When rain splashes bare clay onto a white fence, the bottom stains first. Grass or mulch along the fence line cuts down on splash. Clean with a product made for vinyl, and check the fence maker's care guide before using high pressure."),
+  "Red clay. North Carolina's state soil is Cecil ([NC State Extension](https://chatham.ces.ncsu.edu/understanding-soils/)), which has red clay under its top layer ([USDA Cecil soil series](https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html)). When rain splashes bare clay onto a white fence, the bottom stains first. Grass or mulch along the fence line cuts down on splash. Clean with a product made for vinyl, and check the fence maker's care guide before using high pressure."),
  ("When is the best time of year to install a fence?",
   "Many people aim for spring or fall. Clay is sticky when wet and hard when dry ([NC State Extension](https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients)), so very wet weeks and baked midsummer ground can both slow digging. Fences can go in year-round, so ask a local fence pro about their schedule."),
  ("What does North Carolina require for a pool fence?",
@@ -1636,7 +1636,8 @@ def faq_page():
         '<li><a href="https://ncosfm.gov/residential/av105-swimming-pool-barrier-permits/open" rel="noopener">NC Office of the State Fire Marshal, pool barrier permits</a></li>'
         '<li><a href="https://ncosfm.gov/news/press-releases/2025/04/07/north-carolina-delays-implementation-2024-state-building-code" rel="noopener">NC Office of the State Fire Marshal, 2024 code delay</a></li>'
         '<li><a href="https://ncosfm.gov/formal-interpretations/2025-0214-orange-county-inspections-division-2018-ncrc-av105-barrier-requirements/open" rel="noopener">NC OSFM interpretation, 2018 NCRC pool barriers</a></li>'
-        '<li><a href="https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf" rel="noopener">North Carolina state soil booklet</a></li>'
+        '<li><a href="https://chatham.ces.ncsu.edu/understanding-soils/" rel="noopener">NC State Extension, Understanding Soils</a></li>'
+        '<li><a href="https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html" rel="noopener">USDA NRCS, Cecil soil series description</a></li>'
         '<li><a href="https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients" rel="noopener">NC State Extension Gardener Handbook, soils chapter</a></li>'
         '</ul>')
     more = related_links(0, [
@@ -2410,7 +2411,7 @@ _PUBLISHERS = [
     ("garnernc.gov", "Town of Garner"), ("wake.gov", "Wake County"), ("maps.raleighnc.gov", "Wake County and City of Raleigh"),
     ("harnett.org", "Harnett County"), ("johnstonnc.gov", "Johnston County"), ("ncleg.gov", "NC General Assembly"),
     ("nc811.org", "NC 811"), ("ncosfm.gov", "NC Office of the State Fire Marshal"), ("ncdot.gov", "NCDOT"),
-    ("ces.ncsu.edu", "NC State Extension"), ("usda.gov", "USDA"), ("soils4teachers.org", "Soil Science Society of America"),
+    ("ces.ncsu.edu", "NC State Extension"), ("usda.gov", "USDA"),
     ("iccsafe.org", "International Code Council"), ("census.gov", "U.S. Census Bureau"),
     ("weather.gov", "National Weather Service"), ("akc.org", "American Kennel Club"),
 ]
@@ -2917,7 +2918,7 @@ Holly Springs is its own town, with chain link on the side and rear list but not
         "meta_desc": "Why red clay around Fuquay-Varina holds water against fence posts, and the usual fixes: gravel, a crowned collar, and ground-contact wood.",
         "h1": "Why Piedmont Red Clay Eats Fence Posts (And How to Set Them Right)",
         "date": "2026-10-12",
-        "updated": "2026-11-03",
+        "updated": "2027-01-01",
         "short_answer": "Red clay holds water, turns sticky when wet, and bakes hard when dry, and some clays also swell and shrink. Soils mapped around Fuquay-Varina swell less than that reputation suggests, but a post hole can still trap water, rot the wood, and let freeze and thaw work the post loose. Common practice is gravel for drainage, concrete crowned above the soil, and a ground-contact post when the post is wood.",
         "body": """# Why Piedmont Red Clay Eats Fence Posts (And How to Set Them Right)
 
@@ -2929,7 +2930,7 @@ Fence post installation in Fuquay-Varina starts with the dirt under the panels.
 
 Clay particles are tiny, so they hold more water than sand, feel sticky when wet, and turn hard when dry. NC State Extension notes that some fine soils swell and shrink enough to affect yard work. The plain-language source is the [NC State Extension Gardener Handbook chapter on soils](https://content.ces.ncsu.edu/extension-gardener-handbook/1-soils-and-plant-nutrients).
 
-North Carolina's official state soil is Cecil, a deep red Piedmont soil that does not match the heaving-clay story. A [state soil guide](https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf) says Cecil is dominated by kaolinite, a clay mineral that does not shrink and swell the way some other clays do. The [USDA series description](https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html) calls Cecil well drained, with red clay under a thinner top layer, so it can be sticky and hard to dig without being a high-swell soil.
+North Carolina's [state soil](https://chatham.ces.ncsu.edu/understanding-soils/) is Cecil, a deep red Piedmont soil that does not match the heaving-clay story. The [USDA series description](https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html) lists its shrink-swell potential as low. It also calls Cecil well drained, with red clay under a thinner top layer, so it can be sticky and hard to dig without being a high-swell soil.
 
 Wake County is not all Cecil. The USDA also maps Fuquay, a sandier soil whose sandy surface is often about 20 to 40 inches thick, with low shrink-swell potential. Details are in the [Fuquay series description](https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FUQUAY.html). Fuquay-Varina takes part of its name from that soil, which is a clue that a map is not a promise about your hole. Check the address in the USDA [Web Soil Survey](https://websoilsurvey.nrcs.usda.gov/), and see our [Fuquay-Varina area page](/areas/fuquay-varina.html) for how fence rules change from lot to lot.
 
@@ -3210,7 +3211,7 @@ Usually, yes. HOA rules are separate from Town rules, so get written approval fr
         "meta_desc": 'Vinyl vs wood privacy fence for a Fuquay-Varina yard: compare upkeep, looks, red clay stains, and HOA rules so you can choose with confidence.',
         "h1": 'Vinyl vs Wood Privacy Fence: Which Is Right for Your Fuquay-Varina Yard?',
         "date": "2026-09-26",
-        "updated": "2026-12-07",
+        "updated": "2027-01-01",
         "short_answer": "Both vinyl and wood make a good privacy fence in Fuquay-Varina. Choose vinyl if you want less upkeep and a clean, uniform look, and choose wood if you like a classic look and do not mind staining and sealing it on a regular schedule. Red clay, humid summers, and your HOA rules should shape the choice as much as the material itself.",
         "body": """# Vinyl vs Wood Privacy Fence: Which Is Right for Your Fuquay-Varina Yard?
 
@@ -3240,7 +3241,7 @@ Vinyl also gives you a clean, even look that many HOAs like. If solid privacy is
 
 Vinyl does have a few local downsides to plan for:
 
-- **Red clay stains.** Cecil, North Carolina's state soil, is red because of iron oxides, according to the [NC state soil guide](https://www.soils4teachers.org/files/s4t/k12outreach/nc-state-soil-booklet.pdf). When rain splashes bare clay onto white vinyl, the bottom of the fence stains first.
+- **Red clay stains.** Cecil, [North Carolina's state soil](https://chatham.ces.ncsu.edu/understanding-soils/), has red clay under its top layer ([USDA Cecil soil series](https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cecil.html)). When rain splashes bare clay onto white vinyl, the bottom of the fence stains first.
 - **Sun exposure.** Fence runs that face south or west get more sun, so ask about UV-resistant vinyl for those sides.
 - **Pine pollen.** Spring pollen can make a white fence look dirty for a while, so wash it after the pollen drops, not during.
 - **Pressure washing.** Don't blast clay stains with a high-pressure washer, because that can scar the panels. Use a cleaner made for the job instead.
@@ -3306,7 +3307,7 @@ It depends on the product, how it's installed, and how well it's cared for. Viny
 
 ### Why is the bottom of my white vinyl fence turning orange?
 
-It's red clay: rain splashes iron-rich soil onto the fence, and the bottom stains first. Grass or mulch along the fence line helps prevent it, and a cleaner made for vinyl works better than a pressure washer.
+It's red clay: rain splashes the soil onto the fence, and the bottom stains first. Grass or mulch along the fence line helps prevent it, and a cleaner made for vinyl works better than a pressure washer.
 
 ### Does my HOA have to approve a vinyl or wood fence?
 
@@ -3582,7 +3583,7 @@ def blog_post(post):
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
-            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": _faq_plain(a)}}
             for q, a in faqs
         ],
     }

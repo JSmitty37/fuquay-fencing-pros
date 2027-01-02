@@ -56,24 +56,24 @@
   "sha256": "4fc3f60dda7282094fd1d57e76519831a2f945ee7ad610c7199039aa91aa3e66"
  },
  "blog/holly-springs-new-build-fence/": {
-  "date": "2026-12-19",
-  "sha256": "ae6e92d4906abe7c922e825d80eb361b19dc81560b9cb2caeb00998e3a3c945b"
+  "date": "2027-01-01",
+  "sha256": "adebe1d3950cae042218b3cd05d0a9486e43d45bb145b3c58e44769a2929e348"
  },
  "blog/piedmont-red-clay-fence-posts/": {
-  "date": "2026-12-19",
-  "sha256": "577a764277a827875f20962ee7ddb8ab1337e9ffccaa28f996024088f267f490"
+  "date": "2027-01-01",
+  "sha256": "3e93b2ae153525981944084c95f145d1405162b132e9294906c1c3e531198382"
  },
  "blog/vinyl-vs-wood-privacy-fuquay-varina/": {
-  "date": "2026-12-19",
-  "sha256": "fdc61a00700cdbcda6955230d6b4c61b5c5d5725ca3726153946de4c036adb56"
+  "date": "2027-01-01",
+  "sha256": "8f68f43bba8061a1320ecfe94106163c21b1dd0ccd6960eef4b22106777c00cc"
  },
  "blog/willow-spring-fence-rules/": {
   "date": "2026-12-19",
   "sha256": "f37566bd27f0bec2fbc047ff96f42aea3c2dec23b6d68e5b1f66f6bde6882798"
  },
  "faq.html": {
-  "date": "2026-12-19",
-  "sha256": "bc79a8d5d6ec38810a3e05c9c1b86b40e6c546d29e1f2595086f49c80a1ea783"
+  "date": "2027-01-01",
+  "sha256": "4e5088117323d1351bcce18374d6f8b1598ba561722fc74645f03f6becb65e06"
  },
  "privacy.html": {
   "date": "2026-12-23",
@@ -93,7 +93,7 @@
  },
  "services/vinyl-fences.html": {
   "date": "2027-01-01",
-  "sha256": "c653287d18c38a9d78291ee6e2a8ebfd6ca3d0c43dbd38aac03c8244dfda4bef"
+  "sha256": "8b83f9d8bf4ea2268084caef4023ceb477c7f591032f8f6277f2d5b3b4935a7d"
  },
  "services/wood-privacy-fences.html": {
   "date": "2027-01-01",
